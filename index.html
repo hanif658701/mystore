@@ -120,6 +120,86 @@ footer h4{margin:0 0 6px;color:var(--g1)}
 .dic{font-size:30px}
 .box.wide{max-width:720px}
 @media(max-width:480px){header h1{font-size:24px}.stat b{font-size:16px}.stat span{font-size:12px}.s3 b{font-size:16px}}
+
+/* ===== নতুন সবুজ গ্রাম-বাজার ডিজাইন (শুধু চেহারা) ===== */
+body{background:radial-gradient(circle at 92% 8%,#c8efd2 0,transparent 28%),radial-gradient(circle at 4% 60%,#d6f3dc 0,transparent 26%),linear-gradient(180deg,#e4f6e8,#f4fbf5 45%,#ecf7ef)}
+header{background:linear-gradient(120deg,#0a7a35,#2fb344 55%,#0b8c47);border-radius:0 0 50% 50%/0 0 34px 34px;box-shadow:0 8px 24px #0a7a3540;padding:24px 16px 58px}
+header::before{content:'🌿';position:absolute;right:10px;top:4px;font-size:64px;opacity:.28;transform:rotate(18deg)}
+header::after{content:'🍃';position:absolute;left:8px;bottom:14px;font-size:54px;opacity:.25;transform:rotate(-20deg)}
+header h1{text-shadow:0 2px 8px #0005;letter-spacing:.3px}
+header h1::before{content:'🌾 '}header h1::after{content:' 🌾'}
+header p{color:#f3ffe0;font-size:14px}
+.stat{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;text-align:left;border-radius:20px;padding:14px 12px;box-shadow:0 8px 22px #0a7a3524;border:1px solid #e1f3e6}
+.stat::before{grid-row:1/3;font-size:34px;filter:drop-shadow(0 3px 4px #0003)}
+.stat:nth-child(1)::before{content:'🧺'}.stat:nth-child(2)::before{content:'🏷️'}.stat:nth-child(3)::before{content:'🪙'}
+.stat b{font-size:22px}
+.tabs{overflow-x:auto;scrollbar-width:none;padding:4px 12px 8px}.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;white-space:nowrap;border-radius:30px;padding:10px 14px;border:1px solid #dff0e4;box-shadow:0 3px 10px #0a7a3518;font-weight:600}
+.tab.on{background:linear-gradient(135deg,#0a7a35,#2fb344);box-shadow:0 6px 16px #0a7a3555;border-color:transparent}
+button{border-radius:14px}
+.card{border-radius:20px;border:1px solid #e1f3e6;border-left:5px solid #2fb344}
+.back{border-radius:30px;padding:8px 16px;font-weight:700;border:1px solid #dff0e4}
+.pcard{position:relative;overflow:hidden;border-radius:26px;padding:20px;gap:18px;border:1px solid #e1f3e6;background:linear-gradient(135deg,#fff,#f3fcf5);box-shadow:0 10px 28px #0a7a3522}
+.pcard::after{content:'🌿';position:absolute;right:38%;top:-6px;font-size:90px;opacity:.1;pointer-events:none;transform:rotate(25deg)}
+.pcard h2{font-size:28px;color:#10261a}
+.pcard .av.big,.pcard img.av.big{width:96px;height:96px;border:4px solid #fff;box-shadow:0 0 0 4px #3cb54a,0 8px 20px #0a7a3544}
+.pcard .tag{border-radius:30px;padding:3px 12px;font-weight:600;background:#e3f6e8;color:#0a6a2d}
+.prevBig{border-left:2px dashed #cfe6d6;padding-left:16px;position:relative;z-index:1}
+.prevBig .pvA{font-size:40px}
+.prevBig button{border-radius:30px;padding:8px 14px}
+#vProf .s3 div{border-radius:18px;padding:14px 4px;border:1px solid #e1f3e6;box-shadow:0 6px 16px #0a7a3518}
+#vProf .s3 div::before{display:block;font-size:24px}
+#vProf .s3 div:nth-child(1)::before{content:'🛒'}#vProf .s3 div:nth-child(2)::before{content:'✅'}#vProf .s3 div:nth-child(3)::before{content:'❌'}
+#vProf .panel{border-radius:18px;border:1px solid #e1f3e6;box-shadow:0 6px 18px #0a7a3516;overflow:hidden}
+#vProf .panel>h4:first-child{background:linear-gradient(90deg,#0a7a35,#3cb54a);color:#fff;margin:-14px -14px 12px;padding:11px 14px}
+.panel{border-radius:18px}
+footer .cred{border-radius:20px;border:1px solid #e1f3e6}
+@media(max-width:560px){
+  .stat{grid-template-columns:1fr;text-align:center;padding:12px 4px}.stat::before{grid-row:auto;font-size:26px}.stat b{font-size:17px}
+  .prevBig{border-left:0;border-top:2px dashed #cfe6d6;padding:10px 0 0;width:100%;align-items:center;text-align:center}
+  .pcard::after{right:10px}
+  .tab{font-size:13px;padding:9px 12px}
+}
+
+.setHead{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.setHead h3{margin:0;flex:1;text-align:right;color:#0a6a2d}
+.setHead button{width:auto;padding:8px 14px;border-radius:30px;font-size:14px}
+.dash{gap:14px}.dbtn{padding:24px 8px;border-radius:22px;font-size:16px}.dic{font-size:36px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.acts button{padding:13px 8px;font-size:14px;border-radius:16px;box-shadow:0 6px 14px #14a36b44}
+@media(max-width:560px){.tab{flex:1 1 0;min-width:0;white-space:normal;line-height:1.25;padding:9px 3px;font-size:12.5px}}
+.webBtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;margin:0 0 12px;padding:13px 16px;border-radius:30px;background:linear-gradient(135deg,#00b09b,#0a6a2d);color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 6px 16px #0a6a2d44;transition:transform .15s}
+.webBtn:hover{transform:translateY(-2px)}.webBtn:active{transform:scale(.97)}
+/* ===== দ্রুত করার জন্য: অসীম অ্যানিমেশন ও ভারী ইফেক্ট বন্ধ ===== */
+header,header i,.prevBig .pvA,.popH{animation:none!important}
+.card,.pc,.ent,.s3 div,.stat,.pcardC,.dbtn,.prof{animation:none!important}
+.modal{backdrop-filter:none;background:#0b3d2ecc}
+.card,.pc{content-visibility:auto}
+.card{contain-intrinsic-size:auto 74px}.pc{contain-intrinsic-size:auto 200px}
+/* ===== ছবি দেখা, লাল তারা, বিপদ পপ-আপ ===== */
+.req{color:#e53935;font-weight:800}
+.btnL{display:block;text-align:center;background:linear-gradient(135deg,var(--g2),#0e8a5b);color:#fff;font-weight:600;border-radius:14px;padding:11px 13px;cursor:pointer}
+.phOv{position:fixed;inset:0;background:#000d;z-index:30;display:flex;align-items:center;justify-content:center;animation:fade .2s}
+.phBox{text-align:center;animation:pop2 .35s both}
+.phBox img{width:min(80vw,380px);height:min(80vw,380px);border-radius:50%;object-fit:cover;border:6px solid #fff;box-shadow:0 0 0 6px #3cb54a,0 20px 50px #000a;background:#ddd}
+.phN{color:#fff;font-size:22px;font-weight:700;margin-top:20px}.phS{color:#bfe9c9;margin-top:2px}
+.phX{position:absolute;top:18px;right:22px;color:#fff;font-size:32px;line-height:1}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-10px)}40%{transform:translateX(9px)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+.warnBox{border:3px solid #d50000;background:linear-gradient(160deg,#fff,#ffecec);animation:shake .5s both!important}
+.warnH{background:linear-gradient(90deg,#b71c1c,#ff1744);color:#fff;border-radius:14px;padding:12px;text-align:center;font-size:19px;font-weight:800;margin-bottom:12px}
+.warnI{display:flex;gap:8px;align-items:center;background:#ffe3e3;border:1px solid #ffb3b3;color:#b71c1c;border-radius:12px;padding:10px 12px;margin:6px 0;font-size:16px}
+/* ===== প্রোফাইল সার্চ বার, ডবল সতর্কতা, পাসওয়ার্ড বক্স ===== */
+.topRow{display:flex;gap:8px;align-items:flex-start;margin-bottom:12px}
+.topRow .back{margin:0;flex:none}
+.pSearch{position:relative;flex:1;min-width:0}
+.pSearch input{width:100%;margin:0;padding:9px 14px;border-radius:30px;border:1.5px solid #cfe6d6}
+.psr{position:absolute;left:0;right:0;top:100%;z-index:4;background:#fff;border-radius:14px;box-shadow:0 10px 28px #0b3d2e33;margin-top:4px;max-height:60vh;overflow:auto}
+.psr>div{padding:9px 12px;border-bottom:1px solid #e3ece7;cursor:pointer;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.psr>div:last-child{border:0}
+.psr small{display:block;color:#6b7b73;font-size:12px}
+.dupBan{background:#fff3cd;border:2px solid #f0ad00;color:#7a4b00;border-radius:14px;padding:10px 12px;margin-bottom:12px;font-weight:700}
+.pwOv{position:fixed;inset:0;background:#000a;z-index:20;display:flex;align-items:flex-start;justify-content:center;padding:16px;overflow:auto}
+.pwOv .box{margin-top:12vh}
 </style>
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
@@ -155,17 +235,19 @@ footer h4{margin:0 0 6px;color:var(--g1)}
   </div>
   <main>
     <div id="vList">
+      <div id="webWrap"></div>
       <div class="bar">
-        <input type="search" id="q" placeholder="🔎 নাম, ডাকনাম বা ফোন দিয়ে খুঁজুন" oninput="renderList()">
+        <input type="search" id="q" placeholder="🔎 নাম, ডাকনাম বা ফোন দিয়ে খুঁজুন" oninput="LISTN=100;renderList()">
         <button id="vbtn" onclick="toggleAll()">👥 কাস্টমার লিস্ট ভিউ</button>
         <button onclick="newC()">+ নতুন কাস্টমার</button>
         <button class="sec" onclick="pdf()">📄 বকেয়া তালিকা PDF</button>
+        <button class="sec" onclick="openDueFilter()">🎯 বাকি অনুযায়ী আলাদা করুন</button>
         <button class="sec" onclick="openBulk()">📨 বাল্ক SMS</button>
         <button class="sec" onclick="openSet()">⚙️ সেটিং</button>
         <button class="sec" onclick="openAdmin()">🏛️ প্রতিষ্ঠান এডমিন পরিচিতি</button>
-        <button class="red" onclick="auth.signOut()">লগআউট</button>
+        <button class="red" onclick="exitAsk(true)">লগআউট</button>
       </div>
-      <label class="chk"><input type="checkbox" id="onlyDue" onchange="renderList()"> শুধু বকেয়াদার দেখান</label>
+      <label class="chk"><input type="checkbox" id="onlyDue" onchange="LISTN=100;renderList()"> শুধু বকেয়াদার দেখান</label>
       <p id="cnt" style="color:#6b7b73"></p>
       <div id="list"></div>
     </div>
@@ -215,14 +297,106 @@ const firebaseConfig = {
 const SHOP = "মেসার্স ফুল এন্টারপ্রাইজ", OWNER = "মোঃ শামসুজ্জোহা বিপ্লব খান";
 firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth(), db = firebase.firestore();
-const DEF = "প্রিয় {নাম},\nআপনার মোট বিল: {মোট_বিল} টাকা\nএ পর্যন্ত জমা: {জমা} টাকা\nবর্তমান বকেয়া: {বাকি} টাকা\n\nদয়া করে আপনার বকেয়া বিল গুলো আগামী ডিসেম্বর মাসের মধ্যে পরিশোধ করুন।";
+/* ===== অফলাইন সাপোর্ট: ডেটা ফোনে জমা থাকে, ইন্টারনেট এলে নিজে ফায়ারবেসে আপডেট হয় ===== */
+window.NETOK = navigator.onLine; window.NOPERSIST = false;
+try { db.enablePersistence({ synchronizeTabs: true }).catch(() => { window.NOPERSIST = true; }); } catch (e) { window.NOPERSIST = true; }
+(function () {
+  /* অফলাইনে সেভ করলে সার্ভারের উত্তরের জন্য আটকে না থেকে সাথে সাথে এগোয় (লেখা ফোনে জমা থাকে) */
+  const quick = p => Promise.race([p, window.NETOK && navigator.onLine ? new Promise(r => setTimeout(r, 4000)) : Promise.resolve()]);
+  const src = o => (window.NETOK && navigator.onLine) ? o : { source: 'cache' };
+  const pd = d => { ['set', 'update', 'delete'].forEach(k => { const o = d[k].bind(d); d[k] = (...a) => quick(o(...a)); }); const g = d.get.bind(d); d.get = o => g(src(o)); return d; };
+  const _col = db.collection.bind(db);
+  db.collection = n => { const c = _col(n), _doc = c.doc.bind(c), _cg = c.get.bind(c); c.get = o => _cg(src(o)); c.doc = (...a) => pd(_doc(...a)); c.add = async d => { const ref = c.doc(); await ref.set(d); return ref; }; return c; };
+  const _bt = db.batch.bind(db);
+  db.batch = () => { const b = _bt(), oc = b.commit.bind(b); b.commit = () => quick(oc()); return b; };
+  const _rt = db.runTransaction.bind(db);
+  db.runTransaction = f => navigator.onLine ? _rt(f) : Promise.reject(new Error('offline'));
+  /* অফলাইনে গুগল ড্রাইভ/লগইনের রিকোয়েস্ট আটকে না রেখে সাথে সাথে জানায় */
+  const _f = window.fetch.bind(window);
+  window.fetch = (u, o) => (!window.NETOK && /googleapis\.com\/(drive|upload)|accounts\.google\.com/.test(String((u && u.url) || u))) ? Promise.reject(new Error('ইন্টারনেট নেই')) : _f(u, o);
+})();
+/* ===== অনলাইন/অফলাইন ব্যাজ ও অটো সিঙ্ক ===== */
+(function () {
+  const st = document.createElement('style');
+  st.textContent = '#net{position:fixed;left:10px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9998;display:flex;align-items:center;gap:6px;padding:5px 12px 5px 9px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.3;color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.2);pointer-events:none;max-width:80vw;transition:background .25s}#net i{font-style:normal;font-size:12px}#net.on,#net.ok{background:rgba(27,138,58,.95)}#net.off{background:rgba(198,40,40,.96);animation:netp 2s infinite}#net.sync{background:rgba(239,108,0,.96)}@keyframes netp{50%{opacity:.75}}@media print{#net{display:none}}';
+  document.head.appendChild(st);
+  const nb = document.createElement('div'); nb.id = 'net'; document.body.appendChild(nb);
+  const M = { on: ['🟢', 'অনলাইন'], off: ['🔴', 'অফলাইন — ইন্টারনেট এলে নিজে আপডেট হবে'], sync: ['🔄', 'ডেটা আপডেট হচ্ছে…'], ok: ['✅', 'সব ডেটা আপডেট হয়েছে'] };
+  const show = k => { nb.className = k; nb.innerHTML = '<i>' + M[k][0] + '</i><span>' + (k === 'off' && window.NOPERSIST ? 'অফলাইন — এই ব্রাউজারে ডেটা জমা থাকবে না' : M[k][1]) + '</span>'; };
+  let on = navigator.onLine, busy = false; window.NETOK = on;
+  show(on ? 'on' : 'off');
+  async function ping() {
+    if (!navigator.onLine) return false;
+    try { const c = new AbortController(), t = setTimeout(() => c.abort(), 5000); await fetch('https://firestore.googleapis.com/', { mode: 'no-cors', cache: 'no-store', signal: c.signal }); clearTimeout(t); return true; } catch (e) { return false; }
+  }
+  async function check() {
+    if (busy) return; busy = true;
+    const was = on; on = await ping(); window.NETOK = on;
+    if (!on) { show('off'); busy = false; return; }
+    if (!was) {
+      show('sync');
+      try { await Promise.race([db.waitForPendingWrites(), new Promise(r => setTimeout(r, 20000))]); } catch (e) { }
+      show('ok'); setTimeout(() => { if (on && nb.className === 'ok') show('on'); }, 3000);
+    } else if (nb.className === 'off') show('on');
+    busy = false;
+  }
+  window.addEventListener('online', check);
+  window.addEventListener('offline', () => { on = false; window.NETOK = false; show('off'); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
+  setInterval(check, 10000); check();
+  if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { }));
+  if ('serviceWorker' in navigator) navigator.serviceWorker.ready.then(() => { try { if (!localStorage.getItem('offReady')) { localStorage.setItem('offReady', '1'); setTimeout(() => { if (typeof toast === 'function') toast('✅ অফলাইনে চলার জন্য প্রস্তুত'); }, 2500); } } catch (e) { } }).catch(() => { });
+})();
+const OLD_DEF = "প্রিয় {নাম},\nআপনার মোট বিল: {মোট_বিল} টাকা\nএ পর্যন্ত জমা: {জমা} টাকা\nবর্তমান বকেয়া: {বাকি} টাকা\n\nদয়া করে আপনার বকেয়া বিল গুলো আগামী ডিসেম্বর মাসের মধ্যে পরিশোধ করুন।";
+const DEF = "প্রিয় {নাম},\nআপনার বিলের বিবরণ:\n{বিলের_বিবরণ}\n\nমোট জমা: {জমা} টাকা\nবর্তমান বকেয়া: {বাকি} টাকা\n\nদয়া করে আপনার বকেয়া বিল গুলো আগামী ডিসেম্বর মাসের মধ্যে পরিশোধ করুন।";
 let C = [], BQ = null, TPL = (() => { try { return localStorage.getItem('tpl'); } catch (e) {} })() || DEF;
-const fill = (c, t = TPL) => t.split('{নাম}').join(c.name).split('{মোট_বিল}').join(num(sum(c, 'due'))).split('{জমা}').join(num(sum(c, 'paid'))).split('{বাকি}').join(num(bal(c))) + `\n\n${SHOP}\nপরিচালক: ${OWNER}`;
-function loadSet() { db.collection('settings').doc('sms').onSnapshot(d => { if (d.exists && d.data().tpl) TPL = d.data().tpl; }, () => {});
+const tplOf = t => (!t || t === OLD_DEF) ? DEF : t;
+const fill = (c, t = TPL) => {
+  t = tplOf(t); const s = dueSplit(c);
+  let body = t.split('{নাম}').join(c.name).split('{মোট_বিল}').join(num(s.hm + s.po + s.prev)).split('{জমা}').join(num(s.paid)).split('{বাকি}').join(num(s.due)).split('{বিলের_বিবরণ}').join(billLines(c));
+  /* বকেয়া না থাকলে বকেয়া-সংক্রান্ত লাইন (বকেয়া/পরিশোধের অনুরোধ) বাদ যাবে */
+  if (!(s.due > 0)) body = body.split('\n').filter(l => !/বকেয়া|বাকি/.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  return body + `\n\n${SHOP}\nপরিচালক: ${OWNER}`;
+};
+/* হরমোন: কত পিস × দাম, এবং কাস্টমারের বিলের বিবরণ */
+function hmGroups(c) {
+  const ms = (c.memos || []).filter(m => m.hm && !isCashM(m) && !m.ar), g = {};
+  let disc = 0;
+  ms.forEach(m => { disc += m.dAmt || 0; (m.items || []).forEach(x => { g[x.p] = (g[x.p] || 0) + (x.q || 0); }); });
+  (c.oldHm || []).filter(x => !x.moved).forEach(x => { g[x.p] = (g[x.p] || 0) + x.q; });
+  const rets = (c.entries || []).filter(x => x.t === 'hret');
+  return { rows: Object.keys(g).map(Number).sort((a, b) => a - b).map(p => ({ p, q: g[p], a: p * g[p] })), disc, rq: rets.reduce((a, x) => a + (x.q || 0), 0), ra: rets.reduce((a, x) => a + x.a, 0) };
+}
+function billLines(c) {
+  const s = dueSplit(c), g = hmGroups(c), T = n => num(n) + ' টাকা', out = [];
+  if (g.rows.length || s.hm) {
+    out.push('হরমোন:');
+    g.rows.forEach(r => out.push('  ' + num(r.q) + ' পিস × ' + num(r.p) + ' = ' + T(r.a)));
+    if (g.disc) out.push('  ছাড়: -' + T(g.disc));
+    if (g.rq || g.ra) out.push('  ফেরত: ' + num(g.rq) + ' পিস = -' + T(g.ra));
+    out.push('হরমোনের মোট বিল: ' + T(s.hm));
+  }
+  out.push('বর্তমান বছরের বিষের বিল: ' + T(s.po));
+  out.push('পূর্বের বছরের বকেয়া বিল: ' + T(s.prev));
+  out.push('সর্বমোট বিল: ' + T(s.hm + s.po + s.prev));
+  return out.join('\n');
+}
+let WEB = (() => { try { return localStorage.getItem('weburl') || ''; } catch (e) { return ''; } })();
+function webFix(u) { u = String(u || '').trim(); if (!u) return ''; return /^https?:\/\//i.test(u) ? u : 'https://' + u; }
+function renderWeb() { const w = $('webWrap'); if (!w) return; const u = webFix(WEB); w.innerHTML = u ? `<a class="webBtn" href="${esc(u)}" target="_blank" rel="noopener">🌐 ওয়েবসাইটে প্রবেশ করুন</a>` : ''; }
+let REQ = { name: true, phone: true, fn: true };
+try { const q = JSON.parse(localStorage.getItem('reqcfg') || 'null'); if (q) REQ = { name: q.name !== false, phone: q.phone !== false, fn: q.fn !== false }; } catch (e) { }
+const rq = k => REQ[k] ? RQ : '';
+function loadSet() { db.collection('settings').doc('ohm').onSnapshot(d => { const v = !(d.exists && d.data().on === false); if (v !== OHM_ON) { OHM_ON = v; try { localStorage.setItem('ohm', v ? '1' : '0'); } catch (e) {} if (C && C.length) route(true); } }, () => {});
+  db.collection('settings').doc('website').onSnapshot(d => { WEB = (d.exists && d.data().url) || ''; try { localStorage.setItem('weburl', WEB); } catch (e) {} renderWeb(); }, () => {});
+  db.collection('settings').doc('sms').onSnapshot(d => { if (d.exists && d.data().tpl) TPL = d.data().tpl; }, () => {});
+  db.collection('settings').doc('logo').onSnapshot(d => { if (d.exists) keepLogo(d.data().img); }, () => {});
   db.collection('settings').doc('memotpl').onSnapshot(d => { if (d.exists) MT = { ...DM, ...d.data() }; }, () => {});
+  db.collection('settings').doc('reqcfg').onSnapshot(d => { if (d.exists) { const q = d.data(); REQ = { name: q.name !== false, phone: q.phone !== false, fn: q.fn !== false }; try { localStorage.setItem('reqcfg', JSON.stringify(REQ)); } catch (e) { } } }, () => {});
 }
 
 const $ = id => document.getElementById(id);
+document.addEventListener('DOMContentLoaded', () => { try { renderWeb(); } catch (e) {} try { if (jpgQueue().length) { JQ_PAUSED = 'পেজ রিফ্রেশ হয়েছিল'; jpgBarUpdate(); } } catch (e) {} });
 const esc = s => String(s ?? '').replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const num = n => Number(n).toLocaleString('bn-BD');
 const bn = n => '৳ ' + num(n);
@@ -232,11 +406,123 @@ const idOf = c => c.cid ? 'BP ' + c.cid : 'BP —';
 const isCashM = m => !!m.cash || m.added === false;
 const sum = (c, t) => (c.entries || []).filter(x => x.t === t).reduce((a, x) => a + x.a, 0);
 const bal = c => alloc(c).curRem;
-const today = () => new Date().toISOString().slice(0, 10);
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 const COL = ['#e57373','#ba68c8','#7986cb','#4fc3f7','#4db6ac','#81c784','#ffb74d','#a1887f','#f06292'];
 const color = s => COL[[...String(s)].reduce((a, ch) => a + ch.charCodeAt(0), 0) % COL.length];
-const av = (c, big) => c.photo ? `<img class="av ${big ? 'big' : ''}" src="${c.photo}" alt="">` : `<div class="av ${big ? 'big' : ''}" style="background:${color(c.name)}">${esc((c.name || '?').trim().charAt(0))}</div>`;
+const av = (c, big) => c.photo ? `<img class="av ${big ? 'big' : ''}" src="${c.photo}" alt="" loading="lazy" decoding="async">` : `<div class="av ${big ? 'big' : ''}" style="background:${color(c.name)}">${esc((c.name || '?').trim().charAt(0))}</div>`;
 const curId = () => location.hash.startsWith('#c=') ? location.hash.slice(3) : null;
+
+/* ===== ডুপ্লিকেট চেক, পাসওয়ার্ড বক্স, স্টক ফেরত ===== */
+const nrm = s => eng(String(s == null ? '' : s)).replace(/\s+/g, ' ').trim().toLowerCase();
+const nph = s => { let d = eng(String(s || '')).replace(/\D/g, ''); if (d.startsWith('880')) d = d.slice(2); if (d.length === 10 && d[0] === '1') d = '0' + d; return d; };
+const keyNPF = c => [nrm(c.name), nph(c.phone), nrm(c.fn)].join('|');
+const keyFull = c => [nrm(c.name), nrm(c.address), nph(c.phone), nrm(c.fn)].join('|');
+const findDupNPF = (o, skipId) => { const k = keyNPF(o); return C.find(c => c.id !== skipId && keyNPF(c) === k); };
+const dupsOf = c => { const k = keyFull(c); return C.filter(o => o.id !== c.id && keyFull(o) === k); };
+const totDue = c => dueSplit(c).due;
+const hmTagPcs = (c, x) => {
+  if (x.t !== 'due') return '';
+  const m = (c.memos || []).find(z => 'ক্যাশ মেমো #' + num(z.no) === x.n);
+  if (!m || !(m.hm || x.hm)) return '';
+  const p = (m.items || []).filter(i => i.hm).reduce((a, i) => a + (Number(i.q) || 0), 0);
+  return p ? ' — হরমোন ' + num(p) + ' পিস' : '';
+};
+function needPw(title, sub) {
+  return new Promise(res => {
+    const ov = document.createElement('div'); ov.className = 'pwOv';
+    ov.innerHTML = `<div class="box popBox"><div class="popH" style="background:linear-gradient(90deg,#d50000,#ff5252)">🔒 পাসওয়ার্ড দিন</div>
+      <p style="text-align:center;margin:0 0 8px"><b>${esc(title)}</b>${sub ? '<br><small style="color:#6b7b73">' + esc(sub) + '</small>' : ''}</p>
+      <input type="password" autocomplete="off" placeholder="ডিলিট পাসওয়ার্ড">
+      <div class="row" style="margin-top:10px"><button class="red">নিশ্চিত করুন</button><button class="sec">বাতিল</button></div></div>`;
+    document.body.appendChild(ov);
+    const inp = ov.querySelector('input'), bt = ov.querySelectorAll('button');
+    let busy = false;
+    const done = v => { ov.remove(); res(v); };
+    bt[1].onclick = () => done(false);
+    const go = async () => {
+      if (busy) return; const pw = inp.value; if (!pw) return toast('পাসওয়ার্ড দিন');
+      if (!window.crypto || !crypto.subtle) return toast('এই ব্রাউজারে পাসওয়ার্ড যাচাই হচ্ছে না');
+      busy = true; const h = await sha256Hex(pw); busy = false;
+      if (h !== DEL_HASH) { inp.value = ''; return toast('❌ ভুল পাসওয়ার্ড'); }
+      done(true);
+    };
+    bt[0].onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') go(); };
+    setTimeout(() => inp.focus(), 80);
+  });
+}
+const upSafe = (ref, data) => ref.update(data).catch(e => { if (e.code !== 'not-found') throw e; });
+async function restoreStockOf(c) {
+  const memos = c.memos || [], nos = new Set(memos.map(m => m.no)), jobs = [];
+  CO.forEach(co => { if ((co.sold || []).some(x => nos.has(x.memo))) jobs.push(upSafe(db.collection('companies').doc(co.id), { sold: co.sold.filter(x => !nos.has(x.memo)) })); });
+  const lq = {};
+  memos.forEach(m => { const d = lqDelta(m.items || []); Object.keys(d).forEach(id => { lq[id] = lqR3((lq[id] || 0) + d[id]); }); });
+  Object.keys(lq).forEach(id => { if (lq[id]) jobs.push(upSafe(db.collection('liquid').doc(id), { sold: firebase.firestore.FieldValue.increment(-lq[id]) })); });
+  const hm = {};
+  memos.forEach(m => (m.items || []).filter(x => x.hm && x.cid).forEach(x => { hm[x.cid] = (hm[x.cid] || 0) + (Number(x.q) || 0); }));
+  (c.entries || []).filter(e => e.t === 'hret').forEach(e => { const id = e.cid || ((H.find(h => h.n === e.pn) || {}).id); if (id) hm[id] = (hm[id] || 0) - (Number(e.q) || 0); });
+  Object.keys(hm).forEach(id => { if (hm[id] > 0) jobs.push(upSafe(db.collection('hormone').doc(id), { sold: firebase.firestore.FieldValue.increment(-hm[id]) })); });
+  await Promise.all(jobs);
+}
+function pSearch() {
+  const inp = $('ps'), box = $('psr'); if (!inp || !box) return;
+  const q = inp.value.trim();
+  if (!q) { box.innerHTML = ''; return; }
+  const L = C.filter(c => mC(c, q)).slice(0, 10);
+  box.innerHTML = L.map(c => `<div onclick="pGo('${c.id}')"><span><b>${esc(c.name)}</b>${c.fn ? ' <small style="display:inline">• পিতা: ' + esc(c.fn) + '</small>' : ''}<small>📞 ${esc(c.phone)} • 📍 ${esc(c.address)}</small></span><b style="color:${totDue(c) > 0 ? 'var(--red)' : 'var(--grn)'};white-space:nowrap">${bn(totDue(c))}</b></div>`).join('') || '<div style="color:#888">কোনো কাস্টমার পাওয়া যায়নি</div>';
+}
+function pGo(id) { const i = $('ps'); if (i) i.value = ''; const b = $('psr'); if (b) b.innerHTML = ''; if (id !== curId()) location.hash = 'c=' + id; }
+let LISTN = 100;
+function dangerSound() {
+  try {
+    const A = window.AudioContext || window.webkitAudioContext;
+    if (A) {
+      const ctx = new A(), o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+      o.type = 'square'; o.connect(g); g.connect(ctx.destination);
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.25, t + 0.02);
+      for (let i = 0; i < 6; i++) o.frequency.setValueAtTime(i % 2 ? 660 : 990, t + i * 0.18);
+      g.gain.setValueAtTime(0.25, t + 1.05); g.gain.exponentialRampToValueAtTime(0.0001, t + 1.12);
+      o.start(t); o.stop(t + 1.15); setTimeout(() => { try { ctx.close(); } catch (e) {} }, 1400);
+    }
+  } catch (e) {}
+  try { navigator.vibrate && navigator.vibrate([200, 100, 200]); } catch (e) {}
+}
+function warnPop(items, focusId, title) {
+  dangerSound();
+  const ov = document.createElement('div'); ov.className = 'pwOv';
+  ov.innerHTML = `<div class="box warnBox"><div class="warnH">🚨 ${esc(title || 'সতর্কতা! তথ্য অসম্পূর্ণ')}</div>${items.map(t => `<div class="warnI"><span>❌</span><b>${esc(t)}</b></div>`).join('')}<button class="red" style="width:100%;margin-top:12px">ঠিক আছে</button></div>`;
+  document.body.appendChild(ov);
+  ov.querySelector('button').onclick = () => { stopVoice(); ov.remove(); if (focusId) { const i = $(focusId); if (i) i.focus(); } };
+  speakWarn(items, title);
+}
+/* সতর্কতা পপ-আপ আসার সাথে সাথে বাংলা কণ্ঠে কী ভুল তা বলে (নিজের কণ্ঠের ক্লিপ থাকলে সেটা, না থাকলে রোবট) */
+function speakWarn(items, title) {
+  const seq = [];
+  if (title && title !== 'সতর্কতা! তথ্য অসম্পূর্ণ') seq.push(/ডবল/.test(title) ? { k: 'w_dup' } : title.replace(/[!❗]/g, ''));
+  items.forEach(t => { t = String(t).replace(/\s+/g, ' ').trim(); const e = VCL.find(x => x[1] === t); seq.push(e ? { k: e[0] } : t); });
+  playSeq(seq);
+}
+function missCheck(v, ids) {
+  const miss = [];
+  if (REQ.name && !v.name) miss.push([ids.name, 'দয়া করে নাম এড করুন']);
+  if (!v.phone) { if (REQ.phone) miss.push([ids.phone, 'দয়া করে মোবাইল নাম্বার এড করুন']); }
+  else if (nph(v.phone).length < 10) miss.push([ids.phone, 'দয়া করে সঠিক মোবাইল নাম্বার দিন']);
+  if (REQ.fn && !v.fn) miss.push([ids.fn, 'দয়া করে পিতার নাম এড করুন']);
+  if (!v.address) miss.push([ids.addr, 'দয়া করে ঠিকানা এড করুন']);
+  return miss;
+}
+const RQ = '<span class="req">*</span>';
+function ecPhBox(name, url) {
+  return `<div id="ecPh" style="text-align:center;margin-bottom:10px">${url ? `<img src="${url}" alt="" style="width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 0 0 4px #3cb54a">` : `<div class="av big" style="margin:0 auto;background:${color(name || '?')}">${esc((name || '?').trim().charAt(0))}</div>`}
+    <div class="row" style="margin-top:8px"><label class="btnL">📷 ${url ? 'ছবি বদলান' : 'ছবি যোগ করুন'}<input type="file" accept="image/*" hidden onchange="upPhoto(this)"></label>${url ? '<button class="red" onclick="rmPhoto()">🗑 ছবি মুছুন</button>' : ''}</div></div>`;
+}
+function setEcPh(url) { const e = $('ecPh'); if (e) e.outerHTML = ecPhBox(($('ec1') && $('ec1').value) || '', url); }
+function viewPhoto() {
+  const c = curCust(); if (!c) return;
+  if (!c.photo) return toast('ছবি নেই — এডিট থেকে ছবি যোগ করুন');
+  const ov = document.createElement('div'); ov.className = 'phOv'; ov.onclick = () => ov.remove();
+  ov.innerHTML = `<div class="phBox"><img src="${c.photo}" alt=""><div class="phN">${esc(c.name)}</div><div class="phS">${idOf(c)}${c.fn ? ' • পিতা: ' + esc(c.fn) : ''}</div></div><div class="phX">✕</div>`;
+  document.body.appendChild(ov);
+}
 
 function toast(m) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); }
 
@@ -253,14 +539,20 @@ auth.onAuthStateChanged(u => {
   $('login').hidden = !!u; $('app').hidden = !u;
   if (u) loadSet(), loadProd(), loadComp(), loadHorm(), loadLiq(), loadExp(), loadAdmin(), loadCustId(), loadBackupMeta(), db.collection('customers').orderBy('name').onSnapshot(s => {
     C = s.docs.map(d => ({ id: d.id, ...d.data() }));
+    CLOADED = true; hmReconcile();
     if (CIDV2 === false) migrateCid();
-    route(true);
+    schedRoute();
     if (C.length) setTimeout(dsyncAsk, 2500);
+    installBackGuard();
   }, e => toast('ডাটা লোড হয়নি: ' + e.code));
 });
-window.onhashchange = () => route(false);
+window.onhashchange = () => { clearTimeout(RT_T); route(false); };
+let RT_T = 0;
+function schedRoute() { clearTimeout(RT_T); RT_T = setTimeout(() => route(true), 60); }
 
+let W_PRE = null;
 function doLogin() {
+  try { W_PRE = new Audio('data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA='); W_PRE.play().catch(() => { }); } catch (e) { }
   auth.signInWithEmailAndPassword($('em').value.trim(), $('pw').value)
     .catch(() => $('lerr').textContent = 'ইমেইল বা পাসওয়ার্ড ভুল');
 }
@@ -276,87 +568,110 @@ function route(refresh) {
   if (HM) document.querySelector('[data-v="sale"]').classList.remove('on');
   updHmBar();
   if (v === 'prof') { if (C.length) openProfile(id, refresh); }
-  else if (v === 'list') renderList();
+  else if (v === 'list') { renderList(); stopVoice(); }
   else if (v === 'sale') { rSel(); rPq(); rCart(); }
   else if (v === 'bill') rBill();
   else rProd();
 }
 
 let SHOWALL = false;
-function toggleAll() { SHOWALL = !SHOWALL; renderList(); }
+function toggleAll() { SHOWALL = !SHOWALL; LISTN = 100; renderList(); }
 function renderList() {
   const q = $('q').value.trim().toLowerCase(), od = $('onlyDue').checked;
-  const L = C.filter(c => (!q || mC(c, q)) && (!od || bal(c) > 0));
+  const L0 = C.filter(c => (!q || mC(c, q)) && (!od || totDue(c) > 0)), L = L0.slice(0, LISTN);
   $('vbtn').textContent = SHOWALL ? '🙈 কাস্টমার লিস্ট লুকান' : '👥 কাস্টমার লিস্ট ভিউ';
   if (!SHOWALL && !q) {
     $('cnt').textContent = '';
     $('list').innerHTML = '<p class="nt" style="text-align:center;margin:26px 0">কাস্টমারের নাম, ডাকনাম বা ফোন নাম্বার লিখে খুঁজুন,<br>অথবা "কাস্টমার লিস্ট ভিউ" বাটনে চাপুন।</p>';
     return;
   }
-  $('cnt').textContent = `মোট ${num(C.length)} জন কাস্টমার • দেখাচ্ছে ${num(L.length)} জন`;
-  if (!L.length) { $('list').innerHTML = '<p style="text-align:center;color:#888">কোনো কাস্টমার পাওয়া যায়নি</p>'; return; }
+  $('cnt').textContent = `মোট ${num(C.length)} জন কাস্টমার • দেখাচ্ছে ${num(L0.length)} জন`;
+  if (!L0.length) { $('list').innerHTML = '<p style="text-align:center;color:#888">কোনো কাস্টমার পাওয়া যায়নি</p>'; return; }
   $('list').innerHTML = SHOWALL
-    ? `<div class="pgrid">${L.map((c, i) => `<div class="pc" style="animation-delay:${Math.min(i, 12) * 40}ms" onclick="location.hash='c=${c.id}'">${av(c, 1)}<b>${esc(c.name)}</b><small>📞 ${esc(c.phone)}</small><small>📍 ${esc(c.address)}</small><div class="amt" style="color:${bal(c) > 0 ? 'var(--red)' : 'var(--grn)'}">${bn(bal(c))}</div></div>`).join('')}</div>`
+    ? `<div class="pgrid">${L.map((c, i) => `<div class="pc" style="animation-delay:${Math.min(i, 12) * 40}ms" onclick="location.hash='c=${c.id}'">${av(c, 1)}<b>${esc(c.name)}</b><small>📞 ${esc(c.phone)}</small><small>📍 ${esc(c.address)}</small><div class="amt" style="color:${totDue(c) > 0 ? 'var(--red)' : 'var(--grn)'}">${bn(totDue(c))}</div></div>`).join('')}</div>`
     : L.map((c, i) => `<div class="card" style="animation-delay:${Math.min(i, 12) * 40}ms" onclick="location.hash='c=${c.id}'">
-    ${av(c)}<div class="info"><b>${esc(c.name)}</b>${c.nk ? ` <span class="tag">${esc(c.nk)}</span>` : ''}<small>📞 ${esc(c.phone)} • 📍 ${esc(c.address)}</small></div>
-    <div class="amt" style="color:${bal(c) > 0 ? 'var(--red)' : 'var(--grn)'}">${bn(bal(c))}</div></div>`).join('');
+    ${av(c)}<div class="info"><b>${esc(c.name)}</b>${c.nk ? ` <span class="tag">${esc(c.nk)}</span>` : ''}<small>📞 ${esc(c.phone)} • 📍 ${esc(c.address)}${c.fn ? ' • পিতা: ' + esc(c.fn) : ''}</small></div>
+    <div class="amt" style="color:${totDue(c) > 0 ? 'var(--red)' : 'var(--grn)'}">${bn(totDue(c))}</div></div>`).join('');
+  if (L0.length > L.length) $('list').insertAdjacentHTML('beforeend', `<button style="width:100%;margin:8px 0" onclick="LISTN+=100;renderList()">⬇️ আরও দেখান (${num(L0.length - L.length)} জন বাকি)</button>`);
 }
 
 function openProfile(id, refresh) {
   const c = C.find(x => x.id === id);
   if (!c) { location.hash = ''; return; }
-  const keep = refresh && $('vProf').firstChild ? { d: $('ed')?.value, a: $('ea')?.value, n: $('en')?.value } : null;
+  const keep = refresh && $('vProf').firstChild ? { ps: $('ps')?.value, psf: document.activeElement === $('ps'), d: $('ed')?.value, a: $('ea')?.value, n: $('en')?.value, oq: $('ohQ')?.value, op: $('ohP')?.value } : null;
   const ents = (c.entries || []).map((x, i) => ({ ...x, i })).sort((a, b) => b.d.localeCompare(a.d) || b.i - a.i);
   $('vProf').innerHTML = `<div class="prof">
-    <button class="back" onclick="location.hash=''">← সব কাস্টমার</button>
-    <div class="pcard" style="position:relative"><label class="avl" title="ছবি তুলুন বা বাছুন">${av(c, 1)}<span class="cam">📷</span><input type="file" accept="image/*" hidden onchange="upPhoto(this)"></label><div><h2>${esc(c.name)}</h2><p>📍 ${esc(c.address)}</p><p>📞 ${esc(c.phone)}</p><span class="tag">${idOf(c)}</span>${(() => { const hi = hormInfo(c); return `<span class="tag" style="background:#ffe5e5;color:#c62828;cursor:pointer;font-weight:700" onclick="showHormPop('${c.id}')">🧪 হরমোন ${num(hi.pcs)} টি • বাকি ${bn(hi.rem)}</span>`; })()}${c.nk ? ` <span class="tag">ডাকনাম: ${esc(c.nk)}</span>` : ''}${c.photo ? `<br><a href="#c=${c.id}" onclick="rmPhoto();return false" style="font-size:13px;color:#c62828">ছবি মুছুন</a>` : ''}</div>
+    <div class="topRow"><button class="back" onclick="location.hash=''">← সব কাস্টমার</button><div class="pSearch"><input id="ps" type="search" placeholder="🔎 কাস্টমার খুঁজুন (নাম/ফোন/পিতা)" autocomplete="off" oninput="pSearch()"><div id="psr" class="psr"></div></div></div>
+    ${(() => { const d = dupsOf(c); return d.length ? `<div class="dupBan">⚠️ এই প্রোফাইলটি ডবল আছে! একই নাম, ঠিকানা, ফোন ও পিতার নামে আরও ${num(d.length)}টি প্রোফাইল আছে: ${d.map(o => `<a href="#c=${o.id}" style="color:#7a4b00">${idOf(o)}</a>`).join(', ')}</div>` : ''; })()}
+    <div class="pcard" style="position:relative"><div class="avl" title="ছবি বড় করে দেখুন" onclick="viewPhoto()">${av(c, 1)}</div><button class="sec" style="width:auto;align-self:center;padding:6px 12px;font-size:13px;margin:0 0 0 8px;flex-shrink:0" onclick="editC()">✏️ এডিট</button><div><h2>${esc(c.name)}</h2><p>📍 ${esc(c.address)}</p><p>📞 ${esc(c.phone)}</p>${c.fn ? `<p>👨 পিতা: ${esc(c.fn)}</p>` : `<p><a href="#c=${c.id}" onclick="editC();return false" style="color:#c62828;font-size:14px;font-weight:700">➕ পিতার নাম যোগ করুন</a></p>`}<span class="tag">${idOf(c)}</span><span class="tag" style="cursor:pointer;font-weight:700" onclick="speakDue('${c.id}', true)">🔊 শুনুন</span>${(() => { const hi = hormInfo(c); return `<span class="tag" style="background:#ffe5e5;color:#c62828;cursor:pointer;font-weight:700" onclick="showHormPop('${c.id}')">🧪 হরমোন ${num(hi.pcs)} টি • বাকি ${bn(hi.rem)}</span>`; })()}${c.nk ? ` <span class="tag">ডাকনাম: ${esc(c.nk)}</span>` : ''}</div>
       <div class="prevBig"><small>পূর্বের বছরের বাকি</small><span class="pvA" id="pvAmt">${bn(0)}</span><button style="width:auto;padding:5px 10px;font-size:12px" onclick="addPrevDue()">+ পূর্বের বছরের বকেয়া বিল</button></div></div>
     <div class="s3">
-      <div><span>মোট বিল</span><b>${bn(sum(c, 'due'))}</b></div>
-      <div><span>জমা</span><b style="color:var(--grn)">${bn(sum(c, 'paid'))}</b></div>
-      <div><span>বাকি</span><b style="color:var(--red)">${bn(bal(c))}</b></div>
+      <div><span>মোট বিল</span><b>${bn(dueSplit(c).hm + dueSplit(c).po + dueSplit(c).prev)}</b></div>
+      <div><span>জমা</span><b style="color:var(--grn)">${bn(dueSplit(c).paid)}</b></div>
+      <div><span>বাকি</span><b style="color:var(--red)">${bn(dueSplit(c).due)}</b></div>
     </div>
+    ${(() => { const s = dueSplit(c), g = hmGroups(c), pcs = g.rows.reduce((a, r) => a + r.q, 0) - g.rq; return `<div class="panel"><h4>🧾 বিলের বিবরণ</h4>
+      <div class="sumH"><span>🧪 হরমোনের বিল${pcs > 0 ? ' <small style="color:#6b7b73">(' + num(pcs) + ' পিস)</small>' : ''}</span><b>${bn(s.hm)}</b></div>
+      ${g.rows.map(r => `<div style="font-size:12px;color:#6b7b73;padding:0 0 3px 18px">${num(r.q)} পিস × ${bn(r.p)} = ${bn(r.a)}</div>`).join('')}
+      <div class="sumH"><span>🏭 বর্তমান বছরের বিষের বিল</span><b>${bn(s.po)}</b></div>
+      <div class="sumH"><span>📅 পূর্বের বছরের বকেয়া বিল</span><b>${bn(s.prev)}</b></div>
+      <div class="sumH" style="border:0;font-size:16px"><b>সর্বমোট বিল</b><b>${bn(s.hm + s.po + s.prev)}</b></div></div>`; })()}
+    ${oldHmPanel(c, keep)}
     <div class="panel"><h4>➕ নতুন হিসাব যোগ করুন</h4>
       <div class="row"><input id="ed" type="date" value="${keep?.d || today()}"><input id="ea" type="number" inputmode="numeric" placeholder="টাকা" value="${keep?.a || ''}"></div>
       <input id="en" placeholder="নোট (ঐচ্ছিক)" value="${esc(keep?.n || '')}">
       <div class="row"><button class="red" onclick="addE('due')">+ বকেয়া</button><button onclick="addE('paid')">+ জমা</button></div>
     </div>
-    <button style="width:100%;margin-bottom:8px" onclick="driveCustomer()">📄 এই কাস্টমারের PDF (মেমো + রশিদ) ড্রাইভে</button>
-    <button style="width:100%;margin-bottom:8px" onclick="payPrevFromProfile()">💰 পূর্বের বছরের বাকি পরিশোধ করুন</button>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px">
+      <button onclick="driveCustomer()">📄 PDF ড্রাইভে</button>
+      <button class="sec" onclick="driveCustomer('local')">💾 PDF ফোনে সেভ</button>
+      <button style="grid-column:1/-1" onclick="payPrevFromProfile()">💰 পূর্বের বছরের বাকি পরিশোধ করুন</button>
+    </div>
     <div class="panel"><h4>🧾 মেমো তালিকা (এডিট / পণ্য রিটার্ন)</h4>
       ${(c.memos || []).slice().reverse().map(m => `<div class="ent"><div class="l"><div><b>মেমো ${num(m.no)}</b> <small style="color:#6b7b73">${bd(m.date)}</small><br><small style="color:#6b7b73">${m.hm ? '🧪 হরমোন' : '🛒 বিষ'} • ${m.cash ? 'নগদ' : 'বাকি'} • ${(m.items || []).map(x => esc(x.n) + ' × ' + num(x.q)).join(', ')}</small></div></div><b>${bn(m.total)}</b><button class="sec" style="width:auto;padding:6px 10px" onclick="memoEditOpen(${m.no})">এডিট</button></div>`).join('') || '<small style="color:#888">কোনো মেমো নেই</small>'}
       <div class="row" style="margin-top:8px"><input id="mno" type="number" inputmode="numeric" placeholder="মেমো নম্বর দিয়ে খুঁজুন"><button onclick="memoEditOpen()">খুঁজুন</button></div></div>
-    <button style="width:100%;margin-bottom:8px" onclick="hormRetOpen()">↩️ হরমোন ফেরত</button>
-    <button style="width:100%;margin-bottom:8px" onclick="newMemo()">🧾 নতুন মেমো করুন</button>
-    <div class="row"><button onclick="sms()">📩 SMS পাঠান</button><button class="sec" onclick="location.href='tel:${esc(c.phone)}'">📞 কল করুন</button></div>
-    <button class="sec" style="width:100%;margin-top:8px" onclick="pdfC()">📄 এই কাস্টমারের PDF ডাউনলোড</button>
-    <button class="sec" style="width:100%;margin-top:8px" onclick="editC()">✏️ কাস্টমারের তথ্য এডিট</button>
+    <div class="acts" style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <button onclick="hormRetOpen()">↩️ হরমোন ফেরত</button><button onclick="newMemo()">🧾 নতুন মেমো করুন</button>
+      <button onclick="sendChooser()">📩 মেসেজ পাঠান</button><button onclick="location.href='tel:${esc(c.phone)}'">📞 কল করুন</button><button class="sec" onclick="setChatNums()">📱 WA/IMO আছে কিনা</button>
+      <button onclick="pdfC()">📄 PDF ডাউনলোড</button>
+    </div>
     <div class="panel" style="margin-top:12px"><h4>📒 হিসাবের তালিকা</h4>
     ${ents.map((x, k) => `<div class="ent" style="animation-delay:${Math.min(k, 10) * 35}ms"><div class="l"><span class="dot" style="background:${x.t === 'due' ? 'var(--red)' : 'var(--grn)'}"></span><div><b>${x.t === 'due' ? 'বকেয়া' : 'জমা'}</b> <small style="color:#6b7b73">${x.d} ${esc(x.n)}</small></div></div>
       <b style="color:${x.t === 'due' ? 'var(--red)' : 'var(--grn)'}">${bn(x.a)}</b><a href="#c=${c.id}" onclick="delE(${x.i});return false">✕</a></div>`).join('') || '<small style="color:#888">কোনো হিসাব নেই</small>'}
     </div>
     <div class="panel"><h4>🧾 ক্যাশ মেমো</h4>${(c.memos || []).slice().reverse().map(m => `<div class="ent" style="cursor:pointer" onclick="showMemo(C.find(x => x.id === '${c.id}').memos.find(z => z.no === ${m.no}), true)"><div class="l"><div><b>মেমো নং ${num(m.no)}</b> <small style="color:#6b7b73">${bd(m.date)}</small></div></div><b>${bn(m.total)}</b></div>`).join('') || '<small style="color:#888">কোনো মেমো নেই</small>'}</div>
-    <button class="red" style="width:100%" onclick="delC()">🗑 কাস্টমার মুছুন</button></div>`;
+    <button class="red" style="display:block;margin:14px auto 0;padding:10px 26px" onclick="delC()">🗑 কাস্টমার মুছুন</button></div>`;
+  if (keep && keep.ps) { const i = $('ps'); if (i) { i.value = keep.ps; pSearch(); if (keep.psf) { i.focus(); try { i.setSelectionRange(i.value.length, i.value.length); } catch (e) {} } } }
+  if (!refresh) { const d = dupsOf(c); if (d.length) setTimeout(() => alert('⚠️ এই প্রোফাইলটি ডবল আছে!\nএকই নাম, ঠিকানা, ফোন নাম্বার ও পিতার নামে আরও ' + num(d.length) + 'টি প্রোফাইল আছে: ' + d.map(idOf).join(', ')), 350); }
   { const pv = $('pvAmt'), v = Math.round(alloc(c).prevRem); if (pv) { if (refresh) { pv._v = v; pv.textContent = bn(v); } else countUp(pv, v); } }
-  if (!refresh) window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (!refresh) { window.scrollTo({ top: 0, behavior: 'smooth' }); speakDue(c.id); }
 }
 
 function newC() {
   $('mod').hidden = false;
   $('mod').innerHTML = `<div class="box"><h3 style="margin-top:0">👤 নতুন কাস্টমার</h3>
-    <input id="n1" placeholder="নাম"><input id="n2" type="tel" placeholder="মোবাইল নাম্বার"><input id="n3" placeholder="ঠিকানা"><input id="n4" placeholder="ডাকনাম (ঐচ্ছিক, যেমন hanif)">
+    <label class="nt">নাম ${rq('name')}</label><input id="n1" placeholder="কাস্টমারের নাম"><label class="nt">মোবাইল নাম্বার ${rq('phone')}</label><input id="n2" type="tel" placeholder="মোবাইল নাম্বার"><label class="nt">পিতার নাম ${rq('fn')}</label><input id="n5" placeholder="পিতার নাম"><label class="nt">ঠিকানা ${RQ}</label><input id="n3" placeholder="ঠিকানা"><label class="nt">ডাকনাম (ঐচ্ছিক)</label><input id="n4" placeholder="যেমন hanif">
     <div class="row"><button onclick="saveC()">সেভ করুন</button><button class="sec" onclick="$('mod').hidden=true">বাতিল</button></div>
     <hr style="border:0;border-top:1px dashed #cfd9d4;margin:14px 0">
     <h4 style="margin:0 0 6px">📂 ফাইল থেকে একসাথে কাস্টমার যোগ</h4>
-    <p class="nt">Word (.docx) বা PDF ফাইল দিন। শুধু নাম, ঠিকানা ও মোবাইল নাম্বার নেওয়া হবে। বকেয়া বা জমার টাকা বাদ যাবে। প্রতিজনের প্রোফাইল নিজে থেকেই তৈরি হবে।</p>
-    <input type="file" accept=".docx,.pdf" onchange="upCust(this)"><div id="cmsg"></div></div>`;
+    <p class="nt">Word (.docx) বা PDF ফাইল দিন। নাম, ঠিকানা ও মোবাইল নাম্বার নেওয়া হবে, বকেয়া বা জমার টাকা বাদ যাবে। সেভ করার আগে প্রতিজনের <b>${[REQ.phone && 'মোবাইল', REQ.fn && 'পিতার নাম', 'ঠিকানা'].filter(Boolean).join(', ')}</b> পূরণ করতে হবে (আবশ্যক)।</p>
+    <input type="file" accept=".docx,.pdf" onchange="upCust(this)"><p class="nt" style="margin:8px 0 2px">অথবা ছবি থেকে যোগ (ফোনে ছবি তুলে বা বেছে নিন):</p><input type="file" accept="image/*" onchange="upCustPhoto(this)"><div id="cmsg"></div></div>`;
 }
 
+let SAVING_C = false;
 async function saveC() {
-  const name = $('n1').value.trim(), phone = eng($('n2').value.trim()), address = $('n3').value.trim();
-  if (!name || !phone) return toast('নাম ও মোবাইল নাম্বার দিন');
-  const r = await db.collection('customers').add({ name, phone, address, entries: [], nk: ($("n4") ? $("n4").value.trim() : ""), created: Date.now(), cid: nextCid() });
-  $('mod').hidden = true; toast('কাস্টমার যোগ হয়েছে ✔'); location.hash = 'c=' + r.id;
+  if (SAVING_C) return;
+  let name = $('n1').value.trim(); const phone = eng($('n2').value.trim()), address = $('n3').value.trim(), fn = $('n5').value.trim();
+  { const miss = missCheck({ name, phone, fn, address }, { name: 'n1', phone: 'n2', fn: 'n5', addr: 'n3' }); if (miss.length) return warnPop(miss.map(x => x[1]), miss[0][0]); }
+  if (!name) name = 'নামহীন';
+  const d = (phone || fn) ? findDupNPF({ name, phone, fn }) : null;
+  if (d) return warnPop(['এই নাম, মোবাইল নাম্বার ও পিতার নামে প্রোফাইল আগে থেকেই আছে (' + idOf(d) + ' — ' + d.name + ')', 'নতুন প্রোফাইল তৈরি হবে না'], 'n1', 'ডবল প্রোফাইল!');
+  SAVING_C = true;
+  try {
+    const r = await db.collection('customers').add({ name, phone, fn, address, entries: [], nk: ($("n4") ? $("n4").value.trim() : ""), created: Date.now(), cid: nextCid() });
+    $('mod').hidden = true; toast('কাস্টমার যোগ হয়েছে ✔'); location.hash = 'c=' + r.id;
+  } catch (e) { toast('সেভ হয়নি: ' + (e.code || e.message)); }
+  finally { SAVING_C = false; }
 }
 
 function addPrevDue() {
@@ -369,22 +684,83 @@ function addPrevDue() {
 function payPrevFromProfile() {
   BSEL = curId(); PREFPREV = true; location.hash = 'bill';
 }
-function addE(t) {
-  const c = C.find(x => x.id === curId()), a = parseFloat($('ea').value);
+let ADDING_E = false;
+async function addE(t) {
+  if (ADDING_E) return;
+  const c0 = C.find(x => x.id === curId()), a = parseFloat(eng($('ea').value));
+  if (!c0) return;
   if (!a || a <= 0) return toast('সঠিক টাকার পরিমাণ দিন');
-  const entries = [...(c.entries || []), { d: $('ed').value || today(), t, a, n: $('en').value.trim() }];
-  db.collection('customers').doc(c.id).update({ entries }).then(() => { toast(t === 'due' ? 'বকেয়া যোগ হয়েছে ✔' : 'জমা যোগ হয়েছে ✔'); $('ea').value = ''; $('en').value = ''; });
+  ADDING_E = true;
+  try {
+    const en = { d: $('ed').value || today(), tm: nowTm(), t, a, n: $('en').value.trim() };
+    if (t === 'paid') {
+      try { en.no = await db.runTransaction(async tx => { const ref = db.collection('settings').doc('receipt'), dd = await tx.get(ref), n = (dd.exists ? dd.data().n : 0) + 1; tx.set(ref, { n }); return n; }); } catch (e) {}
+    }
+    const c = C.find(x => x.id === c0.id) || c0;
+    if (t === 'paid') en.dues = { b: duesOf(c), a: duesOf({ entries: [...(c.entries || []), en], memos: c.memos, oldHm: c.oldHm }) };
+    await db.collection('customers').doc(c.id).update({ entries: [...(c.entries || []), en] });
+    toast(t === 'due' ? 'বকেয়া যোগ হয়েছে ✔' : 'জমা যোগ হয়েছে ✔'); if ($('ea')) $('ea').value = ''; if ($('en')) $('en').value = '';
+  } catch (e) { toast('সেভ হয়নি: ' + (e.code || e.message)); }
+  finally { ADDING_E = false; }
 }
-function delE(i) {
+async function delE(i) {
+  const c0 = C.find(x => x.id === curId()); if (!c0) return;
+  const e0 = JSON.stringify((c0.entries || [])[i]);
+  if (!(await needPw('এই হিসাবটি মুছুন', c0.name))) return;
   if (!confirm('এই হিসাবটি মুছবেন?')) return;
-  const c = C.find(x => x.id === curId());
-  db.collection('customers').doc(c.id).update({ entries: c.entries.filter((_, k) => k !== i) });
+  const c = C.find(x => x.id === c0.id); if (!c) return;
+  let k = JSON.stringify((c.entries || [])[i]) === e0 ? i : (c.entries || []).findIndex(x => JSON.stringify(x) === e0);
+  if (k < 0) return toast('হিসাবটি আর নেই');
+  db.collection('customers').doc(c.id).update({ entries: c.entries.filter((_, j) => j !== k) });
 }
-function delC() {
-  if (!confirm('এই কাস্টমার ও তার সব হিসাব মুছে যাবে। নিশ্চিত?')) return;
-  db.collection('customers').doc(curId()).delete(); location.hash = ''; toast('কাস্টমার মুছে গেছে');
+async function delC() {
+  const c = curCust(); if (!c) return;
+  if (!(await needPw('🗑 কাস্টমার মুছুন', c.name))) return;
+  if (!confirm('শেষবার জিজ্ঞাসা: "' + c.name + '" ও তার সব মেমো, বিল ও হিসাব মুছে যাবে এবং তাকে বিক্রি করা পণ্য স্টকে ফেরত যাবে। নিশ্চিত?')) return;
+  try {
+    toast('মুছছে...');
+    await restoreStockOf(c);
+    await db.collection('customers').doc(c.id).delete();
+    location.hash = ''; toast('কাস্টমার মুছে গেছে, পণ্য স্টকে ফিরেছে ✔');
+  } catch (e) { toast('মুছতে পারেনি: ' + (e.code || e.message)); }
 }
 
+function intlNum(n) {
+  let d = String(n || '').replace(/\D/g, '');
+  if (d.startsWith('880')) return d;
+  if (d.startsWith('0')) d = d.slice(1);
+  return '880' + d;
+}
+function curCust() { return C.find(x => x.id === curId()); }
+function waSend(c) {
+  c = c || curCust(); if (!c) return;
+  window.open('https://wa.me/' + intlNum(c.phone) + '?text=' + encodeURIComponent(fill(c)), '_blank');
+}
+function imoSend(c) {
+  c = c || curCust(); if (!c) return;
+  const text = fill(c);
+  navigator.clipboard.writeText(text).then(() => { toast('মেসেজ কপি হয়েছে। IMO-তে পেস্ট করে পাঠান'); location.href = 'imo://'; },
+    () => toast('কপি করা যায়নি'));
+}
+function sendChooser() {
+  const c = curCust(); if (!c) return;
+  const hasWa = !!c.wa, hasImo = !!c.imo;
+  const btn = (label, fn) => `<button style="width:100%;margin-top:8px" onclick="${fn}">${label}</button>`;
+  let html = `<div class="panel"><h3>📩 কিভাবে পাঠাবেন?</h3>`;
+  html += btn('📩 SIM দিয়ে SMS', 'sms();$(\'mod\').hidden=true');
+  if (hasWa) html += btn('💬 WhatsApp', 'waSend(curCust());$(\'mod\').hidden=true');
+  if (hasImo) html += btn('🟢 IMO', 'imoSend(curCust());$(\'mod\').hidden=true');
+  if (!hasWa && !hasImo) html += `<p style="font-size:13px;color:#b45309;margin-top:10px">এই নম্বরে WhatsApp / IMO খুঁজে পাওয়া যায়নি। শুধু SMS পাঠানো যাবে।</p>`;
+  html += `<button class="sec" style="width:100%;margin-top:8px" onclick="$('mod').hidden=true">বন্ধ</button></div>`;
+  $('mod').innerHTML = html; $('mod').hidden = false;
+}
+function setChatNums() {
+  const c = curCust(); if (!c) return;
+  const wa = confirm('এই নম্বরে WhatsApp আছে?\n(OK = হ্যাঁ, Cancel = না)');
+  const imo = confirm('এই নম্বরে IMO আছে?\n(OK = হ্যাঁ, Cancel = না)');
+  db.collection('customers').doc(c.id).update({ wa, imo })
+    .then(() => toast('সেভ হয়েছে ✔'), e => toast('সেভ হয়নি: ' + e.code));
+}
 function sms() {
   const c = C.find(x => x.id === curId());
   location.href = 'sms:' + c.phone + '?body=' + encodeURIComponent(fill(c));
@@ -394,18 +770,25 @@ function upPhoto(inp) {
   const f = inp.files[0]; if (!f) return;
   const id = curId(), r = new FileReader(), img = new Image();
   r.onload = () => { img.src = r.result; };
+  img.onerror = () => toast('ছবিটি পড়া যায়নি');
   img.onload = () => {
-    const k = Math.min(1, 320 / Math.max(img.width, img.height)), cv = document.createElement('canvas');
+    const k = Math.min(1, 480 / Math.max(img.width, img.height)), cv = document.createElement('canvas');
     cv.width = Math.round(img.width * k); cv.height = Math.round(img.height * k);
     cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
-    db.collection('customers').doc(id).update({ photo: cv.toDataURL('image/jpeg', .72) }).then(() => toast('ছবি সেভ হয়েছে ✔'));
+    const url = cv.toDataURL('image/jpeg', .72);
+    db.collection('customers').doc(id).update({ photo: url }).then(() => { toast('ছবি সেভ হয়েছে ✔'); setEcPh(url); }, e => toast('ছবি সেভ হয়নি: ' + (e.code || e.message)));
   };
-  r.readAsDataURL(f);
+  r.readAsDataURL(f); inp.value = '';
 }
-function rmPhoto() { if (confirm('ছবিটি মুছবেন?')) db.collection('customers').doc(curId()).update({ photo: firebase.firestore.FieldValue.delete() }); }
+function rmPhoto() {
+  if (!confirm('ছবিটি মুছবেন?')) return;
+  db.collection('customers').doc(curId()).update({ photo: firebase.firestore.FieldValue.delete() }).then(() => { toast('ছবি মুছে গেছে'); setEcPh(null); }, e => toast('মুছতে পারেনি: ' + (e.code || e.message)));
+}
 
 const DASH = [
   ['📩', 'openSmsSet()', 'linear-gradient(135deg,#00c6ff,#0072ff)', 'SMS'],
+  ['🖼️', 'custJpgPanel()', 'linear-gradient(135deg,#f7971e,#ffd200)', 'JPG ফোল্ডার'],
+  ['🖼️', 'openLogoSet()', 'linear-gradient(135deg,#f7971e,#c96b00)', 'লোগো (জলছাপ)'],
   ['🧾', 'openMemoSet()', 'linear-gradient(135deg,#11998e,#38ef7d)', 'ক্যাশ মেমো'],
   ['🏭', 'openCompSet()', 'linear-gradient(135deg,#f7971e,#ffd200)', 'কোম্পানি ও স্টক'],
   ['💰', 'openProfitSet()', 'linear-gradient(135deg,#43cea2,#185a9d)', 'প্রফিট'],
@@ -413,15 +796,61 @@ const DASH = [
   ['👥', 'openAct()', 'linear-gradient(135deg,#f953c6,#b91d73)', 'কাস্টমার অ্যাক্টিভিটি'],
   ['🏢', 'openExp()', 'linear-gradient(135deg,#ff416c,#ff4b2b)', 'প্রতিষ্ঠান পরিচালনা ব্যয়'],
   ['💾', 'openBackup()', 'linear-gradient(135deg,#0ba360,#3cba92)', 'ব্যাকআপ ও রিস্টোর'],
+  ['🌐', 'openWebSet()', 'linear-gradient(135deg,#00b09b,#96c93d)', 'ওয়েবসাইট লিংক'],
+  ['📜', 'openOhSet()', 'linear-gradient(135deg,#43cea2,#185a9d)', '২৬ সালের হরমোন অপশন'],
+  ['📅', 'openYearEnd()', 'linear-gradient(135deg,#8e2de2,#4a00e0)', 'বছর শেষ: বিল স্থানান্তর'],
+  ['🔐', 'openAdminAuth()', 'linear-gradient(135deg,#37474f,#78909c)', 'অ্যাডমিন অথেনটিকেশন'],
+  ['🎙', 'openVoiceSet()', 'linear-gradient(135deg,#f953c6,#b91d73)', 'আমার কণ্ঠ'],
   ['🗑️', 'openDelSet()', 'linear-gradient(135deg,#d50000,#ff5252)', 'ডিলিট']
 ];
 function openSet() {
   $('mod').hidden = false;
   $('mod').innerHTML = `<div class="box wide" data-dash="1"><h3 style="margin-top:0">⚙️ সেটিং ড্যাশবোর্ড</h3>
+    <label class="chk" style="margin:0 0 8px;font-weight:600"><input type="checkbox" ${voiceOn() ? 'checked' : ''} onchange="setVoice(this.checked)"> 🔊 প্রোফাইলে ঢুকলে বাকি কণ্ঠে পড়ে শোনান</label>
+    <div class="row" style="margin:0 0 12px">${bnVoices().length ? `<select onchange="setVoiceName(this.value)">${bnVoices().map(x => `<option value="${esc(x.name)}" ${bnVoice() && bnVoice().name === x.name ? 'selected' : ''}>${esc(x.name)} (${esc(x.lang)})</option>`).join('')}</select>` : '<small style="color:#c62828">ফোনে বাংলা কণ্ঠ পাওয়া যায়নি</small>'}<button style="flex:none;width:auto" onclick="speakSample()">▶ নমুনা শুনুন</button></div>
     <div class="dash">${DASH.map(d => `<button class="dbtn" style="background:${d[2]}" onclick="${d[1]}"><span class="dic">${d[0]}</span>${d[3]}</button>`).join('')}</div>
+     <button class="red" style="width:100%;margin-top:10px" onclick="delAsk('hisab')">🧹 সব কাস্টমারের মেমো ও রশিদ মুছুন (কাস্টমার থাকবে)</button>
     <div class="row" style="margin-top:12px"><button class="sec" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
 }
-function setTabs(a) { return `<h3 style="margin-top:0">⚙️ সেটিং</h3><div class="row"><button class="sec" onclick="openSet()">🏠 ড্যাশবোর্ড</button><button class="${a === 'sms' ? '' : 'sec'}" onclick="openSmsSet()">📩 SMS</button><button class="${a === 'memo' ? '' : 'sec'}" onclick="openMemoSet()">🧾 ক্যাশ মেমো</button><button class="${a === 'comp' ? '' : 'sec'}" onclick="openCompSet()">🏭 কোম্পানি ও স্টক</button><button class="${a === 'profit' ? '' : 'sec'}" onclick="openProfitSet()">💰 প্রফিট</button><button class="${a === 'hm' ? '' : 'sec'}" onclick="openHormSet()">🧪 হরমোন</button><button class="${a === 'lq' ? '' : 'sec'}" onclick="openLiqSet()">💧 লিকুইড</button><button class="${a === 'act' ? '' : 'sec'}" onclick="openAct()">👥 কাস্টমার অ্যাক্টিভিটি</button><button class="${a === 'exp' ? '' : 'sec'}" onclick="openExp()">🏢 ব্যয়</button><button class="${a === 'del' ? '' : 'sec'}" style="color:#d50000" onclick="openDelSet()">🗑️ ডিলিট</button></div>`; }
+const AUTH_HASH = '292670b1486adf1640a0073ece68482d8c3ddd0c7de5083a0ccd43775768b7bf';
+let AUTH_FAIL = 0, AUTH_LOCK = 0;
+function openAdminAuth() {
+  $('mod').hidden = false;
+  $('mod').innerHTML = `<div class="box">${setTabs('auth')}
+    <h4 style="margin:0 0 6px">🔐 অ্যাডমিন অথেনটিকেশন</h4>
+    <p class="nt" style="margin:0 0 8px">এই অংশে ঢুকতে অ্যাডমিন পাসওয়ার্ড দিন।</p>
+    <input id="apw" type="password" placeholder="পাসওয়ার্ড" autocomplete="off" onkeydown="if(event.key==='Enter')adminAuthGo()">
+    <div class="row" style="margin-top:10px"><button onclick="adminAuthGo()">প্রবেশ করুন</button><button class="sec" onclick="openSet()">বাতিল</button></div></div>`;
+  setTimeout(() => { const e = $('apw'); if (e) e.focus(); }, 60);
+}
+async function adminAuthGo() {
+  const pw = $('apw') ? $('apw').value : '';
+  if (!pw) return toast('পাসওয়ার্ড দিন');
+  if (Date.now() < AUTH_LOCK) return toast('অনেকবার ভুল হয়েছে, ' + num(Math.ceil((AUTH_LOCK - Date.now()) / 1000)) + ' সেকেন্ড পরে আবার চেষ্টা করুন');
+  if (!window.crypto || !crypto.subtle) return toast('এই ব্রাউজারে পাসওয়ার্ড যাচাই হচ্ছে না');
+  if (await sha256Hex(pw) !== AUTH_HASH) {
+    $('apw').value = ''; AUTH_FAIL++;
+    if (AUTH_FAIL >= 5) { AUTH_FAIL = 0; AUTH_LOCK = Date.now() + 30000; return toast('❌ ৫ বার ভুল, ৩০ সেকেন্ড অপেক্ষা করুন'); }
+    return toast('❌ ভুল পাসওয়ার্ড');
+  }
+  AUTH_FAIL = 0; openReqSet();
+}
+function openReqSet() {
+  $('mod').hidden = false;
+  const row = (k, t) => `<label class="chk" style="margin:6px 0;font-weight:600"><input type="checkbox" ${REQ[k] ? 'checked' : ''} onchange="setReq('${k}', this.checked)"> ${t}</label>`;
+  $('mod').innerHTML = `<div class="box">${setTabs('auth')}
+    <h4 style="margin:0 0 4px">🔓 অ্যাডমিন: আবশ্যক তথ্য</h4>
+    <p class="nt" style="margin:0 0 8px">টিক থাকলে নতুন কাস্টমার যোগ বা এডিটে ওই তথ্য দেওয়া আবশ্যক। টিক তুলে দিলে ওটা না দিয়েও সেভ করা যাবে।</p>
+    ${row('name', '👤 কাস্টমারের নাম আবশ্যক')}${row('fn', '👨 পিতার নাম আবশ্যক')}${row('phone', '📱 মোবাইল নাম্বার আবশ্যক')}
+    <small style="color:#6b7b73;display:block;margin:6px 0">ঠিকানা সবসময় আবশ্যক থাকবে। নাম না দিলে "নামহীন" নামে সেভ হবে।</small>
+    <div class="row" style="margin-top:10px"><button class="sec" onclick="openSet()">← ড্যাশবোর্ড</button></div></div>`;
+}
+function setReq(k, on) {
+  REQ[k] = !!on;
+  try { localStorage.setItem('reqcfg', JSON.stringify(REQ)); } catch (e) { }
+  db.collection('settings').doc('reqcfg').set(REQ).then(() => toast(on ? '✔ এখন আবশ্যক' : '✔ এখন আবশ্যক নয় (সব ডিভাইসে)'), () => toast('শুধু এই ডিভাইসে সেভ হয়েছে (Firestore Rules আপডেট করুন)'));
+}
+function setTabs(a) { return `<div class="setHead"><button class="sec" onclick="openSet()">← ড্যাশবোর্ড</button><h3>⚙️ সেটিং</h3></div>`; }
 
 /* ===== বিষ + লিকুইড + হরমোন একত্রে লাভ-ক্ষতি ===== */
 function extraTot() { const h = hmTotals(), l = lqTotals(); return { add: Math.round(h.add + l.add), sold: Math.round(h.sold + l.sold), pf: Math.round(h.pf + l.pf) }; }
@@ -455,12 +884,36 @@ function openProfitSet() {
     </div>
     <div class="row"><button class="sec" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
 }
+function openWebSet() {
+  $('mod').hidden = false;
+  $('mod').innerHTML = `<div class="box">${setTabs('web')}
+    <p style="margin:0 0 6px;color:#5b6b63;font-size:14px">আপনার প্রতিষ্ঠানের ওয়েবসাইটের লিংক দিন। সেভ করলে মেইন পেজে "ওয়েবসাইটে প্রবেশ করুন" বাটন দেখা যাবে।</p>
+    <input id="webUrl" type="url" inputmode="url" placeholder="https://example.com" value="${esc(WEB)}" oninput="webPrev()">
+    <div class="panel" style="margin:8px 0;background:#f4f8f6"><b>প্রিভিউ:</b><div id="webPrv" style="margin-top:8px"></div></div>
+    <div class="row"><button onclick="saveWeb()">সেভ করুন</button><button class="red" onclick="delWeb()">লিংক মুছুন</button><button class="sec" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
+  webPrev();
+}
+function webPrev() { const u = webFix($('webUrl').value); $('webPrv').innerHTML = u ? `<a class="webBtn" style="margin:0" href="${esc(u)}" target="_blank" rel="noopener">🌐 ওয়েবসাইটে প্রবেশ করুন</a>` : '<small style="color:#888">লিংক দিলে বাটন দেখা যাবে</small>'; }
+function saveWeb() {
+  const u = webFix($('webUrl').value);
+  if (!u) return toast('ওয়েবসাইটের লিংক লিখুন');
+  try { new URL(u); } catch (e) { return toast('লিংকটি সঠিক নয়'); }
+  WEB = u; try { localStorage.setItem('weburl', u); } catch (e) {} renderWeb();
+  db.collection('settings').doc('website').set({ url: u }).then(() => toast('ওয়েবসাইট লিংক সেভ হয়েছে ✔'), () => toast('শুধু এই ডিভাইসে সেভ হয়েছে (Firestore Rules আপডেট করুন)'));
+  $('mod').hidden = true;
+}
+function delWeb() {
+  if (!confirm('ওয়েবসাইট লিংক মুছবেন?')) return;
+  WEB = ''; try { localStorage.removeItem('weburl'); } catch (e) {} renderWeb();
+  db.collection('settings').doc('website').set({ url: '' }).then(() => toast('লিংক মুছে ফেলা হয়েছে'), () => {});
+  $('mod').hidden = true;
+}
 function openSmsSet() {
   $('mod').hidden = false;
   $('mod').innerHTML = `<div class="box">${setTabs('sms')}
     <p style="margin:0 0 6px;color:#5b6b63;font-size:14px">মেসেজ নিজের মতো লিখুন। নিচের চিহ্নে চাপলে কার্সরের জায়গায় বসবে।</p>
-    <div class="chips">${['নাম', 'মোট_বিল', 'জমা', 'বাকি'].map(k => `<button class="sec" onclick="ins('{${k}}')">{${k}}</button>`).join('')}</div>
-    <textarea id="tpl" rows="9" oninput="prev()">${esc(TPL)}</textarea>
+    <div class="chips">${['নাম', 'বিলের_বিবরণ', 'মোট_বিল', 'জমা', 'বাকি'].map(k => `<button class="sec" onclick="ins('{${k}}')">{${k}}</button>`).join('')}</div>
+    <textarea id="tpl" rows="9" oninput="prev()">${esc(tplOf(TPL))}</textarea>
     <small style="color:#5b6b63">প্রতিটি মেসেজের শেষে প্রতিষ্ঠানের নাম ও পরিচালকের নাম নিজে থেকেই যুক্ত হবে।</small>
     <div class="panel" style="margin:8px 0;background:#f4f8f6"><b>প্রিভিউ:</b><div id="prv" style="white-space:pre-wrap;margin-top:4px"></div></div>
     <div class="row"><button onclick="saveSet()">সেভ করুন</button><button class="sec" onclick="resetSet()">মূল লেখা</button><button class="sec" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
@@ -477,11 +930,11 @@ function saveSet() {
 }
 
 function openBulk() {
-  const L = C.filter(c => bal(c) > 0 && c.phone);
+  const L = C.filter(c => totDue(c) > 0 && c.phone);
   $('mod').hidden = false;
   $('mod').innerHTML = `<div class="box"><h3 style="margin-top:0">📨 বাল্ক SMS</h3>
     <label class="chk"><input type="checkbox" checked onchange="document.querySelectorAll('.bk').forEach(x=>x.checked=this.checked);bcnt()"> সব বকেয়াদার (${num(L.length)} জন)</label>
-    <div class="blist">${L.map(c => `<label class="chk bi"><input type="checkbox" class="bk" value="${c.id}" checked onchange="bcnt()"><span>${esc(c.name)}</span><b style="margin-left:auto;color:var(--red)">${bn(bal(c))}</b></label>`).join('') || '<p>কোনো বকেয়াদার নেই</p>'}</div>
+    <div class="blist">${L.map(c => `<label class="chk bi"><input type="checkbox" class="bk" value="${c.id}" checked onchange="bcnt()"><span>${esc(c.name)}</span><b style="margin-left:auto;color:var(--red)">${bn(totDue(c))}</b></label>`).join('') || '<p>কোনো বকেয়াদার নেই</p>'}</div>
     <p id="bc" style="margin:8px 0"></p>
     <div class="row"><button onclick="startBulk()">শুরু করুন</button><button class="sec" onclick="$('mod').hidden=true">বাতিল</button></div></div>`;
   bcnt();
@@ -498,7 +951,7 @@ function bulkStep() {
   if (!c) { BQ.i++; return bulkStep(); }
   $('mod').innerHTML = `<div class="box"><h3 style="margin-top:0">📨 ${num(BQ.i + 1)} / ${num(BQ.ids.length)}</h3>
     <div style="height:8px;background:#e3ece7;border-radius:8px;overflow:hidden"><div style="height:100%;width:${BQ.i / BQ.ids.length * 100}%;background:var(--g2);transition:.4s"></div></div>
-    <div class="card" style="margin-top:12px;cursor:default">${av(c)}<div class="info"><b>${esc(c.name)}</b><small>📞 ${esc(c.phone)}</small></div><div class="amt" style="color:var(--red)">${bn(bal(c))}</div></div>
+    <div class="card" style="margin-top:12px;cursor:default">${av(c)}<div class="info"><b>${esc(c.name)}</b><small>📞 ${esc(c.phone)}</small></div><div class="amt" style="color:var(--red)">${bn(totDue(c))}</div></div>
     <div class="panel" style="white-space:pre-wrap;font-size:14px">${esc(fill(c))}</div>
     <button style="width:100%" onclick="bulkSend()">📩 SMS পাঠান ও পরের জন</button>
     <div class="row"><button class="sec" onclick="BQ.i++;bulkStep()">বাদ দিন →</button><button class="red" onclick="$('mod').hidden=true">থামান</button></div></div>`;
@@ -620,7 +1073,7 @@ async function upProd(inp) {
 function rSq() {
   const q = $('sq').value.trim().toLowerCase();
   const L = q ? C.filter(c => mC(c, q)).slice(0, 8) : [];
-  $('sres').innerHTML = L.map(c => `<div class="card" onclick="pickC('${c.id}')">${av(c)}<div class="info"><b>${esc(c.name)}</b>${c.nk ? ` <span class="tag">${esc(c.nk)}</span>` : ''}<small>📞 ${esc(c.phone)} • 📍 ${esc(c.address)}</small></div><div class="amt" style="color:var(--red)">${bn(bal(c))}</div></div>`).join('') || (q ? '<p style="color:#888">কোনো কাস্টমার পাওয়া যায়নি</p>' : '');
+  $('sres').innerHTML = L.map(c => `<div class="card" onclick="pickC('${c.id}')">${av(c)}<div class="info"><b>${esc(c.name)}</b>${c.nk ? ` <span class="tag">${esc(c.nk)}</span>` : ''}<small>📞 ${esc(c.phone)} • 📍 ${esc(c.address)}${c.fn ? ' • পিতা: ' + esc(c.fn) : ''}</small></div><div class="amt" style="color:var(--red)">${bn(totDue(c))}</div></div>`).join('') || (q ? '<p style="color:#888">কোনো কাস্টমার পাওয়া যায়নি</p>' : '');
 }
 function pickC(id) { selC = id; $('sq').value = ''; $('sres').innerHTML = ''; rSel(); }
 function newMemo() {
@@ -682,11 +1135,14 @@ function showPop(title, cards) {
 }
 
 /* ===== বকেয়া বণ্টন (পরিশোধ কোথায় যাবে) ===== */
-function alloc(c) {
+const _alc = new WeakMap();
+function alloc(c) { let r = _alc.get(c); if (!r) { r = alloc0(c); _alc.set(c, r); } return r; }
+function alloc0(c) {
   const E = c.entries || [];
   const sumT = f => E.filter(f).reduce((a, x) => a + x.a, 0);
   const hmNos = new Set((c.memos || []).filter(m => m.hm).map(m => 'ক্যাশ মেমো #' + num(m.no)));
-  const dues = E.filter(x => x.t === 'due');
+  const ohT = (c.oldHm || []).filter(x => !x.moved).reduce((a, x) => a + x.q * x.p, 0);
+  const dues = E.filter(x => x.t === 'due').concat(ohT > 0 ? [{ t: 'due', a: ohT, hm: true, n: '২৬ সালের হরমোন' }] : []);
   const pdueT = sumT(x => x.t === 'pdue');
   const specCur = sumT(x => x.t === 'paid' && x.rc && !x.prev && !x.hm), specHm = sumT(x => x.t === 'paid' && x.rc && x.hm);
   const unspec = sumT(x => x.t === 'paid' && !x.rc);
@@ -708,11 +1164,20 @@ function alloc(c) {
   const hmColl = hmDue - hmRem; const hr = Math.min(sumT(x => x.t === 'hret'), Math.max(0, hmRem)); curRem -= hr; hmRem -= hr;
   return { curRem, prevRem, poRem, hmRem, hmColl, curColl: specCur + specHm + (unspec - unToPrev), prevColl: specPrev + unToPrev };
 }
+/* বাকির বিবরণ: হরমোন, বকেয়া (পূর্বের বছর), চলমান */
+function duesOf(c) { const A = alloc(c); return { h: A.hmRem, p: A.prevRem, c: A.curRem - A.hmRem }; }
+const DUE_ROWS = [['h', 'হরমোনের বাকি'], ['p', 'বকেয়া বাকি'], ['c', 'চলমান বাকি']];
+const dueSum = d => d.h + d.p + d.c;
+function memoDueHTML(d) { return '<div style="margin-top:6px;border-top:1px dashed #888;padding-top:4px">' + DUE_ROWS.map(([k, t]) => trow(t, bn(d[k]))).join('') + trow('সর্বমোট বাকি', bn(dueSum(d)), 1) + '</div>'; }
+function rcDueHTML(x) {
+  const row = (t, b, a) => `<tr><td>${t}</td><td>${bn(b)}</td><td>${bn(b - a)}</td><td>${bn(a)}</td></tr>`;
+  return `<table class="mt" style="margin-top:8px"><tr><th>বাকির বিবরণ</th><th>আগের বাকি</th><th>আদায় (-)</th><th>এখন বাকি</th></tr>${DUE_ROWS.map(([k, t]) => row(t, x.b[k], x.a[k])).join('')}${row('<b>সর্বমোট</b>', dueSum(x.b), dueSum(x.a))}</table>`;
+}
 function hormInfo(c) {
-  const hm = (c.memos || []).filter(m => m.hm), rets = (c.entries || []).filter(x => x.t === 'hret');
+  const hm = (c.memos || []).filter(m => m.hm && !m.ar), rets = (c.entries || []).filter(x => x.t === 'hret');
   return {
-    pcs: hm.reduce((a, m) => a + (m.items || []).reduce((b, x) => b + x.q, 0), 0) - rets.reduce((a, x) => a + x.q, 0),
-    gross: hm.filter(m => !isCashM(m)).reduce((a, m) => a + (m.total || 0), 0) - rets.reduce((a, x) => a + x.a, 0),
+    pcs: hm.reduce((a, m) => a + (m.items || []).reduce((b, x) => b + x.q, 0), 0) - rets.reduce((a, x) => a + x.q, 0) + (c.oldHm || []).filter(x => !x.moved).reduce((a, x) => a + x.q, 0),
+    gross: hm.filter(m => !isCashM(m)).reduce((a, m) => a + (m.total || 0), 0) - rets.reduce((a, x) => a + x.a, 0) + (c.oldHm || []).filter(x => !x.moved).reduce((a, x) => a + x.q * x.p, 0),
     rem: alloc(c).hmRem
   };
 }
@@ -760,27 +1225,29 @@ function loadScr(src) {
   });
 }
 function custStatementHTML(c) {
-  const A = alloc(c), sales = (c.memos || []).reduce((a, m) => a + (m.total || 0), 0);
+  const A = alloc(c), sales = (c.memos || []).filter(m => !m.ar).reduce((a, m) => a + (m.total || 0), 0);
   const lbl = { due: 'বাকি বিক্রয়', paid: 'জমা / বিল আদায়', ppaid: 'পূর্বের বছরের বাকি পরিশোধ', pdue: 'পূর্বের বছরের বাকি যোগ', hret: 'হরমোন ফেরত' };
   const rows = (c.entries || []).filter(x => lbl[x.t]).slice().sort((a, b) => String(a.d).localeCompare(String(b.d)));
   return `<h2 style="text-align:center;margin:0">${SHOP}</h2>
   <p style="text-align:center;margin:2px;font-size:13px">পরিচালক: ${OWNER} • ${ADDR}</p>
   <h3 style="text-align:center;margin:10px 0;border:1px solid #888;border-radius:6px;padding:4px">কাস্টমার হিসাব বিবরণী</h3>
-  <p style="font-size:15px;margin:6px 0"><b>${esc(c.name)}</b> (${idOf(c)})<br>📍 ${esc(c.address || '')}<br>📞 ${esc(c.phone || '')}</p>
+  <p style="font-size:15px;margin:6px 0"><b>${esc(c.name)}</b> (${idOf(c)})${c.fn ? '<br>👨 পিতা: ' + esc(c.fn) : ''}<br>📍 ${esc(c.address || '')}<br>📞 ${esc(c.phone || '')}${(() => { const p = hormInfo(c).pcs; return p > 0 ? '<br>🧪 হরমোন: মোট ' + num(p) + ' পিস' : ''; })()}</p>
   <table class="mt"><tr><th>মোট বিক্রয়</th><th>চলমান বাকি</th><th>পূর্বের বছরের বাকি</th><th>হরমোন বাকি</th><th>মোট আদায়</th></tr>
   <tr><td>${bn(sales)}</td><td>${bn(A.curRem)}</td><td>${bn(A.prevRem)}</td><td>${bn(A.hmRem)}</td><td>${bn(A.curColl + A.prevColl)}</td></tr></table>
   <h4 style="margin:14px 0 6px">লেনদেনের তালিকা</h4>
-  <table class="mt"><tr><th>তারিখ</th><th>বিবরণ</th><th>টাকা</th></tr>
-  ${rows.map(x => `<tr><td>${bd(x.d)}</td><td>${lbl[x.t]}${x.n ? ' — ' + esc(x.n) : ''}</td><td>${bn(x.a)}</td></tr>`).join('') || '<tr><td colspan="3">কোনো লেনদেন নেই</td></tr>'}</table>`;
+  <table class="mt"><tr><th>ক্রম</th><th>তারিখ</th><th>বিবরণ</th><th>টাকা</th></tr>
+  ${(() => { const all = (c.oldHm || []).filter(x => !x.moved).map(x => ({ d: x.d, t: '২৬ সালের হরমোন বাকি — ' + num(x.q) + ' পিস × ' + bn(x.p), a: x.q * x.p })).concat(rows.map(x => ({ d: x.d, t: lbl[x.t] + (x.n ? ' — ' + esc(x.n) : '') + hmTagPcs(c, x), a: x.a }))).sort((a, b) => String(a.d || '').localeCompare(String(b.d || ''))); return all.map((x, i) => `<tr><td>${num(i + 1)}</td><td>${bd(x.d) || '—'}</td><td>${x.t}</td><td>${bn(x.a)}</td></tr>`).join('') || '<tr><td colspan="4">কোনো লেনদেন নেই</td></tr>'; })()}</table>`;
 }
-function payReceiptHTML(c, e) {
+function payReceiptHTML(c, e) { return wm(payReceiptHTML0(c, e)); }
+function payReceiptHTML0(c, e) {
   const ph = (MT.phone || '').trim() || DM.phone;
   return `<h2 style="text-align:center;margin:0">${SHOP}</h2>
   <p style="text-align:center;margin:2px;font-size:13px">পরিচালক: ${OWNER}<br>${ADDR}<br>মোবাইল: ${esc(ph)}</p>
   <h3 style="text-align:center;margin:10px 0;border:1px solid #888;border-radius:6px;padding:4px">আদায়ের রশিদ</h3>
-  <p>তারিখ: ${bd(e.d)}${e.no ? ' • রশিদ নং: ' + num(e.no) : ''}</p>
+  <p>তারিখ: ${bd(e.d) || '—'}${tmTxt(e.tm)} • ${(() => { if (e.no) return 'রশিদ নং: ' + num(e.no); const rl = (c.entries || []).filter(x => x.t === 'paid' || x.t === 'ppaid').slice().sort((a, b) => String(a.d).localeCompare(String(b.d))); const k = rl.findIndex(x => x === e || (x.d === e.d && x.a === e.a && x.n === e.n)); return 'ক্রম নং: ' + num(k + 1); })()}</p>
   <p style="font-size:15px">কাস্টমারের নাম: <b>${esc(c.name)}</b><br>মোবাইল: ${esc(c.phone || '')}<br>ঠিকানা: ${esc(c.address || '')}</p>
   <table class="mt"><tr><th>বিবরণ</th><th>আদায় (টাকা)</th></tr><tr><td>${e.t === 'ppaid' ? 'পূর্বের বছরের বাকি পরিশোধ' : e.hm ? 'হরমোনের বাকি পরিশোধ' : 'বকেয়া বিল পরিশোধ / জমা'}${e.n ? ' — ' + esc(e.n) : ''}</td><td>${bn(e.a)}</td></tr></table>
+  ${e.dues ? rcDueHTML(e.dues) : ''}
   <div style="display:flex;justify-content:space-between;margin-top:40px;gap:10px">
     <div style="text-align:center;width:45%;border-top:1px solid #444;padding-top:4px">কাস্টমারের স্বাক্ষর</div>
     <div style="text-align:center;width:45%;height:90px;border:1px dashed #888;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px">প্রতিষ্ঠানের শীল ও স্বাক্ষর</div>
@@ -831,10 +1298,353 @@ async function driveSaveBlob(name, blob, mime, folders) {
 }
 
 
+
+
+/* ===== প্রোফাইলে বাকির টাকা কণ্ঠে পড়ে শোনানো ===== */
+const BN_W = 'শূন্য,এক,দুই,তিন,চার,পাঁচ,ছয়,সাত,আট,নয়,দশ,এগারো,বারো,তেরো,চৌদ্দ,পনেরো,ষোল,সতেরো,আঠারো,উনিশ,বিশ,একুশ,বাইশ,তেইশ,চব্বিশ,পঁচিশ,ছাব্বিশ,সাতাশ,আটাশ,ঊনত্রিশ,ত্রিশ,একত্রিশ,বত্রিশ,তেত্রিশ,চৌত্রিশ,পঁয়ত্রিশ,ছত্রিশ,সাঁইত্রিশ,আটত্রিশ,ঊনচল্লিশ,চল্লিশ,একচল্লিশ,বিয়াল্লিশ,তেতাল্লিশ,চুয়াল্লিশ,পঁয়তাল্লিশ,ছেচল্লিশ,সাতচল্লিশ,আটচল্লিশ,ঊনপঞ্চাশ,পঞ্চাশ,একান্ন,বায়ান্ন,তিপ্পান্ন,চুয়ান্ন,পঞ্চান্ন,ছাপ্পান্ন,সাতান্ন,আটান্ন,ঊনষাট,ষাট,একষট্টি,বাষট্টি,তেষট্টি,চৌষট্টি,পঁয়ষট্টি,ছেষট্টি,সাতষট্টি,আটষট্টি,ঊনসত্তর,সত্তর,একাত্তর,বাহাত্তর,তিয়াত্তর,চুয়াত্তর,পঁচাত্তর,ছিয়াত্তর,সাতাত্তর,আটাত্তর,ঊনআশি,আশি,একাশি,বিরাশি,তিরাশি,চুরাশি,পঁচাশি,ছিয়াশি,সাতাশি,অষ্টাশি,ঊননব্বই,নব্বই,একানব্বই,বিরানব্বই,তিরানব্বই,চুরানব্বই,পঁচানব্বই,ছিয়ানব্বই,সাতানব্বই,আটানব্বই,নিরানব্বই'.split(',');
+function bnWords(n) {
+  n = Math.round(Math.abs(n));
+  if (n < 100) return BN_W[n];
+  if (n < 1000) { const h = Math.floor(n / 100), r = n % 100; return BN_W[h] + 'শো' + (r ? ' ' + BN_W[r] : ''); }
+  for (const [u, nm] of [[10000000, 'কোটি'], [100000, 'লক্ষ'], [1000, 'হাজার']]) {
+    if (n >= u) { const q = Math.floor(n / u), r = n % u; return bnWords(q) + ' ' + nm + (r ? ' ' + bnWords(r) : ''); }
+  }
+}
+const voiceOn = () => localStorage.getItem('voiceOff') !== '1';
+function setVoice(on) { localStorage.setItem('voiceOff', on ? '0' : '1'); if (!on) stopVoice(); }
+function bnVoices() { return (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(x => /^bn/i.test(x.lang)); }
+function setVoiceName(n) { localStorage.setItem('voiceName', n); speakSample(); }
+function speakSample() {
+  if (!window.speechSynthesis) return toast('এই ব্রাউজারে কণ্ঠ সুবিধা নেই');
+  speechSynthesis.cancel(); const v = bnVoice();
+  if (!v) return toast('ফোনে বাংলা কণ্ঠ পাওয়া যায়নি। ফোনের Text-to-speech সেটিংসে বাংলা ভাষা যোগ করুন।');
+  const u = new SpeechSynthesisUtterance('আসসালামু আলাইকুম। আপনার মোট বাকি পাঁচ হাজার দুইশো টাকা।');
+  u.lang = v.lang; u.voice = v; u.rate = 0.88; u.pitch = 1.2; speechSynthesis.speak(u);
+}
+function bnVoice() {
+  const v = bnVoices(), saved = localStorage.getItem('voiceName');
+  if (saved) { const f = v.find(x => x.name === saved); if (f) return f; }
+  const bd = v.filter(x => /^bn[-_]BD/i.test(x.lang)), pool = bd.length ? bd : v;
+  return pool.find(x => /female|woman|মহিলা|nabanita|tanishaa/i.test(x.name)) || pool[0] || null;
+}
+function speakDue(id, manual) {
+  if (!window.speechSynthesis && !Object.keys(VURL).length) { if (manual) toast('এই ব্রাউজারে কণ্ঠ সুবিধা নেই'); return; }
+  if (!manual && !voiceOn()) return;
+  const c = C.find(x => x.id === id); if (!c) return;
+  const al = alloc(c), cur = Math.round(al.curRem), prev = Math.round(al.prevRem), hm = Math.round(al.hmRem), total = cur + prev;
+  const q = [c.name + '।'];
+  const part = (k, n) => q.push({ k }, bnWords(n), { k: 'taka' });
+  if (total <= 0) q.push({ k: 'no_due' });
+  else {
+    part('total_due', total);
+    if (cur - hm > 0) part('cur_due', cur - hm);
+    if (prev > 0) part('prev_due', prev);
+    if (hm > 0) part('hm_due', hm);
+  }
+  if (manual && window.speechSynthesis && !bnVoice() && !Object.keys(VURL).length) toast('ফোনে বাংলা কণ্ঠ পাওয়া যায়নি। ফোনের Text-to-speech সেটিংসে বাংলা ভাষা যোগ করুন।');
+  playSeq(q);
+}
+
+/* ===== নিজের কণ্ঠের ক্লিপ (সেটিং → আমার কণ্ঠ) ===== */
+const VCL = [
+  ['total_due', 'আপনার মোট বাকি'], ['taka', 'টাকা'], ['cur_due', 'চলতি বাকি'], ['prev_due', 'পূর্বের বছরের বাকি'], ['hm_due', 'হরমোনের বাকি'], ['no_due', 'আপনার কোনো বাকি নেই'],
+  ['w_name', 'দয়া করে নাম এড করুন'], ['w_phone', 'দয়া করে মোবাইল নাম্বার এড করুন'], ['w_father', 'দয়া করে পিতার নাম এড করুন'], ['w_addr', 'দয়া করে ঠিকানা এড করুন'], ['w_phone_bad', 'দয়া করে সঠিক মোবাইল নাম্বার দিন'], ['w_dup', 'ডবল প্রোফাইল']
+];
+const VCT = Object.fromEntries(VCL);
+let VURL = {}, VSITE = {}, VDB = null, VTOK = 0;
+let vAudio = new Audio(), VFIN = null;
+function vdb() {
+  return new Promise((res, rej) => {
+    if (VDB) return res(VDB);
+    try { const r = indexedDB.open('fullent-voice', 1); r.onupgradeneeded = () => r.result.createObjectStore('clips'); r.onsuccess = () => { VDB = r.result; res(VDB); }; r.onerror = () => rej(r.error); } catch (e) { rej(e); }
+  });
+}
+async function vPut(k, blob) { const d = await vdb(); return new Promise((res, rej) => { const t = d.transaction('clips', 'readwrite'); t.objectStore('clips').put(blob, k); t.oncomplete = res; t.onerror = () => rej(t.error); }); }
+async function vDel(k) { const d = await vdb(); return new Promise((res, rej) => { const t = d.transaction('clips', 'readwrite'); t.objectStore('clips').delete(k); t.oncomplete = res; t.onerror = () => rej(t.error); }); }
+async function vLoadAll() {
+  try {
+    const d = await vdb();
+    await new Promise(res => { const rq = d.transaction('clips').objectStore('clips').openCursor(); rq.onsuccess = () => { const cu = rq.result; if (cu) { if (VCT[cu.key]) VURL[cu.key] = URL.createObjectURL(cu.value); cu.continue(); } else res(); }; rq.onerror = () => res(); });
+  } catch (e) { }
+}
+async function vLoadSite() {
+  for (const x of VCL) {
+    try {
+      const r = await fetch('voice/' + x[0] + '.mp3', { cache: 'no-cache' });
+      if (!r.ok || !/audio|octet/i.test(r.headers.get('content-type') || '')) continue;
+      const u = URL.createObjectURL(await r.blob()); VSITE[x[0]] = u; if (!VURL[x[0]]) VURL[x[0]] = u;
+    } catch (e) { }
+  }
+}
+vLoadAll().then(vLoadSite);
+function stopVoice() { VTOK++; try { vAudio.pause(); } catch (e) { } if (VFIN) VFIN(true); if (window.speechSynthesis) speechSynthesis.cancel(); }
+function voicesReady() {
+  return new Promise(res => {
+    if (!window.speechSynthesis || speechSynthesis.getVoices().length) return res();
+    speechSynthesis.onvoiceschanged = () => { speechSynthesis.onvoiceschanged = null; res(); };
+    setTimeout(res, 700);
+  });
+}
+function playClip(url) {
+  return new Promise(res => {
+    try { vAudio.pause(); } catch (e) { }
+    const a = vAudio = new Audio(); let done = false, tm;
+    const fin = ok => { if (done) return; done = true; clearTimeout(tm); if (VFIN === fin) VFIN = null; res(ok); };
+    VFIN = fin; tm = setTimeout(() => fin(false), 30000);
+    a.preload = 'auto'; a.volume = 1; a.onended = () => fin(true); a.onerror = () => fin(false);
+    a.src = url;
+    try { const p = a.play(); if (p && p.catch) p.catch(() => fin(false)); } catch (e) { fin(false); }
+  });
+}
+function sayText(t) {
+  return new Promise(res => {
+    if (!window.speechSynthesis) return res();
+    const v = bnVoice(), u = new SpeechSynthesisUtterance(t);
+    u.lang = v ? v.lang : 'bn-BD'; if (v) u.voice = v; u.rate = 0.88; u.pitch = 1.2;
+    u.onend = u.onerror = () => res(); speechSynthesis.speak(u);
+    setTimeout(res, Math.max(3000, t.length * 450));
+  });
+}
+async function playSeq(items) {
+  stopVoice(); const tok = VTOK; await voicesReady(); if (tok !== VTOK) return;
+  const seq = [];
+  items.forEach(it => {
+    if (typeof it === 'object' && VURL[it.k]) seq.push({ u: VURL[it.k], f: VCT[it.k] });
+    else { const t = typeof it === 'object' ? VCT[it.k] : it, l = seq[seq.length - 1]; if (l && l.t !== undefined) l.t += ' ' + t; else seq.push({ t }); }
+  });
+  let warned = false;
+  for (const x of seq) {
+    if (tok !== VTOK) return;
+    if (x.u) {
+      const ok = await playClip(x.u);
+      if (!ok && tok === VTOK) { if (!warned) { warned = true; toast('⚠️ ক্লিপ চালানো গেল না (ফাইলের ফরম্যাট বা ফোনের মিডিয়া ভলিউম দেখুন), রোবট কণ্ঠে বলছি'); } await sayText(x.f); }
+    } else await sayText(x.t);
+  }
+}
+function vRowHTML(k) {
+  return `<div class="panel" style="margin:6px 0"><b>${esc(VCT[k])}</b><div class="row" style="margin-top:6px"><label class="btnL">📁 ফাইল বাছুন<input type="file" accept="audio/*" hidden onchange="vPick('${k}', this)"></label><button style="flex:none;width:auto" onclick="vPlay('${k}')">▶️ শুনুন</button><button class="red" style="flex:none;width:auto" onclick="vRemove('${k}')">🗑</button></div><small id="vs_${k}"></small><br><small style="color:#888">ফাইলের নাম: ${k}.mp3</small></div>`;
+}
+function vStat(k) { const e = $('vs_' + k); if (e) e.innerHTML = VURL[k] ? '<span style="color:#1b8a3a">' + (VSITE[k] && VURL[k] === VSITE[k] ? '✅ সাইটের স্থায়ী ফাইল (voice/' + k + '.mp3)' : '✅ এই ডিভাইসে নিজের কণ্ঠ আছে') + '</span>' : '<span style="color:#888">🤖 ফাইল নেই, রোবট কণ্ঠে বলবে</span>'; }
+function openVoiceSet() {
+  $('mod').hidden = false;
+  $('mod').innerHTML = `<div class="box">${setTabs('voice')}
+    <p style="margin:0 0 6px;color:#5b6b63;font-size:14px">প্রতিটি কথা পড়ে নিজের কণ্ঠে রেকর্ড করুন, তারপর পাশের "ফাইল বাছুন" চেপে সেই ফাইল দিন। ফাইল না দিলে ওই কথা রোবট কণ্ঠে বলবে। কাস্টমারের নাম ও টাকার অংক সবসময় রোবট কণ্ঠে পড়বে।</p>
+    <h4 style="margin:10px 0 2px">🔊 বাকির কথা</h4>
+    <small style="color:#5b6b63">নাম (রোবট) → আপনার মোট বাকি → টাকার অংক (রোবট) → টাকা</small>
+    ${VCL.slice(0, 6).map(x => vRowHTML(x[0])).join('')}
+    <button class="sec" style="width:100%;margin:6px 0" onclick="playSeq(['নমুনা কাস্টমার।', {k:'total_due'}, bnWords(12500), {k:'taka'}, {k:'cur_due'}, bnWords(7500), {k:'taka'}, {k:'hm_due'}, bnWords(5000), {k:'taka'}])">▶️ বাকির পুরো নমুনা শুনুন</button>
+    <h4 style="margin:14px 0 2px">⚠️ নতুন কাস্টমার সতর্কতার কথা</h4>
+    ${VCL.slice(6).map(x => vRowHTML(x[0])).join('')}
+    <div class="row" style="margin-top:12px"><button class="sec" onclick="stopVoice();$('mod').hidden=true">বন্ধ</button></div>
+    <small style="color:#888">এখান থেকে দেওয়া ক্লিপ শুধু এই ডিভাইসে জমা থাকে। সব ডিভাইসে স্থায়ী করতে ফাইলগুলো Netlify-তে index.html-এর পাশে voice ফোল্ডারে রাখুন (নাম: total_due.mp3, taka.mp3 ইত্যাদি)। ডিভাইসে দেওয়া ক্লিপ থাকলে সেটাই আগে বাজবে।</small></div>`;
+  VCL.forEach(x => vStat(x[0]));
+}
+async function vPick(k, inp) {
+  const f = inp.files && inp.files[0]; inp.value = '';
+  if (!f) return;
+  if (f.type && !/^audio\//.test(f.type) && !/\.(mp3|m4a|wav|ogg|aac|opus|webm|amr)$/i.test(f.name)) return toast('অডিও ফাইল দিন (mp3, m4a, wav)');
+  if (f.size > 3 * 1024 * 1024) return toast('ফাইল ৩ MB-এর বেশি, ছোট করে দিন');
+  try {
+    await vPut(k, f);
+    if (VURL[k]) URL.revokeObjectURL(VURL[k]);
+    VURL[k] = URL.createObjectURL(f); vStat(k); toast('✅ ক্লিপ সেভ হয়েছে'); vPlay(k);
+  } catch (e) { toast('সেভ করা গেল না — ব্রাউজারে জায়গা বা অনুমতি নেই'); }
+}
+function vPlay(k) { playSeq([{ k }]); }
+async function vRemove(k) {
+  if (!VURL[k]) return toast('এই কথার ফাইল দেওয়া নেই');
+  if (VSITE[k] && VURL[k] === VSITE[k]) return toast('এটা সাইটের স্থায়ী ফাইল, voice ফোল্ডার থেকে মুছতে হবে');
+  try { await vDel(k); URL.revokeObjectURL(VURL[k]); delete VURL[k]; if (VSITE[k]) VURL[k] = VSITE[k]; vStat(k); toast('ক্লিপ মুছে গেছে, রোবট কণ্ঠে বলবে'); } catch (e) { toast('মোছা গেল না'); }
+}
+
+
+/* ===== লগইনের পর মালিকের পরিচিতি ও সূরা ফাতিহা ===== */
+const FATIHA = [
+  ['بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ', 1], ['ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ', 2],
+  ['ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ', 3], ['مَـٰلِكِ يَوْمِ ٱلدِّينِ', 4],
+  ['إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ', 5], ['ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ', 6],
+  ['صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ', 7]
+];
+let WELCOME_DONE = false, W_AUDIO = null;
+function closeWelcome() {
+  if (W_AUDIO) { try { W_AUDIO.pause(); W_AUDIO.removeAttribute('src'); W_AUDIO.load(); } catch (e) { } W_AUDIO = null; }
+  const w = $('welcome'); if (w) { w.style.transition = 'opacity .35s'; w.style.opacity = 0; setTimeout(() => w.remove(), 350); }
+}
+function showWelcome() {
+  if (WELCOME_DONE || sessionStorage.getItem('welcomed')) return;
+  WELCOME_DONE = true; sessionStorage.setItem('welcomed', '1');
+  const o = (ADM && ADM.owner) || {};
+  const w = document.createElement('div'); w.id = 'welcome';
+  w.style.cssText = 'position:fixed;inset:0;z-index:500;background:linear-gradient(160deg,#06502a,#0a7a35 45%,#1fa04a);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto;animation:fade .4s both';
+  w.innerHTML = `<div style="width:100%;max-width:400px;text-align:center;color:#fff;animation:popIn .8s both">
+    <div style="font-size:30px;line-height:1.6;color:#ffe08a;text-shadow:0 2px 10px #0006" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>
+    <div style="margin:14px auto;display:block;width:100%;max-width:270px;padding:5px;border-radius:24px;background:linear-gradient(135deg,#ffe08a,#f7971e,#ffe08a);box-shadow:0 10px 30px #0006;animation:popIn .9s both">
+      ${o.photo ? `<img src="${o.photo}" style="display:block;width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:19px;background:#fff">` : `<div class="av big" style="width:100%;height:150px;border-radius:19px;margin:0;font-size:64px;background:#14a36b">${esc((o.name || 'M').charAt(0))}</div>`}
+    </div>
+    <div style="font-size:15px;opacity:.9">মেসার্স ফুল এন্টারপ্রাইজ-এ স্বাগতম</div>
+    <h2 style="margin:6px 0 2px;font-size:26px;text-shadow:0 2px 8px #0005">${esc(o.name || 'মোঃ শামসুজ্জোহা বিপ্লব খান')}</h2>
+    <div style="color:#ffe08a;font-weight:700;font-size:16px">${esc(o.title || 'ম্যানেজিং ডিরেক্টর')}</div>
+    ${o.phone ? `<div style="margin-top:6px">📞 ${esc(o.phone)}</div>` : ''}
+    <div style="margin-top:2px;opacity:.95">📍 ${esc(o.address || 'আঝইর বাজার, নাচোল, চাঁপাইনবাবগঞ্জ')}</div>
+    <div id="wAyah" dir="rtl" style="margin:16px 0 4px;min-height:70px;font-size:22px;line-height:1.7;color:#fff;transition:opacity .4s;opacity:.0">&nbsp;</div>
+    <button id="wPlay" hidden style="background:#ffe08a;color:#06502a;box-shadow:none;margin:6px 0">▶ তিলাওয়াত শুনুন</button>
+    <div><button id="wSkip" style="margin-top:12px;background:#fff;color:#06502a;font-size:16px;padding:12px 28px;border-radius:30px;box-shadow:0 6px 18px #0004">⏭ স্কিপ করে প্রবেশ করুন</button></div>
+  </div>`;
+  document.body.appendChild(w);
+  $('wSkip').onclick = closeWelcome;
+  let i = 0, usedFallback = false;
+  const au = W_AUDIO = W_PRE || new Audio(); W_PRE = null; au.preload = 'auto';
+  const show = k => { const a = $('wAyah'); if (a) { a.style.opacity = 0; setTimeout(() => { if (a) { a.textContent = FATIHA[k][0]; a.style.opacity = 1; } }, 200); } };
+  const src = k => 'https://everyayah.com/data/Alafasy_128kbps/001' + String(FATIHA[k][1]).padStart(3, '0') + '.mp3';
+  const go = () => { if (!$('welcome')) return; au.src = src(i); show(i); if (i + 1 < FATIHA.length) { const pre = new Audio(); pre.preload = 'auto'; pre.src = src(i + 1); } au.play().then(() => { $('wPlay').hidden = true; }).catch(() => { $('wPlay').hidden = false; }); };
+  au.onended = () => { if (usedFallback) return setTimeout(closeWelcome, 1500); if (++i < FATIHA.length) go(); else setTimeout(closeWelcome, 1800); };
+  au.onerror = () => { if (!usedFallback && i === 0) { usedFallback = true; au.src = 'fatiha.mp3'; au.play().catch(() => { }); } };
+  $('wPlay').onclick = () => { au.play().then(() => { $('wPlay').hidden = true; }).catch(() => { }); };
+  const kick = e => { if (e.target && e.target.id === 'wSkip') return; if (au.paused && $('welcome') && au.src) au.play().then(() => { $('wPlay').hidden = true; }).catch(() => { }); w.removeEventListener('pointerdown', kick); };
+  ['pointerdown', 'touchstart', 'keydown'].forEach(ev => w.addEventListener(ev, kick, { once: true }));
+  go();
+}
+
+/* ===== অ্যাপ থেকে প্রস্থানের আগে নিশ্চিতকরণ ===== */
+let BG_ON = false, BG_LEAVE = false;
+function exitAsk(logout) {
+  if ($('exitPop')) return;
+  const o = document.createElement('div'); o.id = 'exitPop';
+  o.style.cssText = 'position:fixed;inset:0;z-index:400;background:#0b3d2eaa;backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px';
+  o.innerHTML = `<div class="box popBox" style="margin:0;text-align:center"><div style="font-size:48px">🚪</div>
+    <h3 style="margin:6px 0;color:#0a6a2d">প্রস্থান</h3>
+    <p style="font-size:16px;margin:4px 0 14px">আপনি কি অ্যাপ থেকে প্রস্থান করতে চাইছেন?</p>
+    <div class="row"><button id="exN">না, থাকুন</button><button id="exY" class="red">হ্যাঁ, প্রস্থান</button></div></div>`;
+  document.body.appendChild(o);
+  $('exN').onclick = () => o.remove();
+  $('exY').onclick = () => { o.remove(); if (logout) auth.signOut(); else { BG_LEAVE = true; history.go(-2); setTimeout(() => { try { window.close(); } catch (e) { } }, 400); } };
+}
+function installBackGuard() {
+  if (BG_ON) return; BG_ON = true;
+  history.replaceState({ base: 1 }, '');
+  history.pushState({ guard: 1 }, '');
+  window.addEventListener('popstate', e => {
+    if (BG_LEAVE || !(e.state && e.state.base)) return;
+    history.pushState({ guard: 1 }, '');
+    const m = $('mod');
+    if (!m.hidden) { m.hidden = true; return; }
+    exitAsk(false);
+  });
+}
+
+
+/* ===== ওল্ড হরমোন অ্যাড (স্টকে প্রভাব নেই) ===== */
+let OHM_ON = (() => { try { return localStorage.getItem('ohm') !== '0'; } catch (e) { return true; } })();
+function oldHmPanel(c, keep) {
+  if (!OHM_ON) return '';
+  const L = c.oldHm || [], pend = L.filter(x => !x.moved), tot = pend.reduce((a, x) => a + x.q * x.p, 0);
+  const row = x => `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #e5eee9;${x.moved ? 'opacity:.55' : ''}">
+      <div>${num(x.q)} পিস × ${bn(x.p)} = <b>${bn(x.q * x.p)}</b><br><small style="color:#6b7b73">${bd(x.d)}${x.moved ? ' • পূর্বের বছরের বকেয়ায় চলে গেছে' : ' • মোট বিলে যোগ আছে'}</small></div>
+      ${x.moved ? '' : `<button class="red" style="width:auto;padding:4px 10px;font-size:12px" onclick="delOldHm(${x.id})">মুছুন</button>`}</div>`;
+  return `<div class="panel"><h4>📜 ২৬ সালের হরমোন অ্যাড করুন <small style="font-weight:400;color:#6b7b73">(স্টকে কোনো প্রভাব পড়বে না)</small></h4>
+    <div class="row"><input id="ohQ" type="number" inputmode="numeric" placeholder="হরমোনের সংখ্যা (পিস)" value="${keep?.oq || ''}" oninput="ohPrev()"><input id="ohP" type="number" inputmode="numeric" placeholder="প্রতি পিসের মূল্য" value="${keep?.op || ''}" oninput="ohPrev()"></div>
+    <div id="ohT" style="margin:6px 0;font-weight:700;color:#0a6a2d"></div>
+    <button style="width:100%" onclick="addOldHm()">➕ ২৬ সালের হরমোন যোগ করুন</button>
+    ${pend.length ? `<div style="margin-top:8px;font-weight:700">মোট বিলে যোগ হয়েছে: ${bn(tot)}</div>` : ''}
+    ${L.slice().reverse().map(row).join('')}</div>`;
+}
+function ohPrev() {
+  const q = parseFloat(eng($('ohQ').value || '')), p = parseFloat(eng($('ohP').value || '')), t = $('ohT');
+  if (t) t.textContent = q > 0 && p > 0 ? num(q) + ' পিস × ' + bn(p) + ' = ' + bn(q * p) : '';
+}
+function addOldHm() {
+  const c = C.find(x => x.id === curId()); if (!c) return;
+  const q = parseFloat(eng($('ohQ').value || '')), p = parseFloat(eng($('ohP').value || ''));
+  if (!(q > 0) || !(p > 0)) return toast('হরমোনের সংখ্যা ও প্রতি পিসের মূল্য লিখুন');
+  const oldHm = [...(c.oldHm || []), { id: Date.now(), d: today(), q, p }];
+  db.collection('customers').doc(c.id).update({ oldHm }).then(() => toast('২৬ সালের হরমোন যোগ হয়েছে, মোট বিলে যুক্ত ✔'), e => toast('হয়নি: ' + e.message));
+}
+async function delOldHm(id) {
+  const c0 = C.find(x => x.id === curId()); if (!c0) return;
+  if (!(await needPw('২৬ সালের হরমোন মুছুন', c0.name))) return;
+  if (!confirm('এই ২৬ সালের হরমোন মুছবেন? মোট বিল থেকেও কমে যাবে।')) return;
+  const c = C.find(x => x.id === c0.id); if (!c) return;
+  db.collection('customers').doc(c.id).update({ oldHm: (c.oldHm || []).filter(x => x.id !== id || x.moved) });
+}
+
+
+function openOhSet() {
+  $('mod').hidden = false;
+  $('mod').innerHTML = `<div class="box popBox">${setTabs('oh')}<div class="popH" style="background:linear-gradient(90deg,#8e2de2,#4a00e0,#8e2de2);background-size:200% auto">📜 ২৬ সালের হরমোন অপশন</div>
+    <p style="margin:0 0 10px;color:#5b6b63;font-size:14px;text-align:center">চালু থাকলে কাস্টমার প্রোফাইলে "২৬ সালের হরমোন অ্যাড করুন" অংশ দেখা যাবে। বন্ধ করলে অংশটি আর দেখা যাবে না, তবে আগে যোগ করা হরমোনের টাকা মোট বিলে ধরাই থাকবে।</p>
+    <label class="chk" style="justify-content:center;font-size:17px;font-weight:700"><input type="checkbox" id="ohOn" style="width:auto" ${OHM_ON ? 'checked' : ''} onchange="saveOhSet(this.checked)"> অপশন চালু</label>
+    <div class="row" style="margin-top:12px"><button class="sec" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
+}
+function saveOhSet(on) {
+  OHM_ON = on; try { localStorage.setItem('ohm', on ? '1' : '0'); } catch (e) {}
+  db.collection('settings').doc('ohm').set({ on }).then(() => toast(on ? '২৬ সালের হরমোন অপশন চালু হয়েছে' : '২৬ সালের হরমোন অপশন বন্ধ হয়েছে'), e => toast('হয়নি: ' + e.message));
+}
+
+/* ===== বছর শেষ: সব বিল পূর্বের বছরের বকেয়ায় (পাসওয়ার্ড সুরক্ষিত) ===== */
+const rnd2 = n => Math.round(n * 100) / 100;
+function yearEndCalc(c) {
+  const A = alloc(c), o = (c.oldHm || []).filter(x => !x.moved), old = o.reduce((a, x) => a + x.q * x.p, 0), pcs = o.reduce((a, x) => a + x.q, 0);
+  return { A, old, pcs, total: rnd2(A.curRem + A.prevRem), has: (c.entries || []).length > 0 || old > 0 };
+}
+function openYearEnd() {
+  let n = 0, hm = 0, po = 0, pv = 0, old = 0, pcs = 0, tot = 0;
+  C.forEach(c => { const r = yearEndCalc(c); if (!r.has) return; n++; hm += Math.max(0, r.A.hmRem); po += Math.max(0, r.A.poRem); pv += Math.max(0, r.A.prevRem); old += r.old; pcs += r.pcs; tot += r.total; });
+  const card = (t, v, bg) => `<div class="pcardC" style="background:${bg}"><span>${t}</span><b>${bn(v)}</b></div>`;
+  $('mod').hidden = false;
+  $('mod').innerHTML = `<div class="box popBox" style="max-height:92vh;overflow:auto"><div class="popH" style="background:linear-gradient(90deg,#8e2de2,#4a00e0,#8e2de2);background-size:200% auto">📅 বছর শেষ: সব বিল পূর্বের বছরের বকেয়ায়</div>
+    <p style="text-align:center;margin:0 0 4px;color:#5b6b63;font-size:14px">${num(n)} জন কাস্টমারের হিসাব স্থানান্তর হবে</p>
+    ${card('🧪 বর্তমান বছরের হরমোনের বাকি', hm, 'linear-gradient(135deg,#8e2de2,#4a00e0)')}
+    ${card('🏭 বর্তমান বছরের বিষের বাকি', po, 'linear-gradient(135deg,#ff416c,#ff4b2b)')}
+    ${card('📅 আগের পূর্বের বছরের বাকি', pv, 'linear-gradient(135deg,#f7971e,#e65100)')}
+    ${card('📜 ২৬ সালের হরমোন (' + num(pcs) + ' পিস) — হরমোনের বাকির মধ্যেই ধরা', old, 'linear-gradient(135deg,#43cea2,#185a9d)')}
+    ${card('✅ পূর্বের বছরের বকেয়া হবে মোট', tot, 'linear-gradient(135deg,#0ba360,#3cba92)')}
+    <div style="background:#fff8e1;border:1px solid #ffe082;border-radius:12px;padding:8px 12px;font-size:13px;color:#6d4c00;margin:8px 0">
+      ⚠️ • সব কাস্টমারের বর্তমান বছরের বাকি ও জমার হিসাব শূন্য থেকে শুরু হবে, মোট বাকি "পূর্বের বছরের বকেয়া বিল"-এ জমা হবে।<br>
+      • পুরোনো হিসাব কাস্টমারের ডকুমেন্টে সংরক্ষিত থাকবে এবং আগে একটি ব্যাকআপ ফাইল নিজে থেকে নামবে।<br>
+      • ২৬ সালের হরমোনের টাকাও এতে যোগ হবে। মেমো ও স্টকে কোনো পরিবর্তন হবে না।<br>
+      • কাজটি একবার হয়ে গেলে সহজে ফেরত আনা যাবে না।</div>
+    <input id="yePw" type="password" placeholder="🔒 পাসওয়ার্ড (ডিলিটের পাসওয়ার্ড)" autocomplete="off" onkeydown="if(event.key==='Enter')yearEndRun()">
+    <div class="row" style="margin-top:10px"><button id="yeGo" onclick="yearEndRun()">✅ স্থানান্তর করুন</button><button class="sec" onclick="openSet()">বাতিল</button></div></div>`;
+  setTimeout(() => { const i = $('yePw'); if (i) i.focus(); }, 100);
+}
+let YE_BUSY = false;
+async function yearEndRun() {
+  if (YE_BUSY) return;
+  const pw = $('yePw').value;
+  if (!pw) return toast('পাসওয়ার্ড দিন');
+  if (!window.crypto || !crypto.subtle) return toast('এই ব্রাউজারে পাসওয়ার্ড যাচাই হচ্ছে না');
+  if (await sha256Hex(pw) !== DEL_HASH) { $('yePw').value = ''; return toast('❌ ভুল পাসওয়ার্ড'); }
+  if (!confirm('শেষবার জিজ্ঞাসা: সব কাস্টমারের সব বিল পূর্বের বছরের বকেয়ায় স্থানান্তর করবেন?')) return;
+  YE_BUSY = true; const go = $('yeGo'); go.disabled = true; go.textContent = 'স্থানান্তর হচ্ছে...';
+  try {
+    downloadBackup();
+    const dd = today(), list = C.map(c => ({ c, r: yearEndCalc(c) })).filter(x => x.r.has);
+    for (let i = 0; i < list.length; i += 150) {
+      const b = db.batch();
+      list.slice(i, i + 150).forEach(({ c, r }) => {
+        const entries = [];
+        if (r.total > 0) entries.push({ d: dd, t: 'pdue', a: r.total, n: 'বছর শেষে পূর্বের বছরের বকেয়া' });
+        else if (r.total < 0) entries.push({ d: dd, t: 'paid', a: -r.total, n: 'অগ্রিম জমা (বছর শেষ)' });
+        b.update(db.collection('customers').doc(c.id), {
+          entries,
+          memos: (c.memos || []).map(m => m.ar ? m : { ...m, ar: true }),
+          oldHm: (c.oldHm || []).map(x => x.moved ? x : { ...x, moved: true, md: dd }),
+          arch: [...(c.arch || []), { d: dd, entries: c.entries || [] }]
+        });
+      });
+      await b.commit();
+    }
+    toast('✔ ' + num(list.length) + ' জন কাস্টমারের হিসাব পূর্বের বছরের বকেয়ায় স্থানান্তর হয়েছে');
+    $('mod').hidden = true;
+  } catch (e) { toast('হয়নি: ' + (e.code || e.message)); go.disabled = false; go.textContent = '✅ স্থানান্তর করুন'; }
+  finally { YE_BUSY = false; }
+}
+
 /* ===== ডিলিট (পাসওয়ার্ড সুরক্ষিত) ===== */
 const DEL_HASH = '58432f8a635410cabcd9b5dab8d66597da64221f392692cde6b4856f70af4740';
 const DEL_OPTS = {
   all: { t: '🗑️ সব ডিলিট', d: 'কাস্টমার, প্রোডাক্ট, কোম্পানি, হরমোন ও লিকুইড সব', cols: ['customers', 'products', 'companies', 'hormone', 'liquid'], bg: 'linear-gradient(135deg,#b71c1c,#d50000)' },
+  hisab: { t: '🧹 সব মেমো ও রশিদ মুছুন', d: 'সব কাস্টমারের মেমো, রশিদ, বাকির হিসাব ও জমা মুছবে; কাস্টমারের নাম-নম্বর থাকবে', cols: ['customers'], bg: 'linear-gradient(135deg,#b71c1c,#d50000)' },
   cust: { t: '👥 সব কাস্টমার ডিলিট', d: 'সব কাস্টমার, তাদের মেমো ও বকেয়াসহ', cols: ['customers'], bg: 'linear-gradient(135deg,#f953c6,#b91d73)' },
   prod: { t: '📦 সব প্রোডাক্ট ডিলিট', d: 'প্রোডাক্ট তালিকার সব পণ্য', cols: ['products'], bg: 'linear-gradient(135deg,#f7971e,#e65100)' }
 };
@@ -867,7 +1677,19 @@ async function delRun(k) {
   if (!confirm('শেষবার জিজ্ঞাসা: ' + o.t + ' — সত্যিই মুছবেন? এটা আর ফেরত আসবে না।')) return;
   DEL_BUSY = true; $('delGo').disabled = true; $('delGo').textContent = 'মুছছে...';
   try {
+    if (k === 'cust' || k === 'hisab') downloadBackup();
     let n = 0;
+    if (k === 'hisab') {
+      const snap = await db.collection('customers').get(), docs = snap.docs;
+      for (let i = 0; i < docs.length; i += 400) {
+        const b = db.batch();
+        docs.slice(i, i + 400).forEach(d => b.update(d.ref, { memos: [], entries: [], arch: [], oldHm: [] }));
+        await b.commit(); n += Math.min(400, docs.length - i);
+      }
+      toast('✔ ' + num(n) + ' জন কাস্টমারের মেমো ও রশিদ মুছে গেছে');
+      $('mod').hidden = true;
+      return;
+    }
     for (const col of o.cols) {
       const snap = await db.collection(col).get(), docs = snap.docs;
       for (let i = 0; i < docs.length; i += 400) {
@@ -948,20 +1770,34 @@ async function dsyncMark() {
   localStorage.setItem('dsyncDay', localDay(new Date()));
   try { await db.collection('settings').doc('dsync').set({ day: localDay(new Date()), at: Date.now() }); } catch (e) { }
 }
-async function driveSyncAll(auto) {
+async function driveSyncAll(auto, only) {
+  // only === 'local' হলে শুধু ফোন/ল্যাপটপে সেভ, গুগল ড্রাইভ ছাড়া
   if (DSYNC.run) { if (auto !== true) toast('আপলোড চলছে...'); return; }
-  if (!GDRIVE_CLIENT_ID) return toast('গুগল ক্লায়েন্ট আইডি বসানো নেই');
+  const useDrive = only !== 'local';
+  if (useDrive && !GDRIVE_CLIENT_ID) return toast('গুগল ক্লায়েন্ট আইডি বসানো নেই');
   const list = C.filter(c => dsyncItems(c).length);
   const total = list.reduce((a, c) => a + dsyncItems(c).length, 0);
-  if (!total) { await dsyncMark(); return auto === true ? null : toast('আপলোড করার মতো মেমো/রশিদ নেই'); }
+  if (!total) { if (useDrive) await dsyncMark(); return auto === true ? null : toast('সেভ করার মতো মেমো/রশিদ নেই'); }
+  const wantLocal = only === 'local' || localOn();
+  let LD = null, zip = null;
+  if (wantLocal) {
+    if (LOCAL_API) { LD = await localRoot(auto !== true); if (!LD && only === 'local') return toast('লোকাল ফোল্ডার বাছাই করা হয়নি'); }
+    else if (auto !== true) {
+      try { await loadScr(JSZIP_URL); zip = new JSZip(); } catch (e) { if (only === 'local') return toast(e.message); }
+    }
+    if (auto === true && !LD) return dsyncAlert('tonight');
+  }
   DSYNC.run = true; DSYNC.stop = false;
-  let done = 0, up = 0, skip = 0; const boxes = [];
+  let done = 0, up = 0, skip = 0, loc = 0; const boxes = [];
   try {
     await loadScr(H2C_URL);
-    let tok;
-    try { tok = auto === true ? await driveAuthSilent() : await driveAuth(); }
-    catch (e) { DSYNC.run = false; if (auto === true) return dsyncAlert('tonight'); throw e; }
-    const H = { Authorization: 'Bearer ' + tok };
+    let H = null, root = null, cust = null;
+    if (useDrive) {
+      let tok;
+      try { tok = auto === true ? await driveAuthSilent() : await driveAuth(); }
+      catch (e) { DSYNC.run = false; if (auto === true) return dsyncAlert('tonight'); throw e; }
+      H = { Authorization: 'Bearer ' + tok };
+    }
     if (auto !== true) $('mod').hidden = true;
     dsyncCap();
     for (let i = 0; i < 3; i++) {
@@ -969,27 +1805,39 @@ async function driveSyncAll(auto) {
       bx.style.cssText = 'position:fixed;left:-10000px;top:0;width:794px;background:#fff;padding:24px;color:#000;font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif';
       document.body.appendChild(bx); boxes.push(bx);
     }
-    const root = await driveFolderId(H, GDRIVE_FOLDER, null), cust = await driveFolderId(H, 'Customers', root);
+    if (useDrive) { root = await driveFolderId(H, GDRIVE_FOLDER, null); cust = await driveFolderId(H, 'Customers', root); }
     for (const c of list) {
       if (DSYNC.stop) break;
-      const fid = await driveFolderId(H, safeN(idOf(c) + ' - ' + c.name), cust), ex = await dsyncExisting(H, fid);
-      const q = dsyncItems(c).filter(it => { if (ex.has(it.name)) { skip++; done++; return false; } return true; });
+      const fname = localSafe(idOf(c) + ' - ' + c.name);
+      const fid = useDrive ? await driveFolderId(H, safeN(idOf(c) + ' - ' + c.name), cust) : null;
+      const ex = useDrive ? await dsyncExisting(H, fid) : new Set();
+      const cdir = LD ? await localCustDir(LD, c) : null;
+      const q = [];
+      for (const it of dsyncItems(c)) {
+        const nd = useDrive && !ex.has(it.name);
+        const nl = cdir ? !(await localHas(cdir, it.name)) : (zip ? (useDrive ? nd : true) : false);
+        if (!nd && !nl) { skip++; done++; } else q.push({ it, nd, nl });
+      }
       let idx = 0;
       await Promise.all(boxes.map(async bx => {
         while (!DSYNC.stop) {
-          const it = q[idx++]; if (!it) break;
+          const x = q[idx++]; if (!x) break;
           dsyncUI('<b>' + esc(c.name) + '</b> • ' + num(done) + ' / ' + num(total), done / total * 100);
-          await dsyncCreate(H, it.name, await dsyncImg(bx, it.html()), fid);
+          const blob = await dsyncImg(bx, x.it.html());
+          if (x.nd) await dsyncCreate(H, x.it.name, blob, fid);
+          if (x.nl) { if (cdir) await localWriteFile(cdir, x.it.name, blob); else zip.file('Customers/' + fname + '/' + localSafe(x.it.name), blob); loc++; }
           up++; done++;
         }
       }));
     }
-    if (!DSYNC.stop) { await dsyncMark(); const al = $('dsAlert'); if (al) al.remove(); }
-    dsyncUI((DSYNC.stop ? '⏹ থামানো হয়েছে' : '✅ ড্রাইভে আপলোড সম্পূর্ণ') + ' • নতুন ' + num(up) + 'টি, আগে ছিল ' + num(skip) + 'টি', DSYNC.stop ? done / total * 100 : 100, true);
+    if (zip && loc) { dsyncUI('ZIP ফাইল তৈরি হচ্ছে...', 99); dlBlob(await zip.generateAsync({ type: 'blob' }), 'মেমো-রশিদ-' + today() + '.zip'); }
+    if (!DSYNC.stop && useDrive) { await dsyncMark(); const al = $('dsAlert'); if (al) al.remove(); }
+    const where = (useDrive ? 'ড্রাইভ' : '') + (useDrive && (LD || zip) ? ' + ' : '') + (LD ? 'লোকাল ফোল্ডার' : zip ? 'ZIP (ডাউনলোড)' : '');
+    dsyncUI((DSYNC.stop ? '⏹ থামানো হয়েছে' : '✅ সম্পূর্ণ: ' + where) + ' • নতুন ' + num(up) + 'টি, আগে ছিল ' + num(skip) + 'টি', DSYNC.stop ? done / total * 100 : 100, true);
   } catch (e) {
     DSYNC.stop = true;
     if ($('dsCap')) dsyncUI(e.message === 'TOKEN' ? '⚠️ গুগলের অনুমতির সময় শেষ। আবার চাপুন, বাকিটা থেকে চলবে।<br>(এ পর্যন্ত নতুন ' + num(up) + 'টি)' : '⚠️ হয়নি: ' + esc(e.message) + '<br>(এ পর্যন্ত নতুন ' + num(up) + 'টি)', done / total * 100, true, true);
-    else toast('আপলোড হয়নি: ' + e.message);
+    else toast('সেভ হয়নি: ' + e.message);
   } finally { boxes.forEach(b => b.remove()); DSYNC.run = false; }
 }
 function dsyncAlert(kind) {
@@ -1002,6 +1850,7 @@ function dsyncAlert(kind) {
     <h3 style="color:#d50000;margin:6px 0">${late ? 'রেড অ্যালার্ট!' : 'আপলোডের সময় হয়েছে'}</h3>
     <p style="font-size:17px;font-weight:700;color:#d50000;margin:4px 0">তথ্য ড্রাইভে আপলোড করুন</p>
     <p style="font-size:13px;color:#555">${late ? 'গতকালের মেমো-রশিদ ড্রাইভে আপলোড হয়নি।' : 'আজকের মেমো-রশিদ এখনো ড্রাইভে তোলা হয়নি।'}</p>
+    <label class="chk" style="justify-content:center;margin:8px 0 4px;font-size:13px;font-weight:600;color:#0a6a2d"><input type="checkbox" id="dsaL" ${localOn() ? 'checked' : ''} style="width:auto" onchange="setLocalOn(this.checked)"> ড্রাইভের সাথে ${LOCAL_API ? 'এই ডিভাইসের কাস্টমার ফোল্ডারেও' : 'ফোনে ZIP আকারেও'} সেভ হবে</label>
     <button id="dsaY" style="background:#d50000">এখনই আপলোড করুন</button>
     <button id="dsaN" class="sec" style="margin-top:8px">পরে</button></div>`;
   document.body.appendChild(o);
@@ -1026,18 +1875,203 @@ function dsyncAsk() {
     DSYNC_TRIED = ld; driveSyncAll(true);
   }, 60000);
 }
-async function driveCustomer() {
+/* ===== JPG ফোল্ডার: প্রতিটি কাস্টমারের আলাদা ফোল্ডারে মেমো ও রশিদ (ল্যাপটপ: ফোল্ডারে, ফোন: ডাউনলোড) ===== */
+async function jpgRender(html) {
+  await loadScr(H2C_URL);
+  const box = document.createElement('div');
+  box.style.cssText = 'position:fixed;left:-10000px;top:0;width:794px;background:#fff;padding:24px;color:#000;font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif';
+  box.innerHTML = html; document.body.appendChild(box);
+  try {
+    const cv = await html2canvas(box, { scale: 2, backgroundColor: '#ffffff' });
+    return await new Promise(res => cv.toBlob(res, 'image/jpeg', 0.92));
+  } finally { box.remove(); }
+}
+async function custJpgList(c) {
+  const items = [{ name: 'হিসাব.jpg', html: custStatementHTML(c) }];
+  (c.memos || []).slice().sort((a, b) => a.no - b.no).forEach(m => items.push({ name: 'মেমো-' + m.no + '.jpg', html: memoHTML(m) }));
+  (c.entries || []).filter(x => x.t === 'paid' || x.t === 'ppaid').slice().sort((a, b) => String(a.d).localeCompare(String(b.d))).forEach((e, i) => items.push({ name: 'রশিদ-' + (i + 1) + '-' + String(e.d).replace(/[\/\\]/g, '-') + '.jpg', html: payReceiptHTML(c, e) }));
+  const files = [];
+  for (const it of items) files.push({ name: it.name, blob: await jpgRender(it.html) });
+  return files;
+}
+const JPG_PHONE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const jpgSafe = t => String(t).replace(/[\\\/:*?"<>|]/g, '-').replace(/\s+/g, ' ').trim();
+async function jpgRootGet(interactive) {
+  let h = null;
+  try { h = await LDB.get('jpgRoot'); } catch (e) { return null; }
+  if (!h) return null;
+  try {
+    let p = await h.queryPermission({ mode: 'readwrite' });
+    if (p !== 'granted' && interactive) p = await h.requestPermission({ mode: 'readwrite' });
+    return p === 'granted' ? h : null;
+  } catch (e) { return null; }
+}
+async function jpgPickRoot() {
+  if (JPG_PHONE || typeof window.showDirectoryPicker !== 'function') return toast('ফোল্ডার বাছাই শুধু ল্যাপটপে (Chrome/Edge) হয়। ফোনে ফাইল ডাউনলোড হবে');
+  try {
+    const h = await window.showDirectoryPicker({ mode: 'readwrite' });
+    await LDB.set('jpgRoot', h);
+    toast('ফোল্ডার বাছাই হয়েছে: ' + h.name);
+    custJpgPanel();
+  } catch (e) { if (e.name !== 'AbortError') toast('বাছাই হয়নি: ' + e.message); }
+}
+function jpgDoneSet() { try { return JSON.parse(localStorage.getItem('jpgDone') || '{}'); } catch (e) { return {}; } }
+function jpgDoneSave(obj) { try { localStorage.setItem('jpgDone', JSON.stringify(obj)); } catch (e) { } }
+async function custJpgSave(id, silent) {
+  const c = C.find(x => x.id === id); if (!c) return 0;
+  if (!silent) toast('JPG তৈরি হচ্ছে...');
+  let saved = 0, skipped = 0;
+  try {
+    const files = await custJpgList(c);
+    let root = null;
+    if (!JPG_PHONE && typeof window.showDirectoryPicker === 'function') {
+      root = await jpgRootGet(!silent);
+      if (!root) throw new Error('ফোল্ডার বাছাই করুন');
+    }
+    const folderName = jpgSafe(idOf(c) + ' - ' + c.name);
+    const dir = root ? await root.getDirectoryHandle(folderName, { create: true }) : null;
+    const done = jpgDoneSet(), key = id + '|';
+    for (const f of files) {
+      const isStatement = f.name === 'হিসাব.jpg';
+      const fname = f.name.replace(/[:*?<>|]/g, '-');
+      if (!isStatement) {
+        // মেমো/রশিদ একবার সেভ হয়ে গেলে আবার সেভ হবে না
+        let exists = false;
+        if (dir) { try { await dir.getFileHandle(fname); exists = true; } catch (e) { exists = false; } }
+        else exists = !!done[key + f.name];
+        if (exists) { skipped++; continue; }
+      }
+      if (dir) { const fh = await dir.getFileHandle(fname, { create: true }), w = await fh.createWritable(); await w.write(f.blob); await w.close(); }
+      else { dlBlob(f.blob, safeN(c.name + ' - ' + f.name)); await new Promise(r => setTimeout(r, 400)); }
+      if (!dir && !isStatement) { done[key + f.name] = 1; jpgDoneSave(done); }
+      saved++;
+    }
+    if (!silent) toast(`✔ ${saved}টি সেভ` + (skipped ? `, ${skipped}টি আগে থেকেই ছিল` : '') + (dir ? ' • ' + folderName : ''));
+  } catch (e) { if (!silent) toast('হয়নি: ' + e.message); else throw e; }
+  return saved;
+}
+let JQ_RUNNING = false, JQ_CUR = '', JQ_PAUSED = '';
+const jpgQueue = () => { try { return JSON.parse(localStorage.getItem('jpgQueue') || '[]'); } catch (e) { return []; } };
+const jpgQueueSet = q => { try { localStorage.setItem('jpgQueue', JSON.stringify(q)); } catch (e) { } };
+function jpgAdd(ids) {
+  const q = jpgQueue();
+  ids.forEach(id => { if (!q.includes(id)) q.push(id); });
+  jpgQueueSet(q); JQ_PAUSED = ''; jpgBarUpdate(); jpgRun();
+}
+function custJpgAll() { jpgAdd(C.map(c => c.id)); toast('সব কাস্টমার পটভূমিতে সেভ হবে। অন্য কাজ করতে পারবেন'); }
+async function jpgRun() {
+  if (JQ_RUNNING) return;
+  JQ_RUNNING = true; JQ_PAUSED = ''; jpgBarUpdate();
+  try {
+    let waited = 0;
+    while (!C.length && waited < 20000) { await new Promise(r => setTimeout(r, 500)); waited += 500; }
+    while (true) {
+      const q = jpgQueue(); if (!q.length) break;
+      const id = q[0], c = C.find(x => x.id === id);
+      if (!c) { jpgQueueSet(q.slice(1)); continue; }
+      JQ_CUR = c.name; jpgBarUpdate();
+      try {
+        await custJpgSave(id, true);
+        jpgQueueSet(jpgQueue().filter(x => x !== id));
+      } catch (e) {
+        JQ_PAUSED = e.message || 'থেমে গেছে'; break;   // কাজ থামবে, কিন্তু তালিকা থেকে মুছবে না
+      }
+      jpgBarUpdate();
+    }
+  } finally { JQ_RUNNING = false; JQ_CUR = ''; jpgBarUpdate(); }
+  if (!JQ_PAUSED && !jpgQueue().length) toast('✔ সব JPG সেভ শেষ হয়েছে');
+}
+function jpgBarUpdate() {
+  const box = document.getElementById('jpgStatus'); if (!box) return;   // শুধু JPG ফোল্ডার পেজে দেখাবে
+  const n = jpgQueue().length;
+  if (!n && !JQ_RUNNING) { box.innerHTML = ''; return; }
+  const txt = JQ_RUNNING ? `📁 সেভ চলছে: ${esc(JQ_CUR)} • বাকি ${n}` : `⏸ থেমে আছে • বাকি ${n}`;
+  box.innerHTML = `<div style="display:flex;gap:6px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#eef7f1;border:1px solid #bfe3cc;border-radius:10px;padding:8px 10px;font-size:13px">
+    <span>${txt}</span>
+    <span>${JQ_RUNNING ? '' : `<button onclick="jpgRun()" style="width:auto;margin:0 4px 0 0;padding:6px 10px;font-size:13px">▶ চালু</button>`}<button onclick="jpgCancel()" style="width:auto;margin:0;padding:6px 10px;font-size:13px;background:#7a1f1f">বন্ধ</button></span></div>`;
+}
+function jpgCancel() { jpgQueueSet([]); JQ_PAUSED = ''; jpgBarUpdate(); toast('JPG সেভ বন্ধ করা হয়েছে'); }
+function custJpgPanel() {
+  const L = C.slice().sort((a, b) => String(a.name).localeCompare(String(b.name)));
+  $('mod').innerHTML = `<div class="box wide"><h3 style="margin-top:0">🖼️ কাস্টমার JPG ফোল্ডার</h3>
+    <div id="jpgStatus" style="margin-bottom:8px"></div>
+    <div style="margin-bottom:10px">${JPG_PHONE ? '<p style="font-size:13px;color:#555;margin:0">ফোনে ফাইল ডাউনলোড হবে। ফোল্ডার বাছাই শুধু ল্যাপটপে।</p>' : `<button onclick="jpgPickRoot()" style="width:100%">📂 ফোল্ডার বাছাই করুন</button><p id="jpgRootName" style="font-size:13px;color:#555;margin:6px 0 0">${window.__jpgRootName ? 'বাছাই করা ফোল্ডার: ' + esc(window.__jpgRootName) : 'এখনো কোনো ফোল্ডার বাছাই করা হয়নি'}</p>`}</div>
+    <button onclick="custJpgAll()" style="width:100%;margin:6px 0 10px">📦 সব কাস্টমারের JPG একসাথে সেভ</button>
+    <p style="font-size:13px;color:#555">প্রতিটি কাস্টমারের আলাদা ফোল্ডারে মেমো ও রশিদের JPG সেভ হবে। ল্যাপটপে ফোল্ডার বাছাই করা থাকলে সেখানে, ফোনে ডাউনলোডে যাবে।</p>
+    ${L.map(c => `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #eee"><span>${esc(c.name)}</span><button onclick="jpgAdd(['${c.id}'])" style="width:auto;padding:6px 12px">📁 সেভ</button></div>`).join('') || '<p>কোনো কাস্টমার নেই</p>'}
+    <button class="sec" style="width:100%;margin-top:10px" onclick="$('mod').hidden=true">বন্ধ</button></div>`;
+  $('mod').hidden = false;
+  jpgBarUpdate();
+  if (!JPG_PHONE) { LDB.get('jpgRoot').then(h => { if (h) { window.__jpgRootName = h.name; const el = document.getElementById('jpgRootName'); if (el) el.textContent = 'বাছাই করা ফোল্ডার: ' + h.name; } }).catch(() => {}); }
+}
+async function driveCustomer(only) {
   const c = C.find(x => x.id === curId()); if (!c) return;
-  if (!GDRIVE_CLIENT_ID) return toast('গুগল ক্লায়েন্ট আইডি বসানো নেই');
+  const useDrive = only !== 'local', wantLocal = only === 'local' || localOn();
+  if (useDrive && !GDRIVE_CLIENT_ID) return toast('গুগল ক্লায়েন্ট আইডি বসানো নেই');
+  const LD = wantLocal ? await localRoot(true) : null;
+  if (only === 'local' && LOCAL_API && !LD) return toast('লোকাল ফোল্ডার বাছাই করা হয়নি');
   const name = (idOf(c) + ' - ' + c.name + ' - ' + today() + ' - হিসাব.pdf').replace(/[\/\\]/g, '-');
   try {
     toast('PDF তৈরি হচ্ছে...');
-    const blob = await memosPdfBlob(c);
-    toast('ড্রাইভে আপলোড হচ্ছে...');
-    await driveSaveBlob(name, blob, 'application/pdf', [GDRIVE_FOLDER, 'Customers']);
-    toast('ড্রাইভে সেভ হয়েছে ✔ ' + name);
+    const blob = await memosPdfBlob(c), done = [];
+    if (useDrive) { toast('ড্রাইভে আপলোড হচ্ছে...'); await driveSaveBlob(name, blob, 'application/pdf', [GDRIVE_FOLDER, 'Customers']); done.push('ড্রাইভ'); }
+    if (wantLocal) {
+      if (LD) { await localWriteFile(await localCustDir(LD, c), name, blob); done.push('লোকাল ফোল্ডার'); }
+      else { dlBlob(blob, localSafe(name)); done.push('ডাউনলোড'); }
+    }
+    toast('সেভ হয়েছে ✔ ' + done.join(' + ') + ' • ' + name);
   } catch (e) { toast('হয়নি: ' + e.message); }
 }
+
+/* ===== লোকাল (ফোন/ল্যাপটপ) সেভ: কাস্টমার ফোল্ডার অনুযায়ী ===== */
+const JSZIP_URL = 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
+const LOCAL_API = typeof window.showDirectoryPicker === 'function';
+const localOn = () => { try { return localStorage.getItem('localSave') !== '0'; } catch (e) { return true; } };
+const localSafe = t => safeN(t).replace(/[:*?<>|]/g, '-');
+const LDB = {
+  open() { return new Promise((res, rej) => { const r = indexedDB.open('mfe-local', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); },
+  async get(k) { const d = await this.open(); return new Promise((res, rej) => { const q = d.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); },
+  async set(k, v) { const d = await this.open(); return new Promise((res, rej) => { const q = d.transaction('kv', 'readwrite').objectStore('kv').put(v, k); q.onsuccess = () => res(); q.onerror = () => rej(q.error); }); }
+};
+async function localRoot(interactive, forcePick) {
+  if (!LOCAL_API) return null;
+  let h = null;
+  if (!forcePick) {
+    try { h = await LDB.get('root'); } catch (e) { }
+    if (h) {
+      try {
+        let p = await h.queryPermission({ mode: 'readwrite' });
+        if (p !== 'granted' && interactive) p = await h.requestPermission({ mode: 'readwrite' });
+        if (p === 'granted') return h;
+      } catch (e) { }
+    }
+  }
+  if (!interactive) return null;
+  try { h = await window.showDirectoryPicker({ mode: 'readwrite', id: 'mfe-memos' }); } catch (e) { return null; }
+  try { await LDB.set('root', h); } catch (e) { }
+  return h;
+}
+async function localCustDir(root, c) {
+  const cu = await root.getDirectoryHandle('Customers', { create: true });
+  return cu.getDirectoryHandle(localSafe(idOf(c) + ' - ' + c.name), { create: true });
+}
+async function localHas(dir, name) { try { await dir.getFileHandle(localSafe(name)); return true; } catch (e) { return false; } }
+async function localWriteFile(dir, name, blob) {
+  const fh = await dir.getFileHandle(localSafe(name), { create: true }), w = await fh.createWritable();
+  await w.write(blob); await w.close();
+}
+function dlBlob(blob, name) {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 20000);
+}
+async function pickLocalDir() {
+  if (!LOCAL_API) return toast('এই ব্রাউজারে ফোল্ডার বাছাই করা যায় না। ল্যাপটপে Chrome/Edge ব্যবহার করুন। ফোনে ZIP ডাউনলোড হবে।');
+  const h = await localRoot(true, true);
+  if (!h) return toast('ফোল্ডার বাছাই হয়নি');
+  toast('লোকাল ফোল্ডার ঠিক হয়েছে ✔ ' + h.name);
+  const e = $('lcName'); if (e) e.textContent = '📁 ' + h.name;
+}
+function setLocalOn(v) { try { localStorage.setItem('localSave', v ? '1' : '0'); } catch (e) { } }
 
 /* ===== ব্যাকআপ ও রিস্টোর ===== */
 // গুগল ড্রাইভে সরাসরি আপলোডের জন্য Google Cloud থেকে পাওয়া OAuth Client ID এখানে বসান
@@ -1066,12 +2100,18 @@ function openBackup() {
       <button class="dbtn" style="background:linear-gradient(135deg,#0ba360,#3cba92)" onclick="downloadBackup()"><span class="dic">⬇️</span>ফোনে ডাউনলোড</button>
       <button class="dbtn" style="background:linear-gradient(135deg,#4285f4,#1a73e8)" onclick="driveBackup()"><span class="dic">☁️</span>গুগল ড্রাইভে আপলোড</button>
       <button class="dbtn" style="background:linear-gradient(135deg,#8e2de2,#4a00e0)" onclick="driveSyncAll()"><span class="dic">📂</span>সব মেমো-রশিদ ড্রাইভে (কাস্টমার ফোল্ডারে)</button>
+      <button class="dbtn" style="background:linear-gradient(135deg,#00b09b,#0a6a2d)" onclick="driveSyncAll(false,'local')"><span class="dic">💾</span>সব মেমো-রশিদ ফোন/ল্যাপটপে (কাস্টমার ফোল্ডারে)</button>
+      <button class="dbtn" style="background:linear-gradient(135deg,#ff9966,#ff5e62)" onclick="pickLocalDir()"><span class="dic">📁</span>লোকাল ফোল্ডার বাছুন</button>
       <button class="dbtn" style="background:linear-gradient(135deg,#f7971e,#ffd200)" onclick="$('rsf').click()"><span class="dic">📥</span>রিস্টোর (নতুন তথ্য যোগ)</button>
     </div>
+    <label class="chk" style="margin:10px 0 2px;font-weight:600"><input type="checkbox" ${localOn() ? 'checked' : ''} onchange="setLocalOn(this.checked)"> ড্রাইভে আপলোডের সময় ফোন/ল্যাপটপেও সেভ হবে</label>
+    <small id="lcName" style="color:#0a6a2d">${LOCAL_API ? 'লোকাল ফোল্ডার এখনো বাছা হয়নি' : 'এই ব্রাউজারে ফোল্ডার বাছাই নেই, ZIP ডাউনলোড হবে'}</small>
     <input id="rsf" type="file" accept=".json,application/json" style="display:none" onchange="restoreBackup(this)">
     <p style="font-size:12px;color:#6b7b73">রিস্টোর শুধু যা এখন নেই তা যোগ করে। বর্তমান কোনো তথ্য মুছবে বা বদলাবে না।</p>
     <div class="row"><button class="sec" onclick="openSet()">⬅ ড্যাশবোর্ড</button></div></div>`;
+  showLocalName();
 }
+function showLocalName() { if (!LOCAL_API) return; LDB.get('root').then(h => { const e = $('lcName'); if (h && e) e.textContent = '📁 ' + h.name; }).catch(() => {}); }
 function downloadBackup() {
   const blob = new Blob([JSON.stringify(buildBackup())], { type: 'application/json' });
   const a = document.createElement('a');
@@ -1189,10 +2229,11 @@ let MQV = '';
 function meSearch() {
   MQV = $('mq').value.trim().toLowerCase();
   const r = $('mres'); if (!r) return;
-  const L = allProds().filter(x => !x.lq && !!x.hm === MEDIT.hm && mP(x, MQV)).slice(0, 300);
-  r.innerHTML = L.map(x => `<div class="card" onclick="meAddId('${x.id}')"><div class="info"><b>${esc(x.n)}</b><small>${esc(x.w || '')}${x.co ? ' • ' + esc(x.co) : ''}${x.nk ? ' • ' + esc(x.nk) : ''} • স্টক ${num(meAvail(x))}</small></div><div class="amt">${x.p ? bn(x.p) : '<small style="color:#c62828">দাম নেই</small>'}</div></div>`).join('')
+  const L = allProds().filter(x => (x.lq ? !MEDIT.hm : !!x.hm === MEDIT.hm) && mP(x, MQV)).slice(0, 300);
+  r.innerHTML = L.map(x => `<div class="card" onclick="${x.lq ? `meLq('${x.id}')` : `meAddId('${x.id}')`}"><div class="info"><b>${esc(x.n)}</b><small>${esc(x.w || '')}${x.co ? ' • ' + esc(x.co) : ''}${x.nk ? ' • ' + esc(x.nk) : ''} • স্টক ${x.lq ? num(lqR3(x.stock)) + ' লিটার' : num(meAvail(x))}</small></div><div class="amt">${x.p ? bn(x.p) : '<small style="color:#c62828">দাম নেই</small>'}</div></div>`).join('')
     || '<p style="color:#888">কোনো পণ্য পাওয়া যায়নি</p>';
 }
+function meLq(id) { lqPick(id, 'memo'); }
 function meAddId(id) {
   const src = allProds().find(z => z.id === id); if (!src) return;
   if (!src.p) return toast('এই পণ্যের বিক্রয় মূল্য সেট করুন');
@@ -1214,7 +2255,7 @@ async function meSave() {
   const c = C.find(x => x.id === MEDIT.cid), m = memoFind(c, MEDIT.no); if (!m) return;
   const items = MEDIT.items.filter(x => x.q > 0);
   const sub = items.reduce((a, x) => a + x.p * x.q, 0), dAmt = Math.round(sub * (MEDIT.dp || 0) / 100), total = sub - dAmt;
-  const memos = (c.memos || []).map(z => z.no === MEDIT.no ? { ...z, items, sub, dAmt, total } : z);
+  const memos = (c.memos || []).map(z => z.no !== MEDIT.no ? z : { ...z, items, sub, dAmt, total, ...(z.dues && z.added && !z.cash ? { dues: { ...z.dues, [z.hm ? 'h' : 'c']: z.dues[z.hm ? 'h' : 'c'] + total - z.total } } : {}) });
   let entries = (c.entries || []).slice();
   const tag = 'ক্যাশ মেমো #' + num(MEDIT.no);
   if (m.added && !m.cash) {
@@ -1250,7 +2291,8 @@ function loadAdmin() {
     const v = d.exists ? d.data() : {};
     ADM = { owner: v.owner || {}, staff: v.staff || [] };
     if ($('mod').querySelector('[data-adm]')) renderAdm();
-  }, e => toast('এডমিন তথ্য লোড হয়নি: ' + e.code));
+    showWelcome();
+  }, e => { toast('এডমিন তথ্য লোড হয়নি: ' + e.code); showWelcome(); });
 }
 function saveAdm(patch) {
   return db.collection('settings').doc('admin').set(Object.assign({ owner: ADM.owner, staff: ADM.staff }, patch), { merge: true });
@@ -1462,7 +2504,7 @@ async function hormRetSave() {
   HRROWS.forEach((x, i) => { const q = parseInt(eng($('hr' + i).value)) || 0; if (q > 0) picks.push({ ...x, q }); });
   if (!picks.length) return toast('কত পিস ফেরত হবে লিখুন');
   for (const x of picks) { const row = HRROWS.find(r => r.n === x.n); if (x.q > row.q) return toast(x.n + ': কেনা পরিমাণের বেশি ফেরত যাবে না'); }
-  const entries = [...(c.entries || []), ...picks.map(x => ({ d: today(), t: 'hret', a: x.q * x.sp, q: x.q, pn: x.n, n: 'হরমোন ফেরত: ' + x.n + ' × ' + num(x.q), hm: true }))];
+  const entries = [...(c.entries || []), ...picks.map(x => ({ d: today(), t: 'hret', a: x.q * x.sp, q: x.q, pn: x.n, cid: x.cid || null, n: 'হরমোন ফেরত: ' + x.n + ' × ' + num(x.q), hm: true }))];
   try {
     await db.collection('customers').doc(c.id).update({ entries });
     await Promise.all(picks.filter(x => x.cid).map(x => db.collection('hormone').doc(x.cid).update({ sold: firebase.firestore.FieldValue.increment(-x.q) })));
@@ -1471,9 +2513,29 @@ async function hormRetSave() {
 }
 
 /* ===== হরমোন বিক্রয় ও স্টক ===== */
+let HLOADED = false, CLOADED = false, HRECON = false;
+/* হরমোনের "বিক্রি" সংখ্যা মেমো থেকে হিসাব করে মিলিয়ে নেয় (ভুল/আটকে থাকা সংখ্যা ঠিক করে) */
+function hmReconcile() {
+  if (HRECON || !HLOADED || !CLOADED) return;
+  HRECON = true;
+  const jobs = [];
+  H.forEach(x => {
+    let sold = 0;
+    C.forEach(c => {
+      (c.memos || []).forEach(m => (m.items || []).forEach(it => { if (it.hm && it.cid === x.id) sold += Number(it.q) || 0; }));
+      (c.entries || []).forEach(e => { if (e.t === 'hret' && (e.cid === x.id || (!e.cid && e.pn === x.n))) sold -= Number(e.q) || 0; });
+    });
+    sold = Math.max(0, sold);
+    if ((x.sold || 0) !== sold) {
+      jobs.push(db.collection('hormone').doc(x.id).update({ sold }).then(() => console.log('hormone sold fixed', x.n, x.sold, '->', sold)));
+    }
+  });
+  if (jobs.length) Promise.all(jobs).then(() => toast('হরমোনের বিক্রি সংখ্যা মিলিয়ে ঠিক করা হয়েছে ✔'), e => console.log(e));
+}
 function loadHorm() {
   db.collection('hormone').onSnapshot(s => {
     H = s.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => (a.created || 0) - (b.created || 0));
+    HLOADED = true; hmReconcile();
     if ($('mod').querySelector('[data-hm]')) renderHM();
     if (HM) rPq();
     updHmBar();
@@ -1581,8 +2643,10 @@ async function lqJars(id) {
 function delLiq(id) { if (confirm('এই লিকুইড মুছবেন?')) db.collection('liquid').doc(id).delete(); }
 
 /* মেমোতে লিকুইডের পরিমাণ বাছাই */
-function lqPick(pid) {
+let LQ_TARGET = 'cart';
+function lqPick(pid, target) {
   const x = allProds().find(z => z.id === pid); if (!x) return;
+  LQ_TARGET = target || 'cart';
   if (!x.p) return toast('আগে লিকুইড প্রোফাইলে বিক্রয় মূল্য সেট করুন');
   LQS = { pid };
   const old = document.getElementById('lqPop'); if (old) old.remove();
@@ -1613,6 +2677,16 @@ function lqAdd() {
   const ml = lqMl(), price = parseFloat(eng($('lqP').value));
   if (!(ml > 0)) return toast('পরিমাণ দিন');
   if (!(price > 0)) return toast('দাম দিন');
+  if (LQ_TARGET === 'memo') {
+    const used = MEDIT.items.filter(c => c.lq && c.cid === x.cid).reduce((a, c) => a + c.ml * c.q, 0);
+    if ((used + ml) / 1000 > x.stock + 1e-9) return toast('স্টকে মাত্র ' + num(lqR3(x.stock)) + ' লিটার আছে');
+    const ex = MEDIT.items.find(c => c.lq && c.cid === x.cid && c.ml === ml && c.p === price);
+    if (ex) ex.q += 1;
+    else MEDIT.items.push({ n: x.n, w: lqLabel(ml), q: 1, p: price, tp: Math.round((x.tp || 0) * ml / 1000 * 100) / 100, cid: x.cid, hm: false, lq: true, ml });
+    document.getElementById('lqPop').remove();
+    MQV = ''; renderMemoEdit(); toast(x.n + ' ' + lqLabel(ml) + ' মেমোতে যোগ হয়েছে');
+    return;
+  }
   const inCart = cart.filter(c => c.lq && c.cid === x.cid).reduce((a, c) => a + c.ml * c.q, 0);
   if ((inCart + ml) / 1000 > x.stock + 1e-9) return toast('স্টকে মাত্র ' + num(lqR3(x.stock)) + ' লিটার আছে');
   const id = 'lq|' + x.cid + '|' + ml + '|' + price, f = cart.find(c => c.id === id);
@@ -1643,7 +2717,8 @@ function retAdd() {
   else { const prod = (c.products || []).find(z => z.n === n) || {}; RET.push({ n, w: prod.w || '', q, tp: prod.p || 0 }); }
   renderCV();
 }
-async function returnStock() {
+function returnStock() { return once('return', returnStock0); }
+async function returnStock0() {
   const c = curComp();
   if (!RET.length) return toast('আগে পণ্য যোগ করুন');
   for (const x of RET) { if (x.q > stockIn(c, x.n)) return toast(x.n + ': স্টকে কম আছে'); }
@@ -1653,7 +2728,7 @@ async function returnStock() {
     no = await db.runTransaction(async t => { const d = await t.get(ref), k = (d.exists ? d.data().n : 1000) + 1; t.set(ref, { n: k }); return k; });
   } catch (e) { no = Date.now() % 1000000; }
   const date = today(), items = RET.map(x => ({ n: x.n, w: x.w, q: x.q, tp: x.tp }));
-  const total = items.reduce((a, x) => a + x.q * x.tp, 0), ret = { no, date, items, total };
+  const total = items.reduce((a, x) => a + x.q * x.tp, 0), ret = { no, date, tm: nowTm(), items, total };
   try {
     await db.collection('companies').doc(c.id).update({
       returned: firebase.firestore.FieldValue.arrayUnion(...items.map(x => ({ n: x.n, w: x.w, q: x.q, tp: x.tp, memo: no, d: date }))),
@@ -1664,12 +2739,13 @@ async function returnStock() {
   printDoc(returnHTML(ret, c), 'ফেরত-মেমো-' + num(no));
   toast('ফেরত মেমো তৈরি হয়েছে ✔');
 }
-function returnHTML(r, c) {
+function returnHTML(r, c) { return wm(returnHTML0(r, c)); }
+function returnHTML0(r, c) {
   const ph = (MT.phone || '').trim() || DM.phone;
   return `<h2 style="text-align:center;margin:0">${SHOP}</h2>
   <p style="text-align:center;margin:2px;font-size:13px">পরিচালক: ${OWNER}<br>${ADDR}<br>মোবাইল: ${esc(ph)}</p>
   <h3 style="text-align:center;margin:8px 0;border:1px solid #888;border-radius:6px;padding:3px">পণ্য ফেরত মেমো</h3>
-  ${trow('মেমো নং: ' + num(r.no), 'তারিখ: ' + bd(r.date))}
+  ${trow('মেমো নং: ' + num(r.no), 'তারিখ: ' + bd(r.date) + tmTxt(r.tm))}
   <p style="margin:6px 0;font-size:14px"><b>কোম্পানি: ${esc(c.name)}</b>${c.phone ? '<br>' + esc(c.phone) : ''}</p>
   <table class="mt"><tr><th>ক্রম</th><th>পণ্য</th><th>ওজন</th><th>TP রেট</th><th>পরিমাণ</th><th>মোট</th></tr>
   ${r.items.map((x, i) => `<tr><td>${num(i + 1)}</td><td>${esc(x.n)}</td><td>${esc(x.w)}</td><td>${num(x.tp)}</td><td>${num(x.q)}</td><td>${num(x.tp * x.q)}</td></tr>`).join('')}</table>
@@ -1716,7 +2792,8 @@ function billTypePop() {
     ${opts.map(o => `<div class="pcardC" style="background:${o[3]};cursor:pointer" onclick="$('mod').hidden=true;payBill('${o[0]}')"><span>${o[1]}<br><small style="font-weight:400">বাকি ${bn(Math.round(o[2]))}</small></span><b>›</b></div>`).join('')}
     <div class="row" style="margin-top:12px"><button class="sec" onclick="$('mod').hidden=true">বাতিল</button></div></div>`;
 }
-async function payBill(type) {
+function payBill(type) { return once('pay:' + BSEL, () => payBill0(type)); }
+async function payBill0(type) {
   const c = C.find(x => x.id === BSEL); if (!c) return;
   const a = parseFloat(eng($('ba').value)); if (!(a > 0)) return toast('আদায়ের টাকা দিন');
   const d = $('bd').value || today(), note = $('bn').value.trim();
@@ -1725,43 +2802,82 @@ async function payBill(type) {
     const ref = db.collection('settings').doc('receipt');
     no = await db.runTransaction(async t => { const dd = await t.get(ref), n = (dd.exists ? dd.data().n : 0) + 1; t.set(ref, { n }); return n; });
   } catch (e) { no = Date.now() % 1000000; }
-  const isPrev = type === 'prev', isHm = type === 'hm';
-  const entries = [...(c.entries || []), { d, t: isPrev ? 'ppaid' : 'paid', a, n: (isPrev ? 'পূর্বের বকেয়া আদায় #' : isHm ? 'হরমোনের বাকি আদায় #' : 'বিল পরিশোধ #') + num(no), rc: true, prev: isPrev, hm: isHm, no }];
+  const isPrev = type === 'prev', isHm = type === 'hm', tm = nowTm();
+  const entries = [...(c.entries || []), { d, tm, t: isPrev ? 'ppaid' : 'paid', a, n: (isPrev ? 'পূর্বের বকেয়া আদায় #' : isHm ? 'হরমোনের বাকি আদায় #' : 'বিল পরিশোধ #') + num(no), rc: true, prev: isPrev, hm: isHm, no }];
+  const al2 = alloc({ entries, memos: c.memos, oldHm: c.oldHm });
+  const dues = { b: duesOf(c), a: duesOf({ entries, memos: c.memos, oldHm: c.oldHm }) };
+  entries[entries.length - 1].dues = dues;
   try { await db.collection('customers').doc(c.id).update({ entries }); } catch (e) { return toast('সেভ হয়নি: ' + e.code); }
-  const al2 = alloc({ entries, memos: c.memos });
-  printDoc(receiptHTML({ no, d, a, note, prev: isPrev, hm: isHm, bal: isPrev ? al2.prevRem : isHm ? al2.hmRem : al2.curRem - al2.hmRem, c: { n: c.name, ph: c.phone, a: c.address } }), 'রশিদ-' + num(no));
+  printDoc(`<style>@page{size:${rcwCfg().pg};margin:4mm}</style>` + receiptHTML({ no, d, tm, dues, a, note, prev: isPrev, hm: isHm, bal: isPrev ? al2.prevRem : isHm ? al2.hmRem : al2.curRem - al2.hmRem, c: { n: c.name, ph: c.phone, a: c.address } }), 'রশিদ-' + num(no));
   PREFPREV = false;
   BSEL = null; toast('রশিদ তৈরি হয়েছে ✔');
 }
-function receiptHTML(r) {
-  const ph = (MT.phone || '').trim() || DM.phone;
-  return `<h2 style="text-align:center;margin:0">${SHOP}</h2>
+function receiptHTML(r) { return wm(receiptHTML0(r)); }
+function receiptHTML0(r) {
+  const ph = (MT.phone || '').trim() || DM.phone, z = rcwCfg();
+  return `<div style="width:${z.w};margin:0 auto;font-size:${z.fs}"><h2 style="text-align:center;margin:0">${SHOP}</h2>
   <p style="text-align:center;margin:2px;font-size:13px">পরিচালক: ${OWNER}<br>${ADDR}<br>মোবাইল: ${esc(ph)}</p>
   <h3 style="text-align:center;margin:10px 0;border:1px solid #888;border-radius:6px;padding:4px">বকেয়া বিল আদায়ের রশিদ</h3>
-  ${trow('রশিদ নং: ' + num(r.no), 'তারিখ: ' + bd(r.d))}
+  ${trow('রশিদ নং: ' + num(r.no), 'তারিখ: ' + bd(r.d) + tmTxt(r.tm))}
   <p style="margin:10px 0;font-size:15px">কাস্টমারের নাম: <b>${esc(r.c.n)}</b><br>মোবাইল: ${esc(r.c.ph)}<br>ঠিকানা: ${esc(r.c.a)}</p>
   <table class="mt"><tr><th>বিবরণ</th><th>আদায় (টাকা)</th></tr><tr><td>${r.prev ? 'পূর্বের বছরের বাকি পরিশোধ' : r.hm ? 'হরমোনের বাকি পরিশোধ' : 'চলমান বাকি পরিশোধ'}${r.note ? ' — ' + esc(r.note) : ''}</td><td>${bn(r.a)}</td></tr></table>
-  <div style="margin-top:8px">${trow(r.prev ? 'অবশিষ্ট পূর্বের বছরের বাকি' : r.hm ? 'অবশিষ্ট হরমোনের বাকি' : 'অবশিষ্ট চলমান বাকি', bn(r.bal), 1)}</div>
+  ${r.dues ? rcDueHTML(r.dues) : ''}
   <div style="display:flex;justify-content:space-between;margin-top:40px;align-items:flex-end;gap:10px">
     <div style="text-align:center;width:45%;border-top:1px solid #444;padding-top:4px">কাস্টমারের স্বাক্ষর</div>
     <div style="text-align:center;width:45%;height:90px;border:1px dashed #888;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px">প্রতিষ্ঠানের শীল ও স্বাক্ষর</div>
-  </div>`;
+  </div></div>`;
+}
+
+/* ===== সময় ও লোগো জলছাপ ===== */
+const nowTm = () => { const d = new Date(); return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); };
+const tmTxt = t => t ? ' • সময়: ' + new Date('2000-01-01T' + t).toLocaleTimeString('bn-BD', { hour: 'numeric', minute: '2-digit', hour12: true }) : '';
+let LOGO = (() => { try { return localStorage.getItem('logo') || ''; } catch (e) { return ''; } })();
+function keepLogo(v) { LOGO = v || ''; try { localStorage.setItem('logo', LOGO); } catch (e) { } }
+function wm(html) {
+  if (!LOGO) return html;
+  return `<div style="position:relative">${html}<div style="position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;pointer-events:none"><img src="${LOGO}" alt="" style="max-width:60%;max-height:60%;opacity:.12"></div></div>`;
+}
+function openLogoSet() {
+  $('mod').hidden = false;
+  $('mod').innerHTML = `<div class="box">${setTabs('logo')}
+    <p class="nt">এই লোগো প্রতিটি মেমো ও রশিদের মাঝখানে জলছাপ হিসেবে ছাপা হবে।</p>
+    <div style="text-align:center;margin:10px 0">${LOGO ? `<img src="${LOGO}" alt="" style="max-width:180px;max-height:180px">` : '<small>এখনো কোনো লোগো নেই</small>'}</div>
+    <input type="file" accept="image/*" onchange="pickLogo(this.files[0])">
+    <div class="row">${LOGO ? '<button class="red" onclick="saveLogo(\'\')">লোগো মুছুন</button>' : ''}<button class="sec" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
+}
+function pickLogo(f) {
+  if (!f) return;
+  const u = URL.createObjectURL(f), im = new Image();
+  im.onload = () => {
+    const k = Math.min(1, 500 / Math.max(im.width, im.height)), cv = document.createElement('canvas');
+    cv.width = Math.round(im.width * k); cv.height = Math.round(im.height * k);
+    cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height);
+    URL.revokeObjectURL(u);
+    saveLogo(cv.toDataURL('image/png'));
+  };
+  im.onerror = () => { URL.revokeObjectURL(u); toast('ছবিটি খোলা যায়নি'); };
+  im.src = u;
+}
+function saveLogo(v) {
+  keepLogo(v); openLogoSet();
+  db.collection('settings').doc('logo').set({ img: v }).then(() => toast(v ? 'লোগো সেভ হয়েছে ✔' : 'লোগো মুছে ফেলা হয়েছে'), () => toast('শুধু এই ডিভাইসে সেভ হয়েছে (Firestore Rules দেখুন)'));
 }
 
 /* ক্যাশ মেমো */
 const trow = (a, b, bold) => `<div style="display:flex;justify-content:space-between;padding:2px 0;${bold ? 'font-weight:700' : ''}"><span>${a}</span><span>${b}</span></div>`;
-function memoHTML(m) {
+function memoHTML(m) { return wm(memoHTML0(m)); }
+function memoHTML0(m) {
   const W = MT.showW, ph = (MT.phone || '').trim() || DM.phone;
   return `<h2 style="text-align:center;margin:0">${SHOP}</h2>
   <p style="text-align:center;margin:2px;font-size:13px">পরিচালক: ${OWNER}<br>${ADDR}<br>মোবাইল: ${esc(ph)}</p>
   <h3 style="text-align:center;margin:8px 0;border:1px solid #888;border-radius:6px;padding:3px">${esc((MT.title || '').trim() || DM.title)}</h3>
   ${m.hm ? '<p style="text-align:center;margin:0;font-weight:700">🧪 হরমোন বিক্রয় মেমো</p>' : ''}
-  ${trow('মেমো নং: ' + (m.no ? num(m.no) : 'সেভের পর'), 'তারিখ: ' + bd(m.date))}
+  ${trow('মেমো নং: ' + (m.no ? num(m.no) : 'সেভের পর'), 'তারিখ: ' + bd(m.date) + tmTxt(m.tm))}
   <p style="margin:6px 0;font-size:14px"><b>${esc(m.c.n)}</b><br>${esc(m.c.ph)} • ${esc(m.c.a)}</p>
   <table class="mt"><tr><th>ক্রম</th><th>পণ্য</th>${W ? '<th>ওজন</th>' : ''}<th>দাম</th><th>পরিমাণ</th><th>মোট</th></tr>
   ${m.items.map((x, i) => `<tr><td>${num(i + 1)}</td><td>${esc(x.n)}${x.lq && !W ? ' (' + esc(x.w) + ')' : ''}</td>${W ? `<td>${esc(x.w)}</td>` : ''}<td>${num(x.p)}</td><td>${num(x.q)}</td><td>${num(x.p * x.q)}</td></tr>`).join('')}</table>
   <div style="margin-top:6px">${m.dAmt ? trow('মোট', bn(m.sub)) + trow('ছাড় ' + num(m.dp) + '%', '- ' + bn(m.dAmt)) : ''}${trow('সর্বমোট', bn(m.total), 1)}
-  ${m.cash ? trow('পরিশোধ', 'নগদ') : ''}${!MT.showDue ? '' : m.added ? trow('পূর্বের বকেয়া', bn(m.prev)) + trow('মোট বকেয়া', bn(m.after), 1) : trow('নগদ বিক্রয়', 'বকেয়ায় যোগ হয়নি')}</div>
+  ${m.cash ? trow('পরিশোধ', 'নগদ') : ''}${!MT.showDue || m.dues ? '' : m.added ? trow('পূর্বের বকেয়া', bn(m.prev)) + trow('মোট বকেয়া', bn(m.after), 1) : trow('নগদ বিক্রয়', 'বকেয়ায় যোগ হয়নি')}${MT.showDue && m.dues ? memoDueHTML(m.dues) : ''}</div>
   ${MT.note ? `<p style="text-align:center;font-size:12px;margin:14px 0 0">${esc(MT.note)}</p>` : ''}`;
 }
 function mkMemo() {
@@ -1774,7 +2890,7 @@ function buildMemo(isCash) {
   const c = C.find(x => x.id === selC);
   if (!c) return toast('কাস্টমার পাওয়া যায়নি');
   const sub = cTot(), dp = DSC || 0, dAmt = Math.round(sub * dp / 100), t = sub - dAmt;
-  showMemo({ no: 0, date: today(), cid: c.id, c: { n: c.name, ph: c.phone, a: c.address }, items: cart.map(x => ({ n: x.n, w: x.w, p: x.p, tp: x.tp || 0, q: x.q, cid: x.cid || null, hm: !!x.hm, lq: !!x.lq, ml: x.ml || 0 })), total: t, sub, dp, dAmt, added: !isCash, cash: isCash, hm: HM, prev: bal(c), after: isCash ? bal(c) : bal(c) + t }, false);
+  showMemo({ no: 0, date: today(), cid: c.id, c: { n: c.name, ph: c.phone, a: c.address }, items: cart.map(x => ({ n: x.n, w: x.w, p: x.p, tp: x.tp || 0, q: x.q, cid: x.cid || null, hm: !!x.hm, lq: !!x.lq, ml: x.ml || 0 })), total: t, sub, dp, dAmt, added: !isCash, cash: isCash, hm: HM, prev: bal(c), after: isCash ? bal(c) : bal(c) + t, dues: isCash ? duesOf(c) : duesOf({ entries: [...(c.entries || []), { t: 'due', a: t, hm: !!HM }], memos: c.memos, oldHm: c.oldHm }) }, false);
 }
 function showMemo(m, saved) {
   MM = m; $('mod').hidden = false;
@@ -1782,17 +2898,26 @@ function showMemo(m, saved) {
     ? `<button onclick="printDoc(memoHTML(MM),'ক্যাশ-মেমো-${m.no}')">🖨 প্রিন্ট</button><button class="red" onclick="delMemo(${m.no})">🗑 মেমো মুছুন</button>`
     : `<button onclick="saveMemo(true)">💾 সেভ ও প্রিন্ট</button><button class="sec" onclick="saveMemo(false)">শুধু সেভ</button>`}<button class="red" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
 }
-async function saveMemo(pr) {
+const BUSY = new Set();
+async function once(key, fn) {
+  if (BUSY.has(key)) return toast('সেভ হচ্ছে, একটু অপেক্ষা করুন');
+  BUSY.add(key);
+  try { await fn(); } finally { BUSY.delete(key); }
+}
+function saveMemo(pr) { const m = MM; if (m.no) return; return once(m, () => saveMemo0(pr)); }
+async function saveMemo0(pr) {
   const m = MM, c = C.find(x => x.id === m.cid); if (!c) return;
   try {
     const ref = db.collection('settings').doc('memo');
+    m.tm = nowTm();
     m.no = await db.runTransaction(async t => { const d = await t.get(ref), n = (d.exists ? d.data().n : 1000) + 1; t.set(ref, { n }); return n; });
   } catch (e) { m.no = Date.now() % 1000000; }
   const entries = [...(c.entries || [])];
   if (m.added) entries.push({ d: m.date, t: 'due', a: m.total, n: 'ক্যাশ মেমো #' + num(m.no), hm: !!m.hm });
+  m.dues = duesOf({ entries, memos: [...(c.memos || []), m], oldHm: c.oldHm });
   try {
     await db.collection('customers').doc(c.id).update({ entries, memos: [...(c.memos || []), m] });
-  } catch (e) { return toast('সেভ হয়নি: ' + e.code); }
+  } catch (e) { m.no = 0; return toast('সেভ হয়নি: ' + e.code); }
   const byC = {};
   (m.items || []).forEach(x => { if (x.cid && !x.hm && !x.lq) (byC[x.cid] = byC[x.cid] || []).push({ n: x.n, w: x.w, q: x.q, tp: x.tp || 0, sp: x.p || 0, memo: m.no, d: m.date }); });
   try { await Promise.all(Object.keys(byC).map(id => db.collection('companies').doc(id).update({ sold: firebase.firestore.FieldValue.arrayUnion(...byC[id]) }))); }
@@ -2022,6 +3147,7 @@ function delComp() {
 async function delMemo(no) {
   const cid = MM && MM.cid, c = C.find(x => x.id === cid);
   if (!c) return toast('কাস্টমার পাওয়া যায়নি');
+  if (!(await needPw('মেমো নং ' + num(no) + ' মুছুন', c.name))) return;
   if (!confirm('মেমো নং ' + num(no) + ' মুছবেন? বকেয়া ও স্টক দুটোই ফিরে আসবে।')) return;
   const memo = (c.memos || []).find(z => z.no === no);
   const tag = 'ক্যাশ মেমো #' + num(no);
@@ -2031,8 +3157,14 @@ async function delMemo(no) {
     await Promise.all(CO.filter(co => (co.sold || []).some(x => x.memo === no))
       .map(co => db.collection('companies').doc(co.id).update({ sold: co.sold.filter(x => x.memo !== no) })));
     if (memo) { const d = lqDelta(memo.items || []); await Promise.all(Object.keys(d).map(id => db.collection('liquid').doc(id).update({ sold: firebase.firestore.FieldValue.increment(-d[id]) }))); }
-    if (memo && memo.hm) await Promise.all((memo.items || []).filter(x => x.hm).map(x => db.collection('hormone').doc(x.cid).update({ sold: firebase.firestore.FieldValue.increment(-x.q) })));
   } catch (e) { return toast('মুছতে সমস্যা: ' + e.code); }
+  /* হরমোনের বিক্রি কমানো: মেমোর হরমোন আইটেম থাকলে (hm ফ্ল্যাগ না থাকলেও) সবসময় ফেরত দেওয়া হবে, যাতে ভুল বিক্রি-সংখ্যা না থাকে */
+  if (memo) {
+    const hmDelta = {};
+    (memo.items || []).filter(x => x.hm && x.cid).forEach(x => { hmDelta[x.cid] = (hmDelta[x.cid] || 0) + x.q; });
+    try { await Promise.all(Object.keys(hmDelta).map(id => db.collection('hormone').doc(id).update({ sold: firebase.firestore.FieldValue.increment(-hmDelta[id]) }))); }
+    catch (e) { toast('হরমোন স্টক ফেরত হয়নি: ' + e.code); }
+  }
   $('mod').hidden = true; toast('মেমো মুছে গেছে, বকেয়া ও স্টক ফিরেছে ✔');
 }
 
@@ -2051,7 +3183,7 @@ function mP(x, q) {
 
 /* ফাইল থেকে কাস্টমার তালিকা (শুধু নাম, ঠিকানা, মোবাইল) */
 function parseCust(rows) {
-  const out = [], seen = new Set(C.map(c => c.phone)); let dup = 0;
+  const out = [], seen = new Set(C.map(c => [nrm(c.name), nrm(c.address), nph(c.phone)].join('|'))); let dup = 0;
   rows.forEach(r => {
     const cells = (Array.isArray(r) ? r : String(r).split(/\s*[|,\t]\s*|\s{2,}/)).map(x => String(x).trim()).filter(Boolean);
     let ph = '', rest = [];
@@ -2060,40 +3192,111 @@ function parseCust(rows) {
       if (!ph && /^(\+?88)?0?1[3-9]\d{8}$/.test(d)) ph = d.replace(/^\+?88/, '').replace(/^1/, '01');
       else rest.push(x);
     });
-    if (!ph) return;
-    rest = rest.filter(x => !/^[৳\s]*[\d০-৯][\d০-৯.,\s]*(টাকা|৳|tk)?$/i.test(x));
+    // ক্রমিক নম্বর (১-৪ অঙ্কের প্রথম ঘর) বাদ দেওয়া হবে, নাম হিসেবে ধরা হবে না
+    if (rest.length > 1 && /^[\d০-৯]{1,4}$/.test(rest[0])) rest.shift();
+    rest = rest.filter(x => !/^[—–\-\s]+$/.test(x) && !/^[৳\s]*[\d০-৯][\d০-৯.,\s]*(টাকা|৳|tk)?$/i.test(x));
     if (!rest.length) return;
-    if (seen.has(ph)) { dup++; return; }
-    seen.add(ph);
-    out.push({ name: rest[0], phone: ph, address: rest.slice(1).join(', ') });
+    // মোবাইল নম্বর না থাকলেও কাস্টমার যোগ হবে (নাম দিয়ে ডুপ্লিকেট চেক হবে)
+    // একই নাম + একই ঠিকানা + একই মোবাইল হলে ডুপ্লিকেট: প্রথমটি রাখা হবে, পরেরটি বাদ যাবে
+    const dupKey = [nrm(rest[0]), nrm(rest.slice(1).join(', ')), nph(ph)].join('|');
+    if (seen.has(dupKey)) { dup++; return; } seen.add(dupKey);
+    out.push({ name: rest[0], phone: ph, address: rest.slice(1).join(', '), fn: '' });
   });
   return { out, dup };
+}
+/* ছবি থেকে কাস্টমার পড়া (Tesseract.js, বাংলা+ইংরেজি) */
+let TESS_LOADED = false;
+async function loadTesseract() {
+  if (TESS_LOADED) return;
+  await loadScr('https://cdnjs.cloudflare.com/ajax/libs/tesseract.js/5.1.1/tesseract.min.js');
+  TESS_LOADED = true;
+}
+async function upCustPhoto(inp) {
+  const f = inp.files[0]; if (!f) return;
+  const m = $('cmsg'); m.innerHTML = '<p>ছবি পড়া হচ্ছে, একটু অপেক্ষা করুন...</p>';
+  try {
+    await loadTesseract();
+    const { data } = await Tesseract.recognize(f, 'ben+eng', {
+      logger: x => { if (x.status === 'recognizing text') m.innerHTML = '<p>পড়া হচ্ছে: ' + Math.round(x.progress * 100) + '%</p>'; }
+    });
+    const rows = data.text.split('\n').map(x => x.trim()).filter(Boolean);
+    const { out: L, dup } = parseCust(rows);
+    inp.value = '';
+    if (!L.length) { m.innerHTML = '<p style="color:#c62828">ছবিতে কাস্টমার পাওয়া যায়নি। আরও স্পষ্ট ছবি দিন।</p>'; return; }
+    m.innerHTML = '';
+    showPhotoPreview(L, dup);
+  } catch (e) {
+    m.innerHTML = '<p style="color:#c62828">ছবি পড়া যায়নি: ' + esc(e.message) + '</p>'; inp.value = '';
+  }
+}
+function showPhotoPreview(L, dup) {
+  window.PV = L;
+  const rowsHtml = L.map((x, i) => `<tr>
+    <td><input value="${esc(x.name)}" onchange="PV[${i}].name=this.value" style="width:100%"></td>
+    <td><input value="${esc(x.fn || '')}" placeholder="পিতার নাম" onchange="PV[${i}].fn=this.value" style="width:100%"></td>
+    <td><input value="${esc(x.phone)}" placeholder="মোবাইল" onchange="PV[${i}].phone=this.value" style="width:100%"></td>
+    <td><input value="${esc(x.address)}" onchange="PV[${i}].address=this.value" style="width:100%"></td>
+  </tr>`).join('');
+  $('mod').hidden = false;
+  $('mod').innerHTML = `<div class="box wide"><h3 style="margin-top:0">📋 পাওয়া ${num(L.length)} জন কাস্টমার</h3>
+    ${dup ? `<p class="nt">${num(dup)} জন আগে থেকেই আছে, বাদ যাবে।</p>` : ''}
+    <p class="nt">প্রতিজনের <b>মোবাইল নাম্বার, পিতার নাম ও ঠিকানা আবশ্যক</b>। ভুল থাকলে ঘরে গিয়ে ঠিক করুন, তারপর সেভ করুন।</p>
+    <div style="overflow-x:auto;max-height:60vh"><table style="width:100%;border-collapse:collapse;min-width:620px">
+      <tr><th>নাম ${rq('name')}</th><th>পিতার নাম ${rq('fn')}</th><th>মোবাইল ${rq('phone')}</th><th>ঠিকানা ${RQ}</th></tr>${rowsHtml}</table></div>
+    <div class="row" style="margin-top:10px"><button onclick="savePhotoCust()">💾 সেভ করুন</button><button class="sec" onclick="$('mod').hidden=true">বাতিল</button></div></div>`;
+}
+let SAVING_PV = false;
+async function savePhotoCust() {
+  if (SAVING_PV) return;
+  const L = (window.PV || []).filter(x => x.name && x.name.trim());
+  if (!L.length) return toast('কোনো নাম নেই');
+  { const msgs = [];
+    for (let i = 0; i < L.length && msgs.length < 5; i++) {
+      const m = missCheck({ name: L[i].name, phone: L[i].phone, fn: (L[i].fn || '').trim(), address: (L[i].address || '').trim() }, {});
+      m.forEach(x => msgs.push('সারি ' + num(i + 1) + ' (' + L[i].name + '): ' + x[1]));
+    }
+    if (msgs.length) return warnPop(msgs.slice(0, 6)); }
+  const seen = new Set(C.map(keyNPF));
+  for (let i = 0; i < L.length; i++) {
+    const k = keyNPF(L[i]);
+    if ((L[i].phone || L[i].fn) && seen.has(k)) return warnPop(['সারি ' + num(i + 1) + ' (' + L[i].name + '): এই নাম, মোবাইল ও পিতার নামে প্রোফাইল আগে থেকেই আছে বা তালিকায় দুইবার আছে', 'এটি বাদ দিন বা ঠিক করুন'], null, 'ডবল প্রোফাইল!');
+    seen.add(k);
+  }
+  SAVING_PV = true;
+  const base = Date.now(), cid0 = nextCid();
+  try {
+    for (let i = 0; i < L.length; i += 400) {
+      const b = db.batch();
+      L.slice(i, i + 400).forEach((x, k) => b.set(db.collection('customers').doc(), { name: x.name.trim(), phone: eng((x.phone || '').trim()), fn: x.fn.trim(), address: (x.address || '').trim(), entries: [], created: base + i + k, cid: cid0 + i + k }));
+      await b.commit();
+    }
+    window.PV = null;
+    $('mod').hidden = true; toast('✔ ' + num(L.length) + ' জনের প্রোফাইল তৈরি হয়েছে');
+  } catch (e) { toast('সেভ হয়নি: ' + e.code); }
+  finally { SAVING_PV = false; }
 }
 async function upCust(inp) {
   const f = inp.files[0]; if (!f) return;
   const m = $('cmsg'); m.innerHTML = '<p>ফাইল পড়া হচ্ছে...</p>';
   try {
     const { out: L, dup } = parseCust(/\.pdf$/i.test(f.name) ? await readPdf(f) : await readDocx(f));
-    if (!L.length) { m.innerHTML = '<p style="color:#c62828">নতুন কাস্টমার পাওয়া যায়নি। প্রতিটি সারিতে নাম, ঠিকানা ও মোবাইল নাম্বার থাকতে হবে।</p>'; inp.value = ''; return; }
-    if (!confirm(num(L.length) + ' জন নতুন কাস্টমার পাওয়া গেছে' + (dup ? ' (' + num(dup) + ' জন আগে থেকেই আছে, বাদ যাবে)' : '') + '।\nপ্রোফাইল তৈরি করবেন?\n\nপ্রথম জন: ' + L[0].name + ' — ' + L[0].address + ' — ' + L[0].phone)) { m.innerHTML = ''; inp.value = ''; return; }
-    const base = Date.now();
-    for (let i = 0; i < L.length; i += 400) {
-      const b = db.batch();
-      L.slice(i, i + 400).forEach((x, k) => b.set(db.collection('customers').doc(), { ...x, entries: [], created: base + i + k }));
-      await b.commit();
-    }
-    $('mod').hidden = true; toast('✔ ' + num(L.length) + ' জনের প্রোফাইল তৈরি হয়েছে'); location.hash = '';
+    inp.value = '';
+    if (!L.length) { m.innerHTML = '<p style="color:#c62828">নতুন কাস্টমার পাওয়া যায়নি। প্রতিটি সারিতে নাম, ঠিকানা ও মোবাইল নাম্বার থাকতে হবে।</p>'; return; }
+    m.innerHTML = '';
+    showPhotoPreview(L, dup);
   } catch (e) { m.innerHTML = '<p style="color:#c62828">ফাইল পড়া যায়নি: ' + esc(e.message) + '</p>'; inp.value = ''; }
 }
 
 
 /* ডাকনামে কাস্টমার খোঁজা */
-const mC = (c, q) => mP({ n: c.name, nk: c.nk }, q) || (c.phone || '').includes(eng(q));
+const mC = (c, q) => mP({ n: c.name, nk: (c.nk || '') + ' ' + (c.fn || '') }, q) || (c.phone || '').includes(eng(q)) || (!!c.cid && String(c.cid) === eng(q).replace(/\D/g, ''));
 
 /* ক্যাশ মেমো টেমপ্লেট সেটিং */
-const DM = { title: 'ক্যাশ মেমো', phone: '+880 1789-538190', note: 'ধন্যবাদ — ' + SHOP, showW: true, showDue: true };
+const DM = { title: 'ক্যাশ মেমো', phone: '+880 1789-538190', note: 'ধন্যবাদ — ' + SHOP, showW: true, showDue: true, rcw: 'a4' };
+const RCW = { a4: { w: '190mm', fs: '15px', pg: 'A4' }, a5: { w: '138mm', fs: '13px', pg: 'A5' }, th80: { w: '72mm', fs: '12px', pg: '80mm auto' }, th58: { w: '52mm', fs: '11px', pg: '58mm auto' } };
+const rcwCfg = () => RCW[(MT && MT.rcw) || 'a4'] || RCW.a4;
 let MT = (() => { try { return { ...DM, ...JSON.parse(localStorage.getItem('mt')) }; } catch (e) { return { ...DM }; } })();
-const SAMPLE = { no: 1001, date: new Date().toISOString().slice(0, 10), c: { n: 'রহিম উদ্দিন', ph: '01711000001', a: 'আঝইর বাজার' }, items: [{ n: 'মিনিকেট চাল', w: '৫০ কেজি', p: 2800, q: 1 }, { n: 'চিনি', w: '১ কেজি', p: 130, q: 2 }], total: 3060, added: true, prev: 5000, after: 8060 };
+const SAMPLE = { no: 1001, date: today(), tm: nowTm(), c: { n: 'রহিম উদ্দিন', ph: '01711000001', a: 'আঝইর বাজার' }, items: [{ n: 'মিনিকেট চাল', w: '৫০ কেজি', p: 2800, q: 1 }, { n: 'চিনি', w: '১ কেজি', p: 130, q: 2 }], total: 3060, added: true, prev: 5000, after: 8060, dues: { h: 1000, p: 2000, c: 5060 } };
 function openMemoSet() {
   $('mod').hidden = false;
   $('mod').innerHTML = `<div class="box">${setTabs('memo')}
@@ -2102,11 +3305,12 @@ function openMemoSet() {
     <label class="nt">মেমোর নিচের লেখা</label><textarea id="mt3" rows="2" oninput="mprev()">${esc(MT.note)}</textarea>
     <label class="chk" style="margin:4px 0"><input type="checkbox" id="mt4" ${MT.showW ? 'checked' : ''} style="width:auto" onchange="mprev()"> ওজন/পরিমাণের কলাম দেখান</label>
     <label class="chk" style="margin:4px 0"><input type="checkbox" id="mt5" ${MT.showDue ? 'checked' : ''} style="width:auto" onchange="mprev()"> বকেয়ার হিসাব (পূর্বের ও মোট বকেয়া) দেখান</label>
+     <label class="nt">রশিদের সাইজ</label><select id="mt6" onchange="mprev()">${[['a4','A4 (বড়)'],['a5','A5 (মাঝারি)'],['th80','থার্মাল ৮০ মিমি'],['th58','থার্মাল ৫৮ মিমি']].map(([v,l]) => `<option value="${v}" ${(MT.rcw || 'a4') === v ? 'selected' : ''}>${l}</option>`).join('')}</select>
     <div class="panel" style="margin:8px 0;background:#fff"><b>প্রিভিউ:</b><div id="mprv" style="margin-top:6px"></div></div>
     <div class="row"><button onclick="saveMemoSet()">সেভ করুন</button><button class="sec" onclick="resetMemoSet()">মূল টেমপ্লেট</button><button class="sec" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
   mprev();
 }
-const curMT = () => ({ title: $('mt1').value.trim(), phone: $('mt2').value.trim(), note: $('mt3').value.trim(), showW: $('mt4').checked, showDue: $('mt5').checked });
+const curMT = () => ({ title: $('mt1').value.trim(), phone: $('mt2').value.trim(), note: $('mt3').value.trim(), showW: $('mt4').checked, showDue: $('mt5').checked, rcw: $('mt6') ? $('mt6').value : 'a4' });
 function mprev() { const o = MT; MT = curMT(); $('mprv').innerHTML = memoHTML(SAMPLE); MT = o; }
 function resetMemoSet() { $('mt1').value = DM.title; $('mt2').value = DM.phone; $('mt3').value = DM.note; $('mt4').checked = $('mt5').checked = true; mprev(); }
 function saveMemoSet() {
@@ -2121,48 +3325,127 @@ function editC() {
   const c = C.find(x => x.id === curId());
   $('mod').hidden = false;
   $('mod').innerHTML = `<div class="box"><h3 style="margin-top:0">✏️ কাস্টমারের তথ্য</h3>
-    <label class="nt">নাম</label><input id="ec1" value="${esc(c.name)}">
-    <label class="nt">মোবাইল নাম্বার</label><input id="ec2" type="tel" value="${esc(c.phone)}">
-    <label class="nt">ঠিকানা</label><input id="ec3" value="${esc(c.address)}">
+    ${ecPhBox(c.name, c.photo)}
+    <label class="nt">নাম ${rq('name')}</label><input id="ec1" value="${esc(c.name)}">
+    <label class="nt">মোবাইল নাম্বার ${rq('phone')}</label><input id="ec2" type="tel" value="${esc(c.phone)}">
+    <label class="nt">পিতার নাম ${rq('fn')}</label><input id="ec5" value="${esc(c.fn || '')}" placeholder="পিতার নাম লিখুন">
+    <label class="nt">ঠিকানা ${RQ}</label><input id="ec3" value="${esc(c.address)}">
     <label class="nt">ডাকনাম (শুধু খোঁজার জন্য, যেমন hanif)</label><input id="ec4" value="${esc(c.nk || '')}">
     <div class="row"><button onclick="saveCE()">সেভ করুন</button><button class="sec" onclick="$('mod').hidden=true">বাতিল</button></div></div>`;
 }
 function saveCE() {
-  const name = $('ec1').value.trim(), phone = eng($('ec2').value.trim());
-  if (!name || !phone) return toast('নাম ও মোবাইল নাম্বার দিন');
-  db.collection('customers').doc(curId()).update({ name, phone, address: $('ec3').value.trim(), nk: $('ec4').value.trim() }).then(() => { $('mod').hidden = true; toast('তথ্য আপডেট হয়েছে ✔'); });
+  const c = C.find(x => x.id === curId()); if (!c) return;
+  const name = $('ec1').value.trim(), phone = eng($('ec2').value.trim()), fn = $('ec5').value.trim(), address = $('ec3').value.trim();
+  { const miss = missCheck({ name, phone, fn, address }, { name: 'ec1', phone: 'ec2', fn: 'ec5', addr: 'ec3' }); if (miss.length) return warnPop(miss.map(x => x[1]), miss[0][0]); }
+  const nu = { name: name || 'নামহীন', phone, fn };
+  if ((phone || fn) && keyNPF(nu) !== keyNPF(c)) { const d = findDupNPF(nu, c.id); if (d) return warnPop(['এই নাম, মোবাইল নাম্বার ও পিতার নামে আরেকটি প্রোফাইল আছে (' + idOf(d) + ' — ' + d.name + ')', 'তাই এভাবে সেভ হবে না'], 'ec1', 'ডবল প্রোফাইল!'); }
+  db.collection('customers').doc(c.id).update({ name: nu.name, phone, fn, address, nk: $('ec4').value.trim() }).then(() => { $('mod').hidden = true; toast('তথ্য আপডেট হয়েছে ✔'); });
 }
-
 function printDoc(html, title) {
   $('pr').innerHTML = html;
   const old = document.title; document.title = title;
-  window.print(); setTimeout(() => document.title = old, 1500);
+  Promise.all([...$('pr').querySelectorAll('img')].map(i => i.decode().catch(() => { }))).then(() => { window.print(); setTimeout(() => document.title = old, 1500); });
 }
 const HEAD = `<h2 style="text-align:center;margin:0">${SHOP}</h2>
   <p style="text-align:center;margin:2px">পরিচালক: ${OWNER} • আঝইর বাজার, নাচোল, চাঁপাইনবাবগঞ্জ</p>`;
 
+/* ===== বাকির পরিমাণ অনুযায়ী কাস্টমার আলাদা করে PDF ===== */
+const _dsc = new WeakMap();
+function dueSplit(c) { let r = _dsc.get(c); if (!r) { r = dueSplit0(c); _dsc.set(c, r); } return r; }
+function dueSplit0(c) {
+  const E = c.entries || [], A = alloc(c);
+  const hmNos = new Set((c.memos || []).filter(m => m.hm).map(m => 'ক্যাশ মেমো #' + num(m.no)));
+  const dues = E.filter(x => x.t === 'due');
+  const ohT = (c.oldHm || []).filter(x => !x.moved).reduce((a, x) => a + x.q * x.p, 0);
+  const hmD = dues.filter(x => x.hm || hmNos.has(x.n)).reduce((a, x) => a + x.a, 0) + ohT;
+  const ret = E.filter(x => x.t === 'hret').reduce((a, x) => a + x.a, 0);
+  const all = dues.reduce((a, x) => a + x.a, 0) + ohT;
+  const sm = t => E.filter(x => x.t === t).reduce((a, x) => a + x.a, 0);
+  return { hm: Math.max(0, hmD - ret), po: all - hmD, prev: sm('pdue'), paid: sm('paid') + sm('ppaid'), due: A.curRem + A.prevRem, hmRem: Math.max(0, A.hmRem) };
+}
+function dueFilterList() {
+  const mn = $('dfMin').value.trim() === '' ? null : Number(eng($('dfMin').value.replace(/[,\s]/g, '')));
+  const mx = $('dfMax').value.trim() === '' ? null : Number(eng($('dfMax').value.replace(/[,\s]/g, '')));
+  if ((mn !== null && isNaN(mn)) || (mx !== null && isNaN(mx))) return null;
+  const L = C.map(c => ({ c, s: dueSplit(c) })).filter(x => x.s.due > 0 && (mn === null || x.s.due >= mn) && (mx === null || x.s.due <= mx));
+  L.sort((a, b) => b.s.due - a.s.due);
+  return { L, mn, mx };
+}
+function hmCellHTML(x) {
+  const g = hmGroups(x.c);
+  let h = g.rows.map(r => `${num(r.q)} পিস × ${num(r.p)} = ${bn(r.a)}`).join('<br>');
+  if (g.disc) h += `<br>ছাড় -${bn(g.disc)}`;
+  if (g.rq || g.ra) h += `<br>ফেরত ${num(g.rq)} পিস = -${bn(g.ra)}`;
+  if (x.s.hm) h += (h ? '<br>' : '') + `<b>মোট ${bn(x.s.hm)}</b>`;
+  if (x.s.hmRem) h += `<br><b style="color:#c62828">বাকি ${bn(x.s.hmRem)}</b>`;
+  return h || '—';
+}
+function dueTableHTML(L) {
+  const showPrev = L.some(x => x.s.prev > 0), z = n => n ? bn(n) : '—';
+  const T = k => L.reduce((a, x) => a + x.s[k], 0);
+  return `<table class="mt"><tr><th>ক্রম</th><th>কাস্টমার</th><th>🧪 হরমোন (পিস × দাম)</th><th>🏭 বিষ নিয়েছে</th>${showPrev ? '<th>পূর্বের বছরের বাকি</th>' : ''}<th>মোট জমা</th><th>মোট বাকি</th></tr>
+  ${L.map((x, i) => `<tr><td>${num(i + 1)}</td><td><b>${esc(x.c.name)}</b><br><small>${esc(x.c.phone || '')}${x.c.address ? ' • ' + esc(x.c.address) : ''}</small></td><td>${hmCellHTML(x)}</td><td>${z(x.s.po)}</td>${showPrev ? `<td>${z(x.s.prev)}</td>` : ''}<td>${z(x.s.paid)}</td><td><b>${bn(x.s.due)}</b></td></tr>`).join('')}
+  <tr><th colspan="2" style="text-align:right">সর্বমোট (${num(L.length)} জন)</th><th>মোট ${bn(T('hm'))}<br>বাকি ${bn(T('hmRem'))}</th><th>${bn(T('po'))}</th>${showPrev ? `<th>${bn(T('prev'))}</th>` : ''}<th>${bn(T('paid'))}</th><th>${bn(T('due'))}</th></tr></table>`;
+}
+function openDueFilter() {
+  $('mod').hidden = false;
+  $('mod').innerHTML = `<div class="box wide"><h3 style="margin-top:0">🎯 বাকি অনুযায়ী কাস্টমার আলাদা করুন</h3>
+    <p style="margin:0 0 8px;color:#5b6b63;font-size:14px">যেকোনো একটি বা দুটি ঘরেই টাকা দিন। যেমন সর্বনিম্ন ১০ ও সর্বোচ্চ ১০০০০ দিলে ১০ থেকে ১০,০০০ টাকা (দুটিই ধরে) বাকি আছে এমন কাস্টমাররা আসবে।</p>
+    <div class="row"><input id="dfMin" inputmode="numeric" placeholder="সর্বনিম্ন বাকি (টাকা)" oninput="dueFilterShow()"><input id="dfMax" inputmode="numeric" placeholder="সর্বোচ্চ বাকি (টাকা)" oninput="dueFilterShow()"></div>
+    <div id="dfOut" style="margin-top:8px"></div>
+    <div class="row" style="margin-top:10px"><button onclick="dueFilterPdf()">📄 PDF করুন</button><button class="sec" onclick="$('mod').hidden=true">বন্ধ</button></div></div>`;
+  dueFilterShow();
+}
+function dueFilterShow() {
+  const r = dueFilterList(), o = $('dfOut');
+  if (!r) { o.innerHTML = '<small style="color:#c62828">সংখ্যা ঠিকভাবে লিখুন</small>'; return; }
+  o.innerHTML = r.L.length ? `<small style="color:#5b6b63">${num(r.L.length)} জন কাস্টমার পাওয়া গেছে</small><div style="overflow-x:auto;max-height:50vh;overflow-y:auto;margin-top:4px">${dueTableHTML(r.L)}</div>` : '<small style="color:#888">এই সীমায় কোনো কাস্টমার নেই</small>';
+}
+function dueFilterPdf() {
+  const r = dueFilterList();
+  if (!r) return toast('সংখ্যা ঠিকভাবে লিখুন');
+  if (!r.L.length) return toast('এই সীমায় কোনো কাস্টমার নেই');
+  const rng = r.mn !== null && r.mx !== null ? `${bn(r.mn)} থেকে ${bn(r.mx)}` : r.mn !== null ? `${bn(r.mn)} বা তার বেশি` : r.mx !== null ? `${bn(r.mx)} পর্যন্ত` : 'সব';
+  printDoc(`${HEAD}<h3 style="text-align:center">বাকি তালিকা (${rng}) — ${new Date().toLocaleDateString('bn-BD')}</h3>${dueTableHTML(r.L)}`,
+    'বাকি-তালিকা-' + (r.mn ?? 0) + '-' + (r.mx ?? 'বেশি'));
+}
+
 function pdf() {
-  const L = C.filter(c => bal(c) > 0).sort((a, b) => (a.address || '').localeCompare(b.address || '', 'bn') || a.name.localeCompare(b.name, 'bn'));
-  const T = f => bn(L.reduce((a, c) => a + f(c), 0));
+  const L = C.map(c => ({ c, s: dueSplit(c) })).filter(x => x.s.due > 0).sort((a, b) => (a.c.address || '').localeCompare(b.c.address || '', 'bn') || a.c.name.localeCompare(b.c.name, 'bn'));
+  const T = f => bn(L.reduce((a, x) => a + f(x.s), 0)), tb = q => q.hm + q.po + q.prev;
   printDoc(`${HEAD}<h3 style="text-align:center">বকেয়া তালিকা — ${new Date().toLocaleDateString('bn-BD')}</h3>
     <table><tr><th>ক্রম</th><th>নাম</th><th>ঠিকানা</th><th>মোবাইল</th><th>মোট বিল</th><th>জমা</th><th>বাকি</th></tr>
-    ${L.map((c, i) => `<tr><td>${num(i + 1)}</td><td>${esc(c.name)}</td><td>${esc(c.address)}</td><td>${esc(c.phone)}</td>
-      <td>${bn(sum(c, 'due'))}</td><td>${bn(sum(c, 'paid'))}</td><td><b>${bn(bal(c))}</b></td></tr>`).join('')}
-    <tr><th colspan="4" style="text-align:right">সর্বমোট</th><th>${T(c => sum(c, 'due'))}</th><th>${T(c => sum(c, 'paid'))}</th><th>${T(bal)}</th></tr></table>`, 'বকেয়া-তালিকা');
+    ${L.map(({ c, s: q }, i) => `<tr><td>${num(i + 1)}</td><td>${esc(c.name)}${c.fn ? '<br><small>পিতা: ' + esc(c.fn) + '</small>' : ''}</td><td>${esc(c.address)}</td><td>${esc(c.phone)}</td>
+      <td>${bn(tb(q))}</td><td>${bn(q.paid)}</td><td><b>${bn(q.due)}</b></td></tr>`).join('')}
+    <tr><th colspan="4" style="text-align:right">সর্বমোট</th><th>${T(tb)}</th><th>${T(q => q.paid)}</th><th>${T(q => q.due)}</th></tr>${(() => { const adv = C.reduce((a, c) => { const d = dueSplit(c).due; return d < 0 ? a + d : a; }, 0), adn = C.filter(c => dueSplit(c).due < 0).length; if (!adv) return ''; const tot = L.reduce((a, x) => a + x.s.due, 0); return `<tr><td colspan="6" style="text-align:right">অগ্রিম/বেশি জমা (${num(adn)} জন, মাইনাস বাকি):<br><small>${C.filter(c => dueSplit(c).due < 0).map(c => esc(c.name) + (c.address ? ' (' + esc(c.address) + ')' : '') + ' — ' + bn(Math.abs(dueSplit(c).due))).join('<br>')}</small></td><td>-${bn(Math.abs(adv))}</td></tr><tr><th colspan="6" style="text-align:right">নিট মোট বাকি (ড্যাশবোর্ডের সমান)</th><th>${bn(tot + adv)}</th></tr>`; })()}</table>`, 'বকেয়া-তালিকা');
 }
 
 function pdfC() {
-  const c = C.find(x => x.id === curId());
-  const bd = d => d.split('-').reverse().join('/').replace(/\d/g, x => '০১২৩৪৫৬৭৮৯'[x]);
-  const E = [...(c.entries || [])].sort((a, b) => a.d.localeCompare(b.d));
-  let run = 0;
+  const c = C.find(x => x.id === curId()); if (!c) return;
+  const bd = d => String(d || '').split('-').reverse().join('/').replace(/\d/g, x => '০১২৩৪৫৬৭৮৯'[x]);
+  const R = [];
+  (c.entries || []).forEach(x => {
+    let txt = x.n || '', due = 0, paid = 0;
+    if (x.t === 'due') { due = x.a; txt = (x.n || 'বকেয়া') + hmTagPcs(c, x); }
+    else if (x.t === 'pdue') { due = x.a; txt = x.n || 'পূর্বের বছরের বকেয়া'; }
+    else if (x.t === 'ppaid') { paid = x.a; txt = (x.n ? x.n + ' — ' : '') + 'পূর্বের বছরের বাকি পরিশোধ'; }
+    else if (x.t === 'hret') { paid = x.a; txt = 'হরমোন ফেরত' + (x.q ? ' — ' + num(x.q) + ' পিস' : '') + (x.n ? ' — ' + x.n : ''); }
+    else { paid = x.a; txt = x.n || 'জমা'; }
+    R.push({ d: x.d || '', txt, due, paid });
+  });
+  (c.oldHm || []).filter(x => !x.moved).forEach(x => R.push({ d: x.d || '', txt: '২৬ সালের হরমোন বাকি — ' + num(x.q) + ' পিস × ' + bn(x.p), due: x.q * x.p, paid: 0 }));
+  R.sort((a, b) => String(a.d).localeCompare(String(b.d)));
+  const s = dueSplit(c), A = alloc(c), g = hmGroups(c), hp = hormInfo(c).pcs;
+  let run = 0, td = 0, tp = 0;
+  const rows = R.map((x, i) => { run += x.due - x.paid; td += x.due; tp += x.paid; return `<tr><td>${num(i + 1)}</td><td>${bd(x.d) || '—'}</td><td>${esc(x.txt)}</td><td>${x.due ? bn(x.due) : ''}</td><td>${x.paid ? bn(x.paid) : ''}</td><td>${bn(run)}</td></tr>`; }).join('');
   printDoc(`<div style="display:flex;gap:14px;align-items:flex-start"><div style="flex:1">${HEAD}<h3 style="text-align:center">কাস্টমার হিসাব বিবরণী — ${new Date().toLocaleDateString('bn-BD')}</h3>
-    <p><b>নাম:</b> ${esc(c.name)} &nbsp; <b>মোবাইল:</b> ${esc(c.phone)}<br><b>ঠিকানা:</b> ${esc(c.address)} &nbsp; <b>আইডি:</b> ${idOf(c)}</p></div>${c.photo ? `<img src="${c.photo}" style="width:90px;height:90px;object-fit:cover;border-radius:8px;border:1px solid #888;flex:none">` : ''}</div>
-    <table><tr><th>ক্রম</th><th>তারিখ</th><th>বিবরণ</th><th>বকেয়া</th><th>জমা</th><th>বাকি (চলমান)</th></tr>
-    ${E.map((x, i) => { run += x.t === 'due' ? x.a : -x.a; return `<tr><td>${num(i + 1)}</td><td>${bd(x.d)}</td><td>${esc(x.n) || (x.t === 'due' ? 'বকেয়া' : 'জমা')}</td>
-      <td>${x.t === 'due' ? bn(x.a) : ''}</td><td>${x.t === 'paid' ? bn(x.a) : ''}</td><td>${bn(run)}</td></tr>`; }).join('')}
-    <tr><th colspan="3" style="text-align:right">সর্বমোট</th><th>${bn(sum(c, 'due'))}</th><th>${bn(sum(c, 'paid'))}</th><th>${bn(bal(c))}</th></tr></table>
-    <p style="font-size:16px"><b>মোট বিল:</b> ${bn(sum(c, 'due'))} &nbsp; <b>মোট জমা:</b> ${bn(sum(c, 'paid'))} &nbsp; <b>বর্তমান বাকি:</b> ${bn(bal(c))}</p>`, 'হিসাব-' + c.name);
+    <p><b>নাম:</b> ${esc(c.name)} &nbsp; <b>মোবাইল:</b> ${esc(c.phone)}${c.fn ? ' &nbsp; <b>পিতা:</b> ' + esc(c.fn) : ''}<br><b>ঠিকানা:</b> ${esc(c.address)} &nbsp; <b>আইডি:</b> ${idOf(c)}</p></div>${c.photo ? `<img src="${c.photo}" style="width:90px;height:90px;object-fit:cover;border-radius:8px;border:1px solid #888;flex:none">` : ''}</div>
+    <table><tr><th>ক্রম</th><th>তারিখ</th><th>বিবরণ</th><th>বকেয়া</th><th>জমা</th><th>বাকি (ক্রমবর্ধমান)</th></tr>
+    ${rows}
+    <tr><th colspan="3" style="text-align:right">সর্বমোট</th><th>${bn(td)}</th><th>${bn(tp)}</th><th>${bn(s.due)}</th></tr></table>
+    ${hp > 0 ? `<p style="font-size:15px"><b>🧪 হরমোন:</b> মোট ${num(hp)} পিস${g.rows.length ? ' (' + g.rows.map(r => num(r.q) + ' পিস × ' + bn(r.p)).join(', ') + ')' : ''}</p>` : ''}
+    <p style="font-size:16px"><b>মোট বিল:</b> ${bn(s.hm + s.po + s.prev)} &nbsp; <b>মোট জমা:</b> ${bn(s.paid)} &nbsp; <b>মোট বাকি:</b> ${bn(s.due)}</p>
+    <p style="font-size:14px">পূর্বের বছরের বাকি: ${bn(A.prevRem)} &nbsp;|&nbsp; চলমান বাকি: ${bn(A.curRem)}</p>`, 'হিসাব-' + c.name);
 }
 </script>
 </body>
