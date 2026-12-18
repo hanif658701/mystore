@@ -3361,13 +3361,15 @@ function dueSplit0(c) {
   const ret = E.filter(x => x.t === 'hret').reduce((a, x) => a + x.a, 0);
   const all = dues.reduce((a, x) => a + x.a, 0) + ohT;
   const sm = t => E.filter(x => x.t === t).reduce((a, x) => a + x.a, 0);
-  return { hm: Math.max(0, hmD - ret), po: all - hmD, prev: sm('pdue'), paid: sm('paid') + sm('ppaid'), due: A.curRem + A.prevRem, hmRem: Math.max(0, A.hmRem) };
+  const r = { hm: Math.max(0, hmD - ret), po: all - hmD, prev: sm('pdue'), paid: sm('paid') + sm('ppaid'), due: A.curRem + A.prevRem, hmRem: Math.max(0, A.hmRem), poRem: A.poRem, prevRem: A.prevRem };
+  r.adj = r.hm + r.po + r.prev - r.paid - r.due;
+  return r;
 }
 function dueFilterList() {
   const mn = $('dfMin').value.trim() === '' ? null : Number(eng($('dfMin').value.replace(/[,\s]/g, '')));
   const mx = $('dfMax').value.trim() === '' ? null : Number(eng($('dfMax').value.replace(/[,\s]/g, '')));
   if ((mn !== null && isNaN(mn)) || (mx !== null && isNaN(mx))) return null;
-  const L = C.map(c => ({ c, s: dueSplit(c) })).filter(x => x.s.due > 0 && (mn === null || x.s.due >= mn) && (mx === null || x.s.due <= mx));
+  const L = C.map(c => ({ c, s: dueSplit(c) })).filter(x => x.s.due !== 0 && (mn === null || x.s.due >= mn) && (mx === null || x.s.due <= mx));
   L.sort((a, b) => b.s.due - a.s.due);
   return { L, mn, mx };
 }
@@ -3381,15 +3383,35 @@ function hmCellHTML(x) {
   return h || '—';
 }
 function dueTableHTML(L) {
+  L = [...L].sort((a, b) => (b.s.adj ? 1 : 0) - (a.s.adj ? 1 : 0));
   const showPrev = L.some(x => x.s.prev > 0), z = n => n ? bn(n) : '—';
   const T = k => L.reduce((a, x) => a + x.s[k], 0);
   return `<table class="mt"><tr><th>ক্রম</th><th>কাস্টমার</th><th>🧪 হরমোন (পিস × দাম)</th><th>🏭 বিষ নিয়েছে</th>${showPrev ? '<th>পূর্বের বছরের বাকি</th>' : ''}<th>মোট জমা</th><th>মোট বাকি</th></tr>
-  ${L.map((x, i) => `<tr><td>${num(i + 1)}</td><td><b>${esc(x.c.name)}</b><br><small>${esc(x.c.phone || '')}${x.c.address ? ' • ' + esc(x.c.address) : ''}</small></td><td>${hmCellHTML(x)}</td><td>${z(x.s.po)}</td>${showPrev ? `<td>${z(x.s.prev)}</td>` : ''}<td>${z(x.s.paid)}</td><td><b>${bn(x.s.due)}</b></td></tr>`).join('')}
-  <tr><th colspan="2" style="text-align:right">সর্বমোট (${num(L.length)} জন)</th><th>মোট ${bn(T('hm'))}<br>বাকি ${bn(T('hmRem'))}</th><th>${bn(T('po'))}</th>${showPrev ? `<th>${bn(T('prev'))}</th>` : ''}<th>${bn(T('paid'))}</th><th>${bn(T('due'))}</th></tr></table>`;
+  ${L.map((x, i) => `<tr${x.s.due < 0 ? ' style="background:#b9dc9a"' : ''}><td>${num(i + 1)}</td><td><b>${esc(x.c.name)}</b><br><small>${esc(x.c.phone || '')}${x.c.address ? ' • ' + esc(x.c.address) : ''}</small></td><td>${hmCellHTML(x)}</td><td>${z(x.s.po)}</td>${showPrev ? `<td>${z(x.s.prev)}</td>` : ''}<td>${z(x.s.paid)}</td><td>${x.s.due < 0 ? `<b style="color:#1b5e20">অগ্রিম জমা ${bn(-x.s.due)}</b>` : `<b>${bn(x.s.due)}</b>`}${x.s.adj ? `<br><small style="background:#a9d18e;color:#1b4d1b;padding:1px 6px;border-radius:6px;font-weight:700">সমন্বয় ${x.s.adj > 0 ? '-' : '+'}${bn(Math.abs(x.s.adj))}</small>` : ''}</td></tr>`).join('')}
+  <tr><th colspan="2" style="text-align:right">সর্বমোট (${num(L.length)} জন)</th><th>মোট ${bn(T('hm'))}<br>বাকি ${bn(T('hmRem'))}</th><th>${bn(T('po'))}</th>${showPrev ? `<th>${bn(T('prev'))}</th>` : ''}<th>${bn(T('paid'))}</th><th>${bn(T('due'))}</th></tr>
+  <tr><td colspan="${showPrev ? 7 : 6}" style="text-align:left;font-size:13px;line-height:1.6">
+    ${(() => { const all = C.reduce((q, c) => q + dueSplit(c).paid, 0), pd = T('paid');  const R = (t, v, st) => `<tr><td style="border:0;padding:2px 6px;${st || ''}">${t}</td><td style="border:0;padding:2px 6px;text-align:right;white-space:nowrap;${st || ''}">${v}</td></tr>`; const H = t => `<tr><td colspan="2" style="border:0;padding:6px 6px 2px;font-weight:700;color:#1b5e20">${t}</td></tr>`;
+      return `<table style="width:100%;border-collapse:collapse">
+      ${H('১) এই তালিকার বাকির হিসাব')}
+      ${R('মোট বিল (হরমোন + বিষ + পূর্বের বছর)', bn(T('hm') + T('po') + T('prev')))}
+      ${R('বাদ: এ পর্যন্ত জমা', '− ' + bn(pd))}
+      ${T('adj') ? R('বাদ: হরমোন ফেরত বা অন্য সমন্বয়', '− ' + bn(T('adj'))) : ''}
+      ${R('= মোট বাকি', bn(T('due')), 'font-weight:700;border-top:1px solid #999')}
+      ${H('২) মোট জমা কত')}
+      ${R('এই তালিকার কাস্টমারদের জমা', bn(pd))}
+      ${R('তালিকার বাইরের কাস্টমারদের জমা (যাদের বাকি নেই)', '+ ' + bn(all - pd))}
+      ${R('= সকল কাস্টমারের মোট জমা', bn(all), 'font-weight:700;border-top:1px solid #999')}
+      ${R('এই সংখ্যাটাই হোম পেজের "আদায়" এর সমান', '', 'color:#666;font-size:12px')}
+      ${H('৩) বাকি কোন খাতে কত')}
+      ${R('বিষের বাকি', bn(T('poRem')))}
+      ${R('হরমোনের বাকি', bn(T('hmRem')))}
+      ${R('পূর্বের বছরের বাকি', bn(T('prevRem')))}
+      </table>`; })()}
+  </td></tr></table>`;
 }
 function openDueFilter() {
   $('mod').hidden = false;
-  $('mod').innerHTML = `<div class="box wide"><h3 style="margin-top:0">🎯 বাকি অনুযায়ী কাস্টমার আলাদা করুন</h3>
+  $('mod').innerHTML = `<div class="box wide"><h3 style="margin-top:0">🎯 বাকি অনুযায়ী কাস্টমার আলাদা করুন <small style="font-size:11px;color:#2e7d32">(সংস্করণ ৯)</small></h3>
     <p style="margin:0 0 8px;color:#5b6b63;font-size:14px">যেকোনো একটি বা দুটি ঘরেই টাকা দিন। যেমন সর্বনিম্ন ১০ ও সর্বোচ্চ ১০০০০ দিলে ১০ থেকে ১০,০০০ টাকা (দুটিই ধরে) বাকি আছে এমন কাস্টমাররা আসবে।</p>
     <div class="row"><input id="dfMin" inputmode="numeric" placeholder="সর্বনিম্ন বাকি (টাকা)" oninput="dueFilterShow()"><input id="dfMax" inputmode="numeric" placeholder="সর্বোচ্চ বাকি (টাকা)" oninput="dueFilterShow()"></div>
     <div id="dfOut" style="margin-top:8px"></div>
@@ -3399,7 +3421,7 @@ function openDueFilter() {
 function dueFilterShow() {
   const r = dueFilterList(), o = $('dfOut');
   if (!r) { o.innerHTML = '<small style="color:#c62828">সংখ্যা ঠিকভাবে লিখুন</small>'; return; }
-  o.innerHTML = r.L.length ? `<small style="color:#5b6b63">${num(r.L.length)} জন কাস্টমার পাওয়া গেছে</small><div style="overflow-x:auto;max-height:50vh;overflow-y:auto;margin-top:4px">${dueTableHTML(r.L)}</div>` : '<small style="color:#888">এই সীমায় কোনো কাস্টমার নেই</small>';
+  o.innerHTML = r.L.length ? `<small style="color:#5b6b63">${num(r.L.length)} জন কাস্টমার পাওয়া গেছে${r.L.some(x => x.s.due < 0) ? ' (এর মধ্যে অগ্রিম জমা ' + num(r.L.filter(x => x.s.due < 0).length) + ' জন, কলাপাতি সবুজ সারি)' : ''}</small><div style="overflow-x:auto;max-height:50vh;overflow-y:auto;margin-top:4px">${dueTableHTML(r.L)}</div>` : '<small style="color:#888">এই সীমায় কোনো কাস্টমার নেই</small>';
 }
 function dueFilterPdf() {
   const r = dueFilterList();
